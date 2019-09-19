@@ -1,3 +1,7 @@
 Welcome to the torque wiki.
 
-Right now, the only thing here is an [evaluation of MediaWiki commenting plugins](https://github.com/OpenTechStrategies/torque/wiki/Comments-Evaluation).
+* [Project Meeting Notes](https://github.com/OpenTechStrategies/torque/wiki/Meeting-Notes).
+
+  Decisions are recorded here.
+
+* [Evaluation of MediaWiki commenting plugins](https://github.com/OpenTechStrategies/torque/wiki/Comments-Evaluation).

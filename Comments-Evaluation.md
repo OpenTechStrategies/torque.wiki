@@ -10,6 +10,12 @@ following subsections
 * Basic Usage
 * Permissions model
 
+Based on the evaluations below, we eventually chose to modify the
+"Comments" plugin to do what we need.  Our fork will be called
+"TeamComments"; see the
+[meeting notes for 2019-09-19](https://github.com/OpenTechStrategies/torque/wiki/Meeting-Notes) for
+details.
+
 # Comments
 
 This plugin is located at https://www.mediawiki.org/wiki/Extension:Comments
