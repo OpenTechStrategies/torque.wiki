@@ -3,6 +3,70 @@
 As of 2019-09-19, we've started keeping meeting notes here in the
 wiki.
 
+## 2019-09-26 LfC / OTS meeting about next steps and roadmap.
+
+Attendees: Chris Andreen, Keith Krellwitz, Jeff Ubois, Frank Duncan, Karl Fogel
+
+* LfC will continue their dockerization and will contribute the docker
+  configurations to the public `torque` project.  OTS will continue
+  using Ansible for dev instance setup, and the Ansible config files
+  may help inform the Docker config (or for that matter vice versa),
+  but the two will be independent and maintained in parallel.  
+
+  In practice, this is unlikely to be a dual-maintenance problem in
+  practice because a) the configs track each other, b) they're not
+  very complex, c) they don't change very often, and d) if something
+  gets out-of-date or broken, it will be obvious very quickly and the
+  solution will be easily at hand in the other config.
+
+* Jeff has continued to update the FeatureRequests page in the wiki;
+  Karl should check that periodically and migrate things into project
+  management structure (e.g., issues, etc) as needed.
+
+* Sorted out various questions about Okta integration.  Frank knows
+  what to do.  Karl, who is typing this in from handwritten notes,
+  didn't capture the details, but the basic picture seems to be that
+  we'll start with authentication, and then we'll talk again about how
+  to coordinate authorization via SimpleSAML and wiki roles (and we
+  didn't anticipate any major problems with this).
+
+* OTS to explore whether it's possible to do faceted search in
+  Mediawiki (is there a plugin?) in order to, essentially, treat the
+  wiki pages as a spreadsheet or structured data store.
+
+* In the Country fields (e.g., current country, future work country,
+  etc), make the values be links to per-country Category pages that
+  show all the proposals that are associated (via *any* of those
+  country fields) with that country.
+
+  Furthermore, look for other fields whose values are likewise
+  restricted to some kind of controlled vocabulary and determine
+  whether it makes sense to do a similar thing with them.
+
+* Some discussion of the benefits and costs of iterative development,
+  and the possibility that continuing these tight high-touch feedback
+  cycles -- and the unexpected enhancements and features they
+  sometimes lead to -- may require some reshaping of the SOW.  There
+  was no need to reach any conclusions about that today, so we didn't,
+  (and hey, such conclusions wouldn't go in a public wiki anyway), but
+  this item is just to note that we talked about it.
+
+* Karl to send email to Chris and Keith about possibility of
+  piggybacking on the CSV data-cleaning code for analytics purposes.
+  For example, we produce a final CSV (conceptually, it's the result
+  of a "join"), and it might be easier for them to do analytics on
+  that final CSV than on any of the input CSVs.
+
+  In that email, also mention the possibility of renaming the MacFound
+  repository to something that reflects LfC (not sure anyone cares one
+  way or the other, but it's worth asking).
+
+  Also, mention Zulip chat channel availability for real-time
+  conversation.
+
+  Send this email to the MacFound `devops` _{AT}_ `macfound.org`
+  address.
+
 ## 2019-09-19 Frank/Karl sync-up about commenting system, etc.
 
 ### Decisions about commenting system
