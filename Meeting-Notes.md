@@ -30,6 +30,11 @@ Attendees: Chris Andreen, Keith Krellwitz, Jeff Ubois, Frank Duncan, Karl Fogel
   to coordinate authorization via SimpleSAML and wiki roles (and we
   didn't anticipate any major problems with this).
 
+  * Frank Notes: Continue along getting a working okta integration
+    local to OTS side, so we know what we're talking about as we talk
+    about with them.  Then investigate how users need to be federated,
+    if at all, within mediawiki.
+
 * OTS to explore whether it's possible to do faceted search in
   Mediawiki (is there a plugin?) in order to, essentially, treat the
   wiki pages as a spreadsheet or structured data store.
@@ -56,6 +61,18 @@ Attendees: Chris Andreen, Keith Krellwitz, Jeff Ubois, Frank Duncan, Karl Fogel
   For example, we produce a final CSV (conceptually, it's the result
   of a "join"), and it might be easier for them to do analytics on
   that final CSV than on any of the input CSVs.
+
+* Frank Notes: API is a big unknown.  But, it looks like it's going
+  to be important to do.  Things that were listed during meeting that
+  are open questions
+
+  * Data authorization management is a large concern
+  * Who houses the data?  mediawiki certainly can, but if it isn't
+    then maybe instead of pulling from csvs, it should pull from
+    a database?
+  * The different consumers of the API don't have rigorous requirements
+    with how they are going to use it, and what information they
+    need to have, or even can have.
 
   In that email, also mention the possibility of renaming the MacFound
   repository to something that reflects LfC (not sure anyone cares one
