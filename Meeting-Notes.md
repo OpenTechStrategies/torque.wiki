@@ -48,6 +48,12 @@ Attendees: Chris Andreen, Keith Krellwitz, Jeff Ubois, Frank Duncan, Karl Fogel
   restricted to some kind of controlled vocabulary and determine
   whether it makes sense to do a similar thing with them.
 
+  * Frank Notes: This relates to the previous faceted search,
+    but there are extensions that allow multi category search,
+    and it seems like most of the queries are rigorously defined
+    in terms of those categories: "I want clean water proposals
+    related to India"
+
 * Some discussion of the benefits and costs of iterative development,
   and the possibility that continuing these tight high-touch feedback
   cycles -- and the unexpected enhancements and features they
