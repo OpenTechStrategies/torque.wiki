@@ -3,6 +3,54 @@
 As of 2019-09-19, we've started keeping meeting notes here in the
 wiki.
 
+## 2019-09-30 Frank/Karl sync-up re commenting system etc.
+
+* Fix attachments links (it's an ansible problem), then contact
+  MacFound devops to say that ansible configuration is now in a
+  working state (though not in a final state, of course).
+
+* Give TeamComments the standard MediaWiki extension documentation.
+
+* Nest the blockquotes in the reply edit box.  (Done during call.)
+
+* Put Permalink link up by the comment's header (where author+date
+  are), but leave Reply/Edit/Delete down at the bottom of the comment.
+
+* Change default height of Reply edit window from 150 to 300.
+
+* When you refresh a page while a comment or reply is under way,
+  you lose the text.  Frank will fix it so that when you get the "new
+  comment has come in; would you like to refresh now?" box (that's not
+  an exact quote, but hey, we all know which which notification box
+  I'm talking about), clicking refresh there preserves any text in the
+  comment edit window.  For any other kind of page refresh, there will
+  be a warning about how you're about to lose that text, so you should
+  go save it somewhere out-of-band now if you want to keep it.
+
+* Confirmed that comments should not show up in PDF generation,
+  and that this should be controlled from whoever is generating
+  the comments tag (e.g., in sec_map, we'd wrap the comments tag 
+  in a div with some attribute=noprint in it).
+
+* We'll create our own wiki syntax cheat sheet (deriving from
+  https://en.wikipedia.org/wiki/Help:Cheatsheet) that focuses on
+  what's most important for our users.  Frank will supply the ansible
+  hookup; Karl will supply the content.
+
+* File an issue about double-checking security concerns re users
+  inserting (or being blocked from inserting) arbitrary JS and whatnot
+  via comments into pages that others load.  MediaWiki seems to
+  protect in the right way against this, but we should take a closer
+  look and make sure, so that it's safe to expand usage of this system
+  beyond a trusted user base.
+
+* Deploy the TeamComments improvements to prod ASAP.
+
+* Get the rank scores into the wiki, in a first draft for Jeff and
+  team to give feedback on.  Point out to Jeff et al that the scores
+  will be visible to everyone, which may need to change at some point
+  down the road.
+
 ## 2019-09-26 LfC / OTS meeting about next steps and roadmap.
 
 Attendees: Chris Andreen, Keith Krellwitz, Jeff Ubois, Frank Duncan, Karl Fogel
