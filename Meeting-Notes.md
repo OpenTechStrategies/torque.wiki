@@ -3,6 +3,32 @@
 As of 2019-09-19, we've started keeping meeting notes here in the
 wiki.
 
+## 2019-10-07 Frank/Karl sync-up re Okta, mwlib, and more.
+
+* The new borders and background highlighting for comments are
+  terrific.  Perfect.
+
+* Frank spoke to Okta after the initial trial period expiration, and
+  got from them a pointer to their (apparently unadvertised) dev
+  gateway, which he's now drawing on.
+
+* Do the initial Okta implementation (which looks to be pretty
+  simple), document it, and check it with LfC.  It's possible they may
+  need a slightly different way, but the basics of the integration
+  should be as Okta recommended.
+
+* Estmate effort needed to port mwlib from Python 2 to 3.  We
+  discussed that option versus getting the Collections extension to
+  work with Proton (the new rendering engine:
+  https://phabricator.wikimedia.org/project/view/2960/).  It's not
+  clear yet which route we should take, but getting a rough LOE for
+  the mwlib upgrade is a good place to start.
+
+* Implement Countries as Categories, with each country name in a
+  proposal linking to the corresponding Category page for that
+  country.  We may later also have special category-specific TOC
+  pages, but this is independent of that.
+
 ## 2019-09-30 Frank/Karl sync-up re commenting system etc.
 
 * Fix attachments links (it's an ansible problem), then contact
