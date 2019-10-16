@@ -93,6 +93,10 @@ Attendees: Chris Andreen, Keith Krellwitz, Jeff Ubois, Frank Duncan, Karl Fogel
   gets out-of-date or broken, it will be obvious very quickly and the
   solution will be easily at hand in the other config.
 
+  Note that LfC got some of the configuration information
+  [from the wiki itself](https://macfound.opentechstrategies.com/lfc/index.php/Special:Version)
+  and will add information from Ansible to that mix as needed.
+
 * Jeff has continued to update the FeatureRequests page in the wiki;
   Karl should check that periodically and migrate things into project
   management structure (e.g., issues, etc) as needed.
