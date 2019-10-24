@@ -3,6 +3,160 @@
 As of 2019-09-19, we've started keeping meeting notes here in the
 wiki.
 
+## 2019-10-24 LfC/OTS sync-up re everything.
+
+### First, an overview of the kinds of data we have.
+
+1. **Peer-to-peer judging data**.  This is both quantative and
+   qualitative, and we have it all already (though perhaps we'll get a
+   minor update of the data at some point, as stragglers come in).
+
+2. **Wise Heads evaluational panel data**.  Also both quantitative and
+   qualitative.  We don't have it yet (?), at least not all of it.
+
+3. **Technical Review data**.  Mostly qualitative prose, but there's
+   one semi-qualitative "red/yellow/green overall good feeling"
+   indicator, which we'll want to display a nice way with like a
+   red/yellow/green solid circle or something.  We also don't have
+   this data yet because, obviously, Technical Review hasn't happened
+   yet.
+
+### Schedule of what's coming and how we'll support it.
+
+Judging process will be done soon -- was supposed to be this week,
+might take a bit longer.  We already have most of the data (it's in
+P2P-review-data-20190929-for-OTS-copy.csv.asc, by the way).
+
+Wildcard Review is scheduled for 12-26 November.  We should assume it
+will be those dates, although in practice it may be delayed a bit if
+the completion of the peer-to-peer judging is delayed.
+
+What we need for Wildcard Review:
+
+1. Okta finished and in production.
+
+   Hopefully we will get from Okta a field saying whether a given
+   logged-in person is a Board Member, or a Staff Member, etc.  Since
+   all Board Members are participating in Wildcard Review, we don't
+   need an explicit whitelist for them: if this user is a Board
+   Member, then they get the Board Member view of the wiki.
+
+   With Staff Members it's a little more complicated: since not all
+   staff will be working in the system, we will need to whitelist the
+   ones that are.  So for staff, the test is "Does Okta say this is a
+   staff member *and* is this person on the staff whitelist?"
+
+2. De-slushing: Refresh the wiki so that just the top 200 proposals
+   are in it, one TOC page for 1-100, and another TOC for 101-200.
+   (After this process is all done, we'll put the slush pile back, and
+   staff will let us know when it's time to do that.)
+
+Technical Review comes after Wildcard Review.  For Technical Review,
+we have a new single TOC with just the final 120 proposals: the
+original top 100, plus the 20 picks -- 2 per Board Member -- from
+101-200.  The remaining 80 are still in the wiki, but they're not
+listed on this new TOC page.
+
+Tech Reviewers (TRs) do not log in to the wiki.  They're sending in
+their materia via a separate system, and we'll get it in a CSV, which
+we will incorporate into our data pipeline and thence into the
+proposal pages.  There is 1 TR per proposal.  Although the TR's name
+will be in the CSV, we shouldn't include the name in the wiki page.
+
+### Handling authorization. 
+
+The Board deliberates in private with staff (or at least all staff who
+have access to the wiki in the first place).  So, comments are visible
+to both board members and staff members.
+
+No Technical Reviewers will be logging in.
+
+So, authz needs for next will be completed when Okta integration is
+completed.  The bigger core-database-API work can go on in parallel.
+It will support more sophisticated authz, and we'll have to discuss
+that some more, but that doesn't need to be implemented for Wildcard
+Review or Technical Review.
+
+### Integration of judges's scores and comments.
+
+Judges trait scoring is in `P2P-review-data-20190929-for-OTS-copy.csv`
+(which is now stored encrypted in our private bigdata area).
+
+There are four traits, each of which is evaluated independently, per
+proposal, by 5 judges:
+
+* Impactful
+* Evidence-based
+* Feasible
+* Durable
+
+We should present them more or less the way the old wiki did (see
+some
+[examples here](https://macfound.opentechstrategies.com/mwiki/index.php/Semi-finalists)).
+That is, on given proposal, display the total all-traits normalized
+score (`SumOfScoresNormalized`), then each trait's normalized score by
+trait (`TraitScoreNormalized`) either summed or averaged across all
+the judges (not sure which -- ask LfC), and then all the judge's
+comments for that trait (list ``TraitJudgeComment` under each trait)
+anonymously.
+
+Thus the columns we really care about in in that spreadsheet are going
+to be:
+
+* `Application #`
+* `OverallScoreRankNormalized` (rank this proposal is in when you look at its `SumOfScoresNormalized`)
+* `SumOfScoresNormalized`
+* `TraitScoreNormalized`
+* `TraitJudgeComment`
+* `Trait`
+
+(Note we can ignore all the non-normalized scores: `OverallScoreRank`,
+`SumOfScores`, `TraitScore`.)
+
+### Handling Geographic Regions
+
+We'll have:
+
+* One SDG page
+* One Topic Categories page
+* One Geographic Location Categories page (divided into regions, then
+  countries within each region).
+
+Note that https://macfound.opentechstrategies.com/lfc/index.php/Lists
+currently points to
+https://macfound.opentechstrategies.com/lfc/index.php/Special:Categories,
+and the latter is a bad user experience because it's no longer just
+topics -- instead, topic-categories and geo-categories are confusingly
+interleaved.  We'll need to generate better pages and point to them,
+hence the above plan.
+
+Geo information comes from these fields in the proposals:
+
+* Headquarters
+* Future of Work Locations  (1-5 or so)
+* Current Work Locatation   (1-5 or so)
+
+### Action items coming out of this meeting.
+
+* Karl to give DevOps the IP address (209.97.145.113) of the server
+  that will be `torque.leverforchange.org` so they tweak DNS.
+  (`macfound.opentechstrategies.com` will then become our staging
+  server.)
+
+* (Done) Karl to talk to Jason about spinning up that server.
+
+* (Started) Karl and Frank to determine what the unplanned work has
+  been, so Karl can send to Jeff to discuss with Cecilia et al, so we
+  can improve this style of quick-cycle responsive iterative
+  development.  Some of the things: the geo stuff, categories search,
+  data presentation questions take a long time to decide and the
+  decision process is very involved.  Note also, though, that some
+  things get dropped, so there is some balance: for example
+  voting/polling went away.
+
+* Look at having TeamComments hook into the MediaWiki page deletion
+  API so that associated comments are deleted when a page is deleted.
+
 ## 2019-10-07 Frank/Karl sync-up re Okta, mwlib, and more.
 
 * The new borders and background highlighting for comments are
