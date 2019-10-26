@@ -145,7 +145,7 @@ Geo information comes from these fields in the proposals:
 
 * (Done) Karl to talk to Jason about spinning up that server.
 
-* (Started) Karl and Frank to determine what the unplanned work has
+* (Done) Karl and Frank to determine what the unplanned work has
   been, so Karl can send to Jeff to discuss with Cecilia et al, so we
   can improve this style of quick-cycle responsive iterative
   development.  Some of the things: the geo stuff, categories search,
@@ -154,7 +154,8 @@ Geo information comes from these fields in the proposals:
   things get dropped, so there is some balance: for example
   voting/polling went away.
 
-* Look at having TeamComments hook into the MediaWiki page deletion
+* (Done -- filed [issue #10](https://github.com/OpenTechStrategies/torque/issues/10))
+  Look at having TeamComments hook into the MediaWiki page deletion
   API so that associated comments are deleted when a page is deleted.
 
 ## 2019-10-07 Frank/Karl sync-up re Okta, mwlib, and more.
