@@ -3,6 +3,39 @@
 As of 2019-09-19, we've started keeping meeting notes here in the
 wiki.
 
+## 2019-10-30 Frank/Karl sync-up re near-term development.
+
+* Data load for the Judge Reviews
+
+  Done and looks good.  Yay.
+
+* Okta SimpleSAML integration.
+
+  Highest priority right now.  Frank is debugging a loop-loop problem
+  between Okta and MediaWiki's SAML.  We will check in tomorrow to see
+  how debugging is going.
+
+* Categorizing by Regions.  Createing Tables of Contents for Top 100, Bottom 100, by Topic, by SDG, by Location.
+
+  Deferred until Okta integration is done.  These things are not
+  expected to be hard, as they're basically the same as things we've
+  already done with other data fields.
+
+* Production Server setup
+
+  Karl has started a thread on infra about doing this in an
+  ansibilized way, and doing the initial configuration such that
+  future expansion (i.e., other partners with their own wikis) is
+  possible.
+
+* [Issue #10](https://github.com/opentechstrategies/torque/issues/10): deletion of associated comments when a page gets deleted
+
+  Agreed to defer; not urgent.
+
+* Flask App TorqueData project start
+
+  Will start after Board features are done and deployed to production.
+
 ## 2019-10-24 LfC/OTS sync-up re everything.
 
 ### First, an overview of the kinds of data we have.
