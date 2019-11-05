@@ -46,6 +46,26 @@ Agenda and known todo items (from the "Wiki input from Cecilia" thread):
   This is on the list for after Okta and after the item directly above
   this one.  Frank says should be done by Friday.
 
+* Change the title of the "Evaluation" section to "Peer to Peer Review".
+
+  Frank, this is new, that is, from after our phone call tonight.  I added it here after
+  seeing it on the
+  [Feature Requests](https://macfound.opentechstrategies.com/lfc/index.php/FeatureRequests)
+  page (and removed it from there).  I figured it should be pretty easy :-).
+
+* Please check the "UI fixes and updates" section on [Feature Requests](https://macfound.opentechstrategies.com/lfc/index.php/FeatureRequests).
+
+  This is also new, from after our phone call tonight.  It is lower priority than
+  everything else above.  Basically, there are a number of buglets described in the
+  "UI fixes and updates" section on the
+  [Feature Requests](https://macfound.opentechstrategies.com/lfc/index.php/FeatureRequests)
+  page.  We should see which ones still reproduce and fix them (or add a comment explaining
+  why either it's not a bug or we shouldn't prioritize fixing it right now).
+
+  For now, please mark items as fixed (or otherwise handled) on that page, but don't
+  remove items.  I'll remove them after making sure LfC is aware of what's fixed and
+  what's not.
+
 ## 2019-10-30 Frank/Karl sync-up re near-term development.
 
 * Data load for the Judge Reviews
