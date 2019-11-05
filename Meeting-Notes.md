@@ -3,6 +3,49 @@
 As of 2019-09-19, we've started keeping meeting notes here in the
 wiki.
 
+## 2019-11-04 Frank/Karl sync-up re very near-term development.
+
+Agenda and known todo items (from the "Wiki input from Cecilia" thread):
+
+* Okta: How do we get to Scenario Two (as described [here](https://github.com/OpenTechStrategies/torque/blob/master/DESIGN.md#authentication-authorization-and-okta)?
+
+  Tomorrow morning (2019-11-05) Frank will try using the setup Keith
+  suggested, and report back to Keith, and hopefully it'll all work.
+  If it doesn't, he'll work with Keith to figure out what's needed.
+
+* In Snapshot box, show "Rank" and "Total Score" fields from the "Evaluation" section.
+
+  Frank will do.  This is easy.
+
+* In left side nav, rename PickSome to "Pick Wild Cards" or "Select Wild Cards".
+
+  We will make it a configurable string that we document and declare.
+  Specifically, the "Some" in "PickSome" will be treated as the thing
+  that needs configuring here.  We'll just do a partial generalization
+  at this point, and not carry it to the fully general point (in which
+  the DB table stops being named "PickSome" and instead there are
+  multiple tables each named after the thing being picked, or else a
+  new column in the DB; and an array of configuration options; etc),
+  BUT, Frank will file an issue about the remaining generalization
+  work that would, in an ideal world, be done.
+
+* Ensure there are Top 100 and a Second 100 TOC pages.
+
+  This is already on Frank's list for right after Okta, so will get
+  done ASAP.
+
+* Make proposals from Top 100 not selectable as Wild Card picks?
+
+  The most common way to do this is to provide a callback function
+  that asks "Is this page valid?".  That callback function could
+  either consult a list of valid pages (or for that matter of invalid
+  pages), or it could actually parse the page and look for whether the
+  page's "Total Score" field is in a certain range.  We'll probably do
+  the first way, because it's easy and straightforward.
+
+  This is on the list for after Okta and after the item directly above
+  this one.  Frank says should be done by Friday.
+
 ## 2019-10-30 Frank/Karl sync-up re near-term development.
 
 * Data load for the Judge Reviews
