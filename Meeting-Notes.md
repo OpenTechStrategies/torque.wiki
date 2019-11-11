@@ -3,6 +3,171 @@
 As of 2019-09-19, we've started keeping meeting notes here in the
 wiki.
 
+## 2019-11-11 Jeff/Frank/Karl check-in.
+
+These are combined notes from the Frank/Karl internal check-in of this
+morning and then our afternoon meeting with Jeff.  Some of the items
+below are things that we already knew about, are in previous meetings'
+notes, and were already on the todo list.  We reiterate them here just
+a way of saying "Yes, this is still on the list and we talked about it
+in today."
+
+* Beginning-of-day on Monday, November 18th is production go-live date.
+
+  We will do a review at beginning-of-day Friday, November 15th to
+  check over UI and review priorities and statuses.
+
+* Jeff will introduce OTS to Ken Woodhouse, the Board Liason, who will
+  help us handle Board requests while Jeff is in Europe (18th - 25th).
+
+* Ken Woodhouse may be able to help us test Board login and
+  authorization on the production server, since we can't test logging
+  in as a member of the actual "Board Members" group (we can only test
+  logging in as a member of the special "Board Members Torque" group).
+
+* Frank needs to lock down the SimpleSAML app on our server.  We don't
+  know much about its security profile, but, you know, it's some
+  random PHP app exposed to the web, so let's assume that some
+  tightening up is needed.
+
+* Frank and Jason will be working out a consistent, ansiblized way to
+  deploy to dev / staging / prod.
+
+* Change the visible title of "Pick Some" to "Select Wildcards".
+
+* Restrict the Select Wildcards functionality to just the proposals in
+  the Second 100.
+
+* Make sure that automatic login with Okta continues to work even
+  while our csv2wiki bot can still log in the old way to make its API
+  calls.  This implies doing some more research into the Mediawiki
+  pluggable auth system.  Karl said (paraphrased) "Surely, no one
+  would design an pluggable authentication system in which there's no
+  way for a registered authn method to fail gracefully and pass
+  control back to so that other methods can be tried?  Right?"  Frank
+  and Karl agreed that *of course* no one would design a pluggable
+  auth system that way.
+
+* Give LfC back a CSV of just the Top 200 proposals.  That is, after
+  we've determined the Top 200 set (by ranking the proposals based on
+  the Wise Heads scores), do a "join" back to the original CSV keyed
+  on the proposal review number, and produce a filtered Top-200 CSV
+  that has the same columns as the original CSV but only 200 data
+  rows.  Do **not** include the rankings in this CSV: we're just
+  filtering an existing dataset based on some out-of-band data (the
+  rankings).
+
+  However, add a new "Wiki Page URL" column that contains the full URL
+  to the production wiki page for that row's proposal.
+
+  This new CSV will be generated as an extra output from the current
+  [ETL pipeline](https://github.com/opentechstrategies/MacFound).
+  We're going to make this file itself downloadable from the wiki.
+  (And for now, we assume that we're not making the original,
+  way-more-than-200-rows CSV also available for download)
+
+  Since the original CSV is named
+  `Export-reg-and-app-data-Submission-deadline-06082019.csv`, let's
+  call the new file
+  `Export-reg-and-app-data-Submission-deadline-06082019-Top-200.csv`,
+  to make it crystal clear what original file it derives from.  (We
+  may revisit this filename decision with LfC before it goes live, of
+  course, but for now let's go with this information-preserving name.)
+
+* DECISION: We will leave the staging site data as-is.
+
+  That is, we will *not* refresh the staging site to just include the
+  Top 200 proposals.  LfC needs a convenient place they can go back to
+  to look at the other proposals from time to time.
+
+* Auto-generate certain predefined Lists (Categories) pages, and order them by rank.
+
+  See the "Lists" section in the
+  [Feature Requests](https://macfound.opentechstrategies.com/lfc/index.php/FeatureRequests) page,
+  with subsections "Lists organizing All Proposals" and "Lists
+  organizing Wild Card Eligible Proposals", for details about this.
+  Note that for some of these lists, there's more information we'll
+  need to get from LfC before we can generate the appropriate list.
+
+  On each list page, order the proposals shown by rank, and display
+  the rank next to the proposal name.
+
+  (Karl believes that this item is the same as one that he had earlier
+  notes for.  Those notes said: Right now,
+  [this page](https://macfound.opentechstrategies.com/lfc/index.php/Special:Categories) lists
+  all the category pages, but the categories there include topics,
+  locations, SDGs, etc...  Is there an easy way to pull those apart,
+  i.e., to make a separate pages for each category?"  He's pretty sure
+  that's just this same thing.)
+
+* We went over the various "UI nits".
+
+  These are now collected in the section "Priority feature requests
+  before 11/18" in the
+  [Feature Requests](https://macfound.opentechstrategies.com/lfc/index.php/FeatureRequests) 
+  page.
+
+  * "Pick Some" should become "Select Wildcards" in all user-visible places.
+
+  * In generated PDF, insert a page break before the start of the Wise
+    Heads comments section and before the Peer Judges comments
+    section.  This could be as simple as adding `<!-- PAGE BREAK -->`
+    at the corresponding points in the MediaWiki pages; see
+    [this PdfBook Extension documentation](https://www.mediawiki.org/wiki/Extension:PdfBook)
+    for more information.  (But since we're using Collections/mwlib to
+    print, does that PdfBook extension feature apply to us?  We'll
+    see.)
+
+  * If possible, give a UI indication that a proposal is in the Top
+    100 in all places where the title is shown.  (Need to do some
+    MedieWiki CSS research to see if that's the easiest way to
+    accomplish this.)
+
+    This might or might not involve the infamous
+    [100 emoji](https://emojipedia.org/hundred-points-symbol/).
+
+  * Include "Rank" and "Total Score" in the snapshot sidebox.
+
+    Remember, the relevant scores should come from Wise Heads not from
+    Peer Judges, now that we have the Wise Heads data.
+
+  * Fix the "Application" link in the snapshot.
+
+    This is actually already fixed, so it should be fine when the data
+    is loaded into the production site.
+
+  * If possible, make all proposal pages non-editable (by anyone).
+
+    Instead of making it so Board Members can't edit, just make it so
+    the proposal pages can't be edited by anyone *and* therefore don't
+    show any edit controls (i.e., they have the same simplified view
+    they have right now for Board Members).
+
+    This would be a switch: currently we conditionalize those pages'
+    appearance and editability based on *who* is logged in, and
+    instead we want to do by *what* the page is (no matter who the
+    user is).
+
+  * If possible, use domain-specific words on Category pages.
+
+    That is, instead of saying "Category" say "Country" (or "Topic" or
+    "SDG" or whatever the more user-friendly word is for that
+    category.  This is just about the content of these pages -- it's
+    okay that the page's URL still has "Category:" in it.
+
+* If possible, fix the YouTube reload issue.
+
+  Is there a way to hard-force the embedded YouTube videos to show the
+  video we specified (rather than YouTube's idea of the "next
+  recommended video") when a page reload is done after the video has
+  already been viewed?
+
+* There are some PDF accessibility issues; learn more, fix if possible
+
+  See
+  [issue #12](https://github.com/OpenTechStrategies/torque/issues/12)
+  for details.
+
 ## 2019-11-04 Frank/Karl sync-up re very near-term development.
 
 Agenda and known todo items (from the "Wiki input from Cecilia" thread):
