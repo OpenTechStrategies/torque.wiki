@@ -33,7 +33,7 @@ wiki.
 
 * Karl will make a note in the Torque
   [DESIGN.md](https://github.com/OpenTechStrategies/torque/blob/master/DESIGN.md)
-  file about how we deal with the possibility that an redeployment
+  file about how we deal with the possibility that a redeployment
   might overwrite users' changes to Ansible-originated pages.
 
 ## 2019-11-11 Jeff/Frank/Karl check-in.
