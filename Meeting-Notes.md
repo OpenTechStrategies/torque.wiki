@@ -3,6 +3,39 @@
 As of 2019-09-19, we've started keeping meeting notes here in the
 wiki.
 
+## 2019-11-14 Frank/Karl check-in.
+
+* Authn: we'll just have a special URL for alternate (non-Okta) login,
+  for our bots and OTS staff and such.  Frank will file a ticket about
+  the dream scenario in which Okta and pluggable auth somehow
+  cooperate with each other such that when an Okta login attempt fails
+  because this user doesn't use Okta then the system just falls back
+  to another login method.  We don't actually know that this dream is
+  even really possible, because of how Okta works, but we want to at
+  least memorialize it and have a starting point for future research.
+
+* Migration of 2016 competition data will take place later.  For now,
+  we can leave that stuff at macfound.opentechstrategies.com.
+
+* LfC should have its own "/lfc" landing page
+  (https://torque.leverforchange.org/lfc/) because Lever for Change
+  may eventually have other partners with their own separate wikis.
+
+* Front page of torque.leverforchange.org will just be a static
+  landing page that explains what this site is and links to the wikis
+  on it (or to the ones whose existence is not secret, anyway).  Frank
+  will draft up a quick page and not worry too much about appearances;
+  Karl will tweak it afterwards.
+
+* Karl will talk with Jeff about whether we want one overall LfC wiki
+  or one LfC wiki per competition year.  Karl will also talk to Jeff
+  about what phases of production visibility staff would like.
+
+* Karl will make a note in the Torque
+  [DESIGN.md](https://github.com/OpenTechStrategies/torque/blob/master/DESIGN.md)
+  file about how we deal with the possibility that an redeployment
+  might overwrite users' changes to Ansible-originated pages.
+
 ## 2019-11-11 Jeff/Frank/Karl check-in.
 
 These are combined notes from the Frank/Karl internal check-in of this
