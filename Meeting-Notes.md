@@ -1,7 +1,91 @@
 # Meeting Notes
 
-As of 2019-09-19, we've started keeping meeting notes here in the
-wiki.
+We keep project meeting notes here in the wiki.  Meetings are shown in
+reverse chronological order, that is, newest on top.
+
+## 2019-11-15 Jeff/Frank/Karl check-in.
+
+* **Proposal swap**
+
+  *Problem*: Proposal numbers 8782 (ranked #56) and 9234 (ranked #130)
+  are duplicates.  
+
+  *Solution*: Remove 9234 from Torque, but don't then shift other
+  proposals; instead, eligible wildcards will just go to rank #201
+  now.
+
+  Frank said he will delete proposal 9234 from the production wiki
+  manually, remove the corresponding 9234 line in the Wise Heads
+  spreadsheet, and in `compose-csvs` change the threshold from 
+  "<= 200" to "<= 201".  Then re-running the proposal ETL pipeline
+  should Do The Right Thing.  This should all happen by some time
+  tomorrow (Saturday) morning.
+
+* **New Okta group**
+
+  The three groups we currently have are:
+
+    - *Board Members* (MacFound board members)
+    - *Pseudo Board Members* (people who offer support to the board)
+    - *LFC Torque* (staff from LFC and MacArthur)
+
+  We'll create a new group:
+
+    - *LFC Torque Admin* (same as "LFC Torque" but can also view
+       Wildcard selections.)
+
+  People in this group are senior LfC staff, and Frank.
+
+  Jeff will email Keith to get that group created, and to let Keith
+  know that Frank should be in that group.
+
+  This new access control group is not needed by Monday; by Wednesday
+  is fine.
+
+* **Decisions about who can edit what**
+
+  - *Regular pages*: Everyone can edit, including board members.
+
+  - *System pages* (pages that begin with "`MediaWiki:`", e.g., the
+     sidebar): Only "LFC Torque" and "LFC Torque Admin" can edit
+
+  - *Generated pages* (e.g., category pages, proposal pages, and
+    TOCs): No one can edit these.
+
+* **Priorities for Monday**
+
+  - Absolutely needed:
+    + Update PickSome to have "Select Wildcards" be the verbiage.
+    + Show rank and total scores in snapshot box.
+    + Change title of "Evaluation" section to "Peer to Peer Review".
+
+  - These would be really good to have:
+    + Create countries/subregions categorization.
+    + Use domain specific words in category pages.
+    + Auto generate interesting lists of categories.
+
+  - Nice to have:
+    + Insert pdf page breaks before comments sections.
+    + Make proposals non editable by anyone, enable board members to edit other pages.
+    + Give LFC top 200 proposals in csv form (maybe after monday?).
+
+* **New feature: "Related Proposals" section in each proposal page**
+
+  If Frank has time, he will add a new "Related Proposals" section to
+  each proposal page.  Within that new section is a subsection for
+  each axis of relatedness (i.e., category) that can connect
+  proposals, like SDG, Country, Region, etc.  (In other words, each
+  subsections is similar to a corresponding Category page.)  The idea
+  is to remove one click from the path of getting from a given
+  proposal to all the other proposals related to it in a certain way.
+
+* **Accessibility tester Bruce Paul is ready.**
+
+  Frank, I'll send you a private email about this.  Bruce Paul will do
+  some a11y testing for us, and he is ready to receive login
+  information for the dev wiki once the dev wiki is up-to-date.  Bruce
+  and I have already arranged a wiki user password for him; my
+  followup email will explain to you where to find it.
 
 ## 2019-11-14 Frank/Karl check-in.
 
