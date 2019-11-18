@@ -3,6 +3,146 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## 2019-11-18 Consolidated notes from various meetings on demo day.
+
+Today is demo day.  Frank and Karl had some conversations in the
+morning, then Jeff and Karl checked in, then Frank and Karl checked in
+again about what Jeff and Karl checked in about, and then they checked
+in again later.  Got that?  Good.  Below are the consolidated notes
+from all of this.
+
+* SDGs are fixed.  Yay.
+
+* Added visual indicator of wildcard eligibility.
+
+  On all TOC pages and in each proposal's snapshot.
+
+* TOC pages now label the rank numbers with the word "rank".
+
+* TOC pages now show group counts in parentheses.
+
+  Including on the Countries and Regions TOC page, where the group
+  count is shown for each grouping level.
+
+* Bibliography sections are now more readable.
+
+  Frank noticed that in the source data, the bibliography column has a
+  line-break pattern that's reliable enough to use as a delimiter.
+  We're now taking advantage of that, so that the formatting of the
+  "Bibliography" section on each proposal is more readable than
+  it used to be.
+
+* Use "Topic_TOC" page as the "Proposals by Topic" page now.
+
+  "Topic_TOC" is now used where we used to use "2010_100&Change_TOC".
+  We've updated the Sidebar, and also added a new "Proposals by Topic"
+  entry to the
+  [Lists](https://torque.leverforchange.org/lfc/index.php/Lists) page,
+  pointing to
+  [Topic_TOC](https://torque.leverforchange.org/lfc/index.php/Topic_TOC).
+
+* Removed "Download as PDF" from the production sidebar.
+
+* Jeff has confirmed that production sidebar is as he wants it.
+
+* Jeff's ability to edit the sidebar is restored (_nostra culpa_).
+
+* We made a server [landing page](https://torque.leverforchange.org/).
+
+  It still needs to get ansibilized, and Frank/Jason/Karl will figure
+  out the right place to put the template -- it's for the whole
+  server, not just for one specific wiki.  See `/var/www/html/README`
+  for notes.
+
+* Two proposals have anamoulous coding errors.  Can we fix in source data?
+
+  These are mentioned in
+  [Feature Requests](https://macfound.opentechstrategies.com/lfc/index.php/FeatureRequests):
+
+  - See the Organization Name in the snapshot for proposal 829.
+  - Search for "xx x x x x x x x xx xxx" and "#NAME?" in proposal 5539.
+
+  We've confirmed that these issues are in the source data.  We would
+  very much prefer to get these corrected at the source (i.e., for LfC
+  to give us updated spreadsheets with these fixed), because that's
+  always better than having Yet Another Special Case in our ETL code.
+
+* Faceted search by category (a.k.a multi-category search) will be done later.
+
+* Some symlinks in /var/www/html/ have double slashes in their targets.
+
+  Although the double slash has no consequences that we know of, Frank
+  will update the scripts to know which side is responsible for
+  carrying the slash, so we don't get this side-effect when
+  concatenating path components.
+
+* "Population_TOC" is postponed.
+
+   This came in too late to be done for demo.  
+
+   See this mail for details of what it is:
+
+   ```
+     From: Jeff Ubois
+     Subject: Category pages 
+     To: Karl Fogel, Frank Duncan
+     Date: Mon, 18 Nov 2019 15:08:16 +0000
+     Message-ID: <B4654D8D-8448-45DF-A713-E8A136929F0E@macfound.org>
+   ```
+
+* In the long run, LfC needs its own dedicated staging server.
+
+  LfC really needs second production (i.e., customer staging) instance
+  server, where they can do work and then "promote" it to the
+  Board-facing production server.
+
+  ```
+    From: Jeff Ubois
+    Subject: Re: 11/17 Morning Update
+    To: Karl Fogel
+    CC: Frank Duncan
+    Date: Mon, 18 Nov 2019 02:24:14 +0000
+    Message-ID: <A304BE74-622C-4DE6-AF41-8FED379B6C4B@macfound.org>
+  ```
+
+  We should discuss soon setting up and maintening another instance.
+
+* "Lists organizing Wild Card Eligible Proposals" is postponed till after demo:
+
+  On the
+  [Feature Requests](https://macfound.opentechstrategies.com/lfc/index.php/FeatureRequests)
+  page, we haven't yet implemented these and won't until after demos:
+
+  - Wild Card Eligible Proposals Comparable to Top 100 Proposals
+  - Wild Card Eligible Proposals Ranked Highly by Applicant to Applicant Review Panel
+  - Wild Card Eligible Proposals That Did Not Score Highly in Applicant to Applicant Review
+  - Wild Card Eligible Non-US Based NGO-led Projects
+
+* "Lists organizing All Proposals", however, is done.
+
+  To the best of our knowledge, all of these are done now:
+
+  - Top Ranked by Geography
+  - Top Ranked by Field
+  - Top Ranked by SDG
+  - Top Ranked by Organization-Type
+  - Top 200 Proposals from 2016 100&Change Competition (LFC to provide)
+
+  For that last one, LfC decided just to leave the 2016 proposals on
+  the old site and have people refer there if they need to.
+
+  For "Field", that's just the
+  [Topic_TOC](https://torque.leverforchange.org/lfc/index.php/Topic_TOC)
+  page.
+
+  For "Organization-Type", the 
+  [For Profit](https://torque.leverforchange.org/lfc/index.php/For_Profit) 
+  organization list page does what they need.
+
+* Confidential to OTS: double-check on backups for the production server.
+
+  Karl will do with Jason.
+
 ## 2019-11-15 Jeff/Frank/Karl check-in.
 
 * **Proposal swap**
