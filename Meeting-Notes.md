@@ -3,6 +3,92 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## 2019-11-20 Consolidated notes from various Regina/Frank/Karl meetings.
+
+Consolidated notes from today's various meetings, in preparation for
+Board Wild Card Selection going live tomorrow.
+
+* Diagnosed the page-link capitalization problem and fixed.
+  
+  Look for the slew of edits by Regina and Karl this afternoon on the
+  [Lists and Collections](https://torque.leverforchange.org/lfc/index.php/Lists) 
+  page and all will become clear.
+
+* Reformatted the [Comparable Proposals](https://torque.leverforchange.org/lfc/index.php/Comparable_proposals) page.
+
+  Regina and Karl did this together.
+
+* Proposal 9234 (the duplicate) is still found in some hand-written lists.
+
+  Regina will find those and take care of them.
+
+* Put a space into "Wild Card" (singular and plural).
+
+  Regina and Karl did this in the Sidebar where we could.  Frank will 
+  take care of the necessary updates to the extension to finish the job.
+  Note that the "[EligibleWildcards](https://torque.leverforchange.org/lfc/index.php/EligibleWildcards)"
+  page is now "[Eligible_Wild_Cards](https://torque.leverforchange.org/lfc/index.php/Eligible_Wild_Cards)"
+  (and some code which looks for that specific page will therefore
+  need to be adjusted, but Frank's on it).
+
+* Move "Wildcards" above "Print/Export" in the Sidebar
+
+  Frank will do.
+
+* Make "Tools" section in Sidebar not be shown to Board members.
+
+  We'll try to do that, but not promising it.
+
+* In Sidebar, changed "Main page" to "Main Page".
+
+  In the [Sidebar control page](https://torque.leverforchange.org/lfc/index.php/MediaWiki:Sidebar)
+  that item is `mainpage|mainpage-description`.  That's because the
+  "mainpage-description" variable exists for
+  internationalization/localization.  So Frank just changed it to
+  "Main Page" and now it's done.
+
+* Protect against editing of generated pages.
+
+  For example, the TOC pages got hand-edited to undo the
+  text-justification of the rank number in some cases.  Was this
+  deliberate?  It's fine, but it also raises the larger question of
+  whether generated pages should be hand-editable.
+
+  Decision by Regina: make them not be editable.
+
+  Frank is changing the system so that generated pages will not be
+  editable by anyone except the local-login "Admin" user.  (Technical
+  note: he's doing this by having csv2wiki make an API call that says
+  "make this page read-only".)
+
+* Normal login and user-masquerade ability for Karl
+
+  Frank is doing this, so that Karl can view things as a Board Member
+  would see them.
+
+* Fixed rank number formatting on the [Exemplary](https://torque.leverforchange.org/lfc/index.php/Exemplary) page.
+
+  Karl did this manually (i.e., via Emacs)
+
+* Regina will tell MacFound IT when Board members should get access
+
+  MacFound IT will give them the necessary Okta chiclet.
+
+* Monday morning, Dec. 16th, Board Member access will be shut off.
+
+  Regina will tell MacFound IT to make sure the Okta chiclet goes away
+  at that time, and Frank will flush any cookies early Monday morning
+  so that any ongoing sessions get shut out.  Frank will
+  email Regina and Karl when he has done so.
+
+* Long term: OTS to Look into whether MediaWiki page titles can be case-insensitive.
+
+  Apparently the answer is yes: they can be case-insensitive, however
+  transitioning to case-insensitivity from an existing wiki might
+  require a multi-step dance.  Some information is
+  [here](http://web.archive.org/web/20130903091137/http://itw3.com/en/Disabling_MediaWiki_case_sensitive_URLs)
+  and [here](https://stackoverflow.com/questions/17608464/having-lower-case-page-titles-in-mediawiki).
+
 ## 2019-11-18 Consolidated notes from various meetings on demo day.
 
 Today is demo day.  Frank and Karl had some conversations in the
