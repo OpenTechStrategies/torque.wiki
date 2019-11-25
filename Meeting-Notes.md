@@ -3,6 +3,40 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## 2019-11-25 Frank/Karl sync-up meeting during Wild Card Selection period.
+
+* Local login for sysops is done.  Account creds are in the usual place.
+
+* Making generated pages read-only for everyone except the `LFC Torque
+  Admin` group and MediaWiki sysops (i.e., those who log in via the
+  special local URL with password) is done and tested on staging.
+  Frank will deploy tomorrow morning.
+
+* Wild Card Selections are no longer visible to staff in the 
+  `LFC Torque` group.
+
+* Frank will coordinate with Bruce on accessibility testing and to
+  give Bruce feedback on his draft report.  Will offer to phone.
+
+* Karl will check in with Regina to make sure everything's going well
+  with the Board's use of the system.
+
+* These data files will go into the MacFound repository:
+  - Subregions declaration spreadsheet (what countries go in what regions),
+  - SDG numbering spreadsheet
+  - Populations spreadsheet
+
+* Priorities for items from last Wednesday (from right before going live):
+  - Allowing Board Members to edit non-generated-pages
+  - 200 proposals in CSV form
+  - Reconfiguring Backups: Karl to work with Jason and Frank on this
+  - Force embedded videos to start from the right video
+  - Flask App
+  - Deferred for now:
+    + UI indication that a Wild Card has been chosen
+    + Related Proposals: shelve for now
+    + Deferred until Jason and Frank and OTS decide
+
 ## 2019-11-20 Consolidated notes from various Regina/Frank/Karl meetings.
 
 Consolidated notes from today's various meetings, in preparation for
