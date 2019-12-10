@@ -3,6 +3,80 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## 2019-12-09 Frank/Karl check-in.
+
+* Jeff asked about consolidated feed of all comments.
+
+  Reqs exploration needed: what is this really for?  Let's outline the
+  problem definition first and then see if this is the right solution.
+  It's not technically hard to do -- all the information is in a
+  database -- but we should grok out what's actually needed here.
+
+  Karl will follow up with Jeff.
+
+* Viewing login stats
+
+  Jeff said re "Board members group — is it set up": "No complaints,
+  but I don't see it as I do lfc torque and lfc torque admin."  Frank
+  responded "Incidentally, this statistics page is fixed now because
+  I'm doing a bit more preloading of permissions in LocalSettings
+  meaning that MediaWiki knows about valid groups."
+
+  If LfC's need was to find out which Board Members have used the
+  system at all, then yes, this need is now met.  If it was deeper
+  than that, like a need to know what activities they've engaged in,
+  then we need to talk about it.
+
+  Karl to find out if LfC's needs were met here.
+
+* Regina's request that "No Wild Card Pseudo Board Members" group be on roadmap
+  
+  (See thread "VoiceCloud Message From: ...")
+
+* Notes feature?
+
+  We don't have it right now; could go on roadmap.  It's trivial to
+  code, but non-trivial to design the right UX.  And it might be that
+  there is not really a better solution than people just keeping a
+  file of their own notes on their own computer.
+
+  (See thread "Re: Fwd: Wild Card system access = immediate questions")
+
+  Karl to talk to LfC, and/or add it to the roadmap.
+
+* Top 200 output with wisehead info
+
+  Jeff says: One complete table with everything would be useful. There
+  will be other applications where judge data is not wanted or needed,
+  but I can delete columns as needed.
+
+  Frank said "There's some requirements gathering here, but I can just
+  dump out my best guess and move on.  (requirements gathering is for
+  things like "what should the column header name be for P2P review
+  Impactful comments), etc.
+
+  (see thread "Top 200 output")
+
+  Frank to do this, and to make educated guesses about column names
+  for the new columns.  We will always deliver fully-unique column
+  names.  Frank will check that we're also receiving that, within each
+  spreadsheet we get from them (Karl thinks we are; Frank isn't sure,
+  though, so we decided to check).
+
+* Agenda for upcoming LfC/OTS check-in
+
+  - API-based access to clean data
+
+  - geocoding, subregions, etc
+
+  - quickly setting up custom wikis for other donors
+
+  - tech review going down non-optimal email-based path
+
+  - Reminder: Early morning of Monday Dec. 16th Frank will close the
+    Okta-enabled logins.  Board Members will not be able to log in,
+    and existing logins will be forcefully expired; MacFound is
+    expected to have disabled on the Okta side.
 ## 2019-11-25 Frank/Karl sync-up meeting during Wild Card Selection period.
 
 * Local login for sysops is done.  Account creds are in the usual place.
