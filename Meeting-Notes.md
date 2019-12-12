@@ -3,6 +3,79 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## 2019-12-12 Frank/Karl check-in.
+
+* Implementing Wild Card freezing.
+
+  Confirmed how we'll implement Wild Card freezing: the authz callback
+  will take a new `action` parameter (value would be, e.g., "add" or
+  "remove").  That way we can implement various kinds of freezes, and
+  authorize future actions that go beyond addition or removal.  The
+  freeze we're implementing here will just return Boolean false for
+  both of the current action types, of course.
+
+  Frank is working on this now as his next priority; it will be ready
+  for Monday and he will turn on the freeze early Monday morning.
+
+* Make sure `LFC Torque Admin` can still add/remove Wild Cards.
+
+  This is in anticipation of LfC's need to possibly change Wild Cards,
+  at the Board's request, after the official Wild Card selection
+  period is over and Wild Cards are frozen.
+
+  Karl to tell Jeff about this.
+
+* Showing Wild Card and Comments activity.
+
+  Frank pointed out that the usual `Recent Changes` pages is a
+  security hole, since everyone can see those.  Instead, we'll have
+  PickSome and TeamComments emit custom events, and have an
+  LfC-specific configuration that watches for and logs those events to
+  a special database, and have a single authz-controlled page where an
+  LfC Torque Admin (Jeff, Regina, et al) can view the record.
+
+  Frank will capture this design in a new issue, and put the `blue
+  sky` label on it.
+
+* Confirmed that first-time logins are shown on the ListUsers page.
+
+  Frank confirmed that the "Created on" language on
+  [`Special Pages -> User List`](https://torque.leverforchange.org/lfc/index.php/Special:ListUsers)
+  means what Jeff correctly speculated it means: when a user logs in
+  for the first time through pluggable-authn, Mediawiki it creates a 
+  new entry in the users table, and that's the event shown here.
+
+  Karl to tell Jeff this is confirmed.
+
+* Comments feed: talk to LfC about whether we should do it.
+
+  Frank points out there has so far been one comment left in the
+  entire wiki.  Given that, is it worth implementing this?
+
+  Karl to ask Jeff how much they still want this feature.
+
+  Frank and Karl agreed that if we implement this, the presentation of
+  the feed would just be a list of proposal pages (just the title, as
+  a link to the proposal page), and under each item in that list would
+  be all the comments associated with that proposal.  The lOrdering of
+  the top-level list would be by most recently left comment, and the
+  most recently commented-on proposal page would be first (that is,
+  reverse chronological for the top level, though comments themselves
+  would be shown in regular chronological order of course).
+
+* Karl will follow up with Laia et al about next week's meeting.
+
+  Tuesday and Thursday are best for OTS.
+
+* Do we receive normalized geographic information?
+
+  Karl to check with Jeff, Laia and Gordon: 
+
+  For Geo stuff, will we (OTS) get pre-normalized / pre-vetted stuff
+  that already matches GeoNames (e.g., either a name that's a perfect
+  string match for a known GeoName, or perhaps even just a GeoName
+  numeric ID), or are we going to have to normalize fuzzy input data?
+
 ## 2019-12-11 Jeff/Karl sync-up after Candid call
 
 Don't shut off Board access on Monday, just freeze Wild Card
@@ -149,14 +222,9 @@ needs.
 
   (see thread "Top 200 output")
 
-  Frank to do this, and to make educated guesses about column names
-  for the new columns.  We will always deliver fully-unique column
-  names.  Frank will check that we're also receiving that, within each
-  spreadsheet we get from them (Karl thinks we are; Frank isn't sure,
-  though, so we decided to check).
-
-  DECISION: This is on hold / nice-to-have.  Don't do it right now,
-  but it might be nice to have later, and LfC will let OTS know if so.
+  DECISION: Jeff says this is on hold / nice-to-have.  Don't do it
+  right now, but it might be nice to have later, and LfC will let OTS
+  know if so.
 
 * Agenda for upcoming LfC/OTS check-in
 
