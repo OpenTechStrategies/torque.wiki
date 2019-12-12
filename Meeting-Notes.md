@@ -3,7 +3,79 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## 2019-12-11 Jeff/Karl sync-up after Candid call
+
+Don't shut off Board access on Monday, just freeze Wild Card
+selection.  Karl to tell Frank.  If LfC is going to change its mind on
+this, they will notify OTS before Friday.
+
+See also the 2019-12-09 entry for some inline notes where questions
+raised then got answered today -- search for "2019-12-11" there.
+
+## 2019-12-11 Candid / LfC / OTS roadmap planning call.
+With Laia Griñó, Gordon Green, Jeff Ubois, Karl Fogel.
+
+Original agenda, for reference:
+
+  - Are we correct to go with country, state, district level coding
+    worldwise?
+
+  - Is there a service, such as Geonames, we should reference, or are
+    we better off working with CSV files and lists?
+
+  - Is there a single set of numeric country codes we should
+    reference?
+
+  - Are there recommended designs for gathering geographic
+    information?
+
+  - Is Geonames the best way to synch the data we gather with other
+    Candid databases?
+
+  - What might a path to a working system look like, if we are
+    starting now with a csv file?
+
+  - How will our choices affect the experience of applicants, and the
+    experiences of people looking to compile lists of projects based
+    on their location?
+
+  - How do we handle ad hoc categorizations, such as regions, or
+    "places" that are in the gazetteer such as "space?"
+
+Jeff: Incoming data is not ideal because intake UI may not be asking
+the right questions re geolocation data.  Tension between using
+existing standards vs having everything "just right for us".
+      
+Gordon: We use GeoNames primarily and they have a pretty good set of
+APIs.  But GeoNames has some limitations and we have mechanisms for
+dealing with that: we have internal identifiers that match up to
+GeoNames for basic stuff (cities, countries, etc).  But there are
+entities (e.g., census names) that don't exist in GeoNames -- we use
+our own internal identifiers for that.  And then there are some things
+that exist in GeoNames but that we have different definitions for,
+like "Europe".  However, our direction is to move more toward
+GeoNames's standards.  GeoName does have a lot of stuff: regions, zip
+codes, congressional districts (we believe), etc.  Laia says it's
+increasingly difficult to maintain one's own standard -- better to
+move to GeoNames.
+
+Ultimately we decided on the following for LfC data:
+
+* USA: Country + Admin1 + Admin2
+* Rest of the world: Country + Admin1 
+
+Gordon sent these GeoNames links:
+
+* https://www.geonames.org/export/geonames-search.html
+* https://www.geonames.org/export/place-hierarchy.html#hierarchy
+
+Then we talked about APIs in general, and we agreed to have a tech
+team conversation next week to make sure OTS implements what Candid
+needs.
+
 ## 2019-12-09 Frank/Karl check-in.
+
+* For API, include all data and all applications (even incomplete ones)
 
 * Jeff asked about consolidated feed of all comments.
 
@@ -12,7 +84,13 @@ reverse chronological order, that is, newest on top.
   It's not technically hard to do -- all the information is in a
   database -- but we should grok out what's actually needed here.
 
-  Karl will follow up with Jeff.
+  Karl later (2019-12-11) followed up with Jeff and got this answer:
+
+  Yes, any Board Member or LfC Torque Admin staff member (i.e.,
+  super-powered staff member) can see the feed, and it should be a
+  Special Page, like
+  "[recent changes](https://torque.leverforchange.org/lfc/index.php/Special:RecentChanges?hidebots=1&limit=50&days=7&enhanced=1&urlversion=2)"
+  but its own separate page (don't mix it into Recent Changes).
 
 * Viewing login stats
 
@@ -27,11 +105,24 @@ reverse chronological order, that is, newest on top.
   than that, like a need to know what activities they've engaged in,
   then we need to talk about it.
 
-  Karl to find out if LfC's needs were met here.
+  Karl later (2019-12-11) followed up with Jeff and got more specific:
+
+  Is Mediawiki collecting what we want on
+  [`Special Pages -> User List`](https://torque.leverforchange.org/lfc/index.php/Special:ListUsers)?
+
+  Karl to check with Frank: are we *sure* this list lists everyone who
+  has logged in?  (Meanwhile, Jeff is checking with Keith and Chris whether
+  they can get that information from the Okta side.)
+
+  Also, can we make sure that choosing Wild Cards or making comments
+  is counted as activity by MediaWiki?
 
 * Regina's request that "No Wild Card Pseudo Board Members" group be on roadmap
   
   (See thread "VoiceCloud Message From: ...")
+
+  Karl filed blue-sky ticket [#15](https://github.com/OpenTechStrategies/torque/issues/15)
+  for this on 2019-12-11.
 
 * Notes feature?
 
@@ -42,7 +133,8 @@ reverse chronological order, that is, newest on top.
 
   (See thread "Re: Fwd: Wild Card system access = immediate questions")
 
-  Karl to talk to LfC, and/or add it to the roadmap.
+  Karl filed blue-sky ticket [#16](https://github.com/OpenTechStrategies/torque/issues/16)
+  for this on 2019-12-11.
 
 * Top 200 output with wisehead info
 
@@ -63,20 +155,43 @@ reverse chronological order, that is, newest on top.
   spreadsheet we get from them (Karl thinks we are; Frank isn't sure,
   though, so we decided to check).
 
+  DECISION: This is on hold / nice-to-have.  Don't do it right now,
+  but it might be nice to have later, and LfC will let OTS know if so.
+
 * Agenda for upcoming LfC/OTS check-in
 
   - API-based access to clean data
 
-  - geocoding, subregions, etc
+    Action item here is talk to Laia's tech team at Candid next week
+    and understand what they will need from an API.
 
-  - quickly setting up custom wikis for other donors
+  - Geocoding, subregions, etc
 
-  - tech review going down non-optimal email-based path
+    No action item here right now.
 
-  - Reminder: Early morning of Monday Dec. 16th Frank will close the
-    Okta-enabled logins.  Board Members will not be able to log in,
-    and existing logins will be forcefully expired; MacFound is
-    expected to have disabled on the Okta side.
+    Some possible future uses of geographic information:
+      + Identify donors interested in a geo area
+      + Assign proposals based on interest/expertise in a geo area
+      + Region-level interest (e.g., Asian Philanthropy Network)
+
+  - Quickly setting up custom wikis for other donors
+
+    Didn't get to discuss this in the 2019-12-11 followup meeting with
+    Jeff, but we now it's coming and we're ready to do it.
+
+  - Tech review going down an email-based path
+
+    Decision: That's okay.  This was discussed internally already.
+    Getting the tech reviewers into the wiki, with Okta integration,
+    would be too complex.  The tech review process is very ad hoc.  We
+    will just upload the tech reviewer's reviews as attachments
+    (probably Word documents) to corresponding wiki pages.  The files
+    will have easy-to-parse names like `8076_TR.pdf`.
+
+  - Frank was going to close all Board access early on the morning of
+    Monday Dec. 16th (close their Okta-enabled logins).  In the
+    2019-12-11 followup call, Jeff said don't do that, just freeze
+    Wild Cards.  Karl will let Frank know.
 ## 2019-11-25 Frank/Karl sync-up meeting during Wild Card Selection period.
 
 * Local login for sysops is done.  Account creds are in the usual place.
