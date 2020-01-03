@@ -3,6 +3,54 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## 2020-01-02 Frank/Karl check-in
+
+* Delivering torquedata api on January 13th for v1
+
+* Set up authentication to come from mediawiki so macfound (mainly Jeff) can edit
+  * Need to set up authentication about who can view that page
+  * Will be two part: one part of the scheme will be in torquedata, where permissions
+    sets can be set up.  another part will be in mediawiki, which assigns
+    mediawiki group, or user, to a permission set.
+
+* Authentication system for api to use just htpasswd and htaccess for right now
+
+* Candid will get us a updated cleaned spreadsheet (Karl to follow up)
+
+* Going to do full template system in mediawiki for v1.  Will update mediawiki
+  to use this system soon after
+
+* Frank to bluesky all outstanding issues that were on his plate
+  * Comment feed
+  * Personal comments
+  * Comments special page
+  * Related proposals
+
+* Karl to follow up on Bruce accessibility analsysis
+
+## 2019-12-23 Frank call with Solutions Bank
+
+* Some fields will need to be formalized
+
+  We need to have fields be useable beyond just strings, and so they will
+  need to be fixed in case there are deviations.  Who is going to do this?
+  (Answer: Candid will be doing this by providing us a fixed up spreadsheet)
+
+* We'll be using json
+
+* Accessible on the open web.  Authentication is currently an open question, options include
+  
+  * IP address (hard pass from Karl)
+  * Okta where we authenticate
+  * Okta where they authenticate and pass us token
+  * Internal database
+
+* There are no requirements related to the test data
+
+* Full set or restricted set (Karl says full set)
+
+  
+
 ## 2019-12-12 Frank/Karl check-in.
 
 * Implementing Wild Card freezing.
