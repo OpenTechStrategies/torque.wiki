@@ -3,6 +3,12 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## 2020-01-09 Frank/Karl discussion about API and cleaned-up spreadsheet.
+
+* Laia Grino's mail and how we should process the spreadsheet she sent.
+
+* API discussion
+
 ## 2020-01-02 Frank/Karl check-in
 
 * Delivering torquedata api on January 13th for v1
