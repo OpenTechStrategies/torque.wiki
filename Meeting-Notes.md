@@ -3,6 +3,45 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## 2020-02-03 Laia/Jeff/Frank/Karl discussion about API issues.
+
+* Fields missing from API that Candid would like to have.
+
+  We know there can be up to 5 current locations and 5 future
+  locations, but the API only shows 1 of each.  It should show all of
+  each (all ten, in total).  We will make all of those columns
+  available.
+
+* Displaying rank.
+
+  In SolutionsBank, Candid wants to designate them as
+  "honorees", "finalists", and "awardees", so they need to know which
+  proposals are in which categories.  This information will be present
+  (in the appropriate column(s)) and the API will be able to offer it,
+  we all agree, and we further agree that we don't have it yet :-).
+
+* How many proposals to show in SolutionsBank?
+
+  478 is the number that made it through admin review process.
+
+  456 is the number that made it through peer review process.
+
+  Frank will narrow the filter so that just the 456 are visible to
+  Candid via the API.
+
+* EIN issue resolved.
+
+  Candid says it looks like they're getting the Org ID type, 
+  but not the actual ID?  Frank and Laia got this straightened out.
+  Karl didn't catch what the solution actually was, but he has full
+  confidence in everyone else on the call.  Ahem.
+  
+* Frank noted to Jeff that some of the corrections involved title changes.
+  Explained placeholder workaround and future solution involving
+  mediawiki redirects.
+
+* Andrew's using the API via Mediawiki PHP SDK, just FYI.
+  
 ## 2020-01-09 Frank/Karl discussion about API and cleaned-up spreadsheet.
 
 * Laia Grino's mail and how we should process the spreadsheet she sent.
