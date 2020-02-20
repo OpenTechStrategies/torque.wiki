@@ -3,6 +3,22 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## 2020-02-20 Frank/Karl Meeting about search functionality.
+
+Current state: vast brokenness, not useful.  
+
+First-pass solution: just clear away the current brokenness and get
+simple case-insensitive word-based searching working.  We'll discuss
+fancier search capabilities later; for now, top priority is to make
+search behave in a reasonable and expected way for users who are doing
+basic searches.  Communicated plan to Jeff 
+[in Zulip](https://chat.opentechstrategies.com/#narrow/stream/45-Lever-for.20Change/topic/search/near/78310).
+
+We thought of using [Whoosh](https://pypi.org/project/Whoosh/), but
+later Frank said "Actually, looking at this, I think I'm just going to
+do the indexing thing I was talking about on phone.  One index for
+each group.  Looks like it's super straightforward."
+
 ## 2020-02-03 Laia/Jeff/Frank/Karl discussion about API issues.
 
 * Fields missing from API that Candid would like to have.
