@@ -8,16 +8,17 @@ reverse chronological order, that is, newest on top.
 Current state: vast brokenness, not useful.  
 
 First-pass solution: just clear away the current brokenness and get
-simple case-insensitive word-based searching working.  We'll discuss
-fancier search capabilities later; for now, top priority is to make
-search behave in a reasonable and expected way for users who are doing
-basic searches.  Communicated plan to Jeff 
+simple case-insensitive word-based searching working, probably using
+[Whoosh](https://pypi.org/project/Whoosh/).  We'll discuss fancier
+search capabilities later; for now, top priority is to make search
+behave in a reasonable and expected way for users who are doing basic
+searches.  Communicated plan to Jeff 
 [in Zulip](https://chat.opentechstrategies.com/#narrow/stream/45-Lever-for.20Change/topic/search/near/78310).
 
-We thought of using [Whoosh](https://pypi.org/project/Whoosh/), but
-later Frank said "Actually, looking at this, I think I'm just going to
-do the indexing thing I was talking about on phone.  One index for
-each group.  Looks like it's super straightforward."
+Frank later remarked "Actually, looking at this, I think I'm just
+going to do the indexing thing I was talking about on phone.  One
+index for each group.  Looks like it's super straightforward ... to
+just create whoosh indexes per group."
 
 ## 2020-02-03 Laia/Jeff/Frank/Karl discussion about API issues.
 
