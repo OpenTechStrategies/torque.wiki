@@ -3,6 +3,127 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## 2020-02-21 Jeff/Frank/Karl discussion re templates and competitions
+
+* Template design
+
+  DISCUSSION:
+
+  Jeff said that they need to be able to adjust the templates b/c
+  they're going to be dealing with idiosyncratic needs.  There are
+  lots of requests for "I'm going to this meeting about health care,
+  so show me all the proposals about health care".  Thus book printing
+  is just one case of handling custom requests for information.  If
+  they'd be sharing the book publicly, for example, they know they
+  don't want judges' comments to shown.
+
+  DECISION:
+
+  Templates will be their own thing (which was the way we'd been
+  leaning anyway).  Templates will be in their own section on the
+  admin page, i.e., there will *not* be a default template associated
+  with each authentication group anymore.  There will just be an
+  arbitrary number of named templates that the Torque admin(s) create
+  based on their instance's specific needs.  Field-level access
+  control happens within each template, using per-field conditionals
+  chosen by the template author.
+
+  The available templates will be listed in a section in the left nav
+  column.  A logged-in user can choose which template they're viewing
+  things with.  You might switch to a particular template for
+  book-printing, or for giving a public presentation, for example.  If
+  you don't want to show (say) judges' comments, then you use a
+  template that doesn't include those comments.
+
+  When a user chooses a template, that choice persists according to
+  the Principle Of Least Surprise: for example, if someone is giving a
+  public presentation, and they log out and log back in (accidentally
+  or intentionally), then the template they were using in the previous
+  session should still be active.  There is some careful thinking to
+  do here about associating template choice with session cookie vs
+  associating template choice with the user in some kind of internal
+  database record that remembers the "most recently chosen template"
+  in case no overriding cookie indicator is found.  We need to sort
+  out the details of this, and our guiding concerns in doing so will
+  be security and the Principle Of Least Surprise.
+
+  (Also, an idea: We didn't discuss this in the meeting, but there's a
+  possibility for users eventually to be able to define their own
+  templates, without involving an admin.  We won't be implementing
+  that right now.  I'm just noting it here so I can look prescient
+  later.)
+
+  Btw, Frank confirmed that JSON API output is not done via a
+  template.  We just return the authz-permitted fields in a
+  straightforward dictionary-style JSON document.
+
+* Multiple competitions: do we use multiple instances of Torque?
+
+  DISCUSSION:
+
+  Each competition is likely to have some tweaks to the templates.
+  Jeff says that nobody but Jeff cares about having one giant wiki to
+  rule them all.
+
+  DECISION:
+
+  In general, we'll decide an _ad hoc_ basis whether or not to set up
+  a new Torque instance for a new competition or for a new
+  organization that may have multiple competitions.  It depends a lot
+  on authentication/authorization/administration needs, and on how
+  advantageous it might be to have unified logging.
+
+  However, within a given instance (e.g., the LfC) instance, we will
+  start using Mediawiki namespaces to keep competitions separate from
+  each other.  We're not doing that right now, and when we introduce
+  it it may have some URL implications, so we'll need to think through
+  the transition, but we're pretty sure it's an overall win and that
+  it will make hosting multiple competitions in the same Torque
+  instance easier.
+  
+* Immediate priorities
+
+  What we expected: Finish search feature, then do logging feature.
+
+* Medium-term priorities
+
+  - Next feature coming up: extension for Board Members to distribute
+    10 points each across the ten finalist proposals.  We will
+    probably generalize the PickSome extension to be able to do this
+    too, rather than write a whole new extension.
+
+  - Soon we'll discuss preparing for the next competition.  We're not
+    sure who it will be yet.  Jeff will keep us in the loop.
+
+Frank and Karl had some internal followup discussion about search
+design after Jeff had to leave for his next meeting.
+
+* Search on all authz-permitted columns, independently of template.
+
+  This has the interesting implication that a search on "foo" might
+  return result pages where "foo" is not visible in the page (because
+  the current template does not include the column(s) where "foo"
+  appears and those columns are responsible for the match.
+
+  We think that in practice that this will not lead to confusing
+  search results, because most of the time people are searching on
+  words or phrases that they've seen in a page (e.g., "health care").
+  Varying search results by template would be too weird; what if you
+  do a search and then switch templates while viewing the result set
+  -- should the membership of the result set change?  Heck no.
+
+  This means that under the hood Frank will be having Whoosh
+  essentially do foreach loop over each column.
+
+* Memory usage and search indexes
+
+  We may just build one search index per authz group, because that's
+  the easiest way to get the right behaviors.  This will not be a
+  memory problem with current data sets.  If it ever becomes a memory
+  problem, there are some obvious optimizations to make.  One of them
+  is so easy that Frank might do it on the first pass: groups that
+  have the exact same permission sets can share an index.
+
 ## 2020-02-20 Frank/Karl Meeting about search functionality.
 
 Current state: vast brokenness, not useful.  
