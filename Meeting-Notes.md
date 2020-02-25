@@ -3,6 +3,38 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## 2020-02-25 Frank/Karl discussion of search considerations
+
+   MediaWiki search is not modular in quite the way we want.  The MW
+   results are a package (the repeated search bar, content type bar,
+   create-new-page offer link, and then the actual MW search results)
+   and all of that package comes first.  Then after it come the Torque
+   results, which are implemented as a search append hook.
+
+   (Note that we're not using the pre-search hook list method, by the
+   way.  That's the list of external hooks that MW runs first.  Each
+   hook gets the search string and an output stream, and any hook can
+   use that search string to do whatever it wants -- presumably look
+   it up in some search index -- and write results to the output
+   stream, and once any hook returns False, processing stops and MW's
+   own results never even get displayed.  But, again, we're not using
+   that; we're using the append hook, which is different.)
+
+   DECISION:
+
+   For now, turn off the entire MediaWiki search results entirely.
+   Just offer the Torque results, which for now will just include
+   results in live proposal pages.  We could at some point extend
+   Torque to search within MediaWiki, though that would require some
+   contortions (Whoosh indexing changes, etc), but let's not worry
+   about for now.  It's not so to get results in non-proposal MW pages
+   right now -- the proposal pages are far more important and are what
+   the Board needs as the highest priority.
+
+   There is no limit on search results -- no pagination.  Later on
+   when someone hosts a competition with 10,000 proposals, sure, then
+   we can implement pagination.  One thing a time.
+
 ## 2020-02-21 Jeff/Frank/Karl discussion re templates and competitions
 
 * Template design
