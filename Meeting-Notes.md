@@ -3,6 +3,15 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## 2020-02-27 Frank/Jason/Karl UI discussion
+
+In the left side bar, change the "Torque" section to just "View" and
+change the two available view names to "Full" and "Redacted",
+defaulting to "Full" (formerly "Web").
+
+We discussed various other things and explored the templates, but the
+above is the main consequential outcome from this meeting.
+
 ## 2020-02-25 Frank/Karl discussion of search considerations
 
    MediaWiki search is not modular in quite the way we want.  The MW
