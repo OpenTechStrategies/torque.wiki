@@ -3,6 +3,100 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## 2020-03-03 Frank/Karl discussion about security and design
+
+We actually had two meetings, one at 11am CT and another at 5pm CT.
+In between them, Karl had a conversation with Jeff about upcoming
+requirements and competitions.
+
+Regarding security:
+
+Read permission is hard to lock down within a wiki.  There's not even
+a native way to read-lock a wiki namespace.
+The [LockDown](https://www.mediawiki.org/wiki/Extension:Lockdown)
+extension tries to solve some of these problems, but it keeps getting
+the rug jerked out from under it by MediaWiki core updates.  The
+render-page hook is not an answer, either: not everything is a render,
+and anyway that hook just returns True or False, and how that gets
+handled in a particular context is up to MediaWiki not us.
+
+Viewing logs, for example, creates authz problems.  You'd have to do
+API lockdown to authorized proposals -- really putting some guards
+around the usual MediaWiki API.  It really comes down to silo'ing wiki
+users: that's hard, especially in a multi-competition world.
+
+If we *were* going to share multiple competitions within the same
+wiki, it would involve some work and some rules:
+
+* No creating pages in the default namespace
+
+* Strict rules about creation in other namespaces (e.g., you'd get 500
+  errors if MediaWiki changed something incompatibly, rather than a
+  security hole)
+
+* Go through all the non-default namespaces MediaWiki ships with and
+  decide exactly what permission each group of users has w.r.t.  that
+  namespace
+
+* mwlib would be a superuser read-bot account
+
+* LFCTorqueAdmin and our bot accounts would retain godlike powers
+
+Another answer is to just have a separate instance per competition.
+This shifts the overhead to configuration, deployment, and maintenance
+issues, but on the other hand it solves a lot of the security issues.
+
+Note that LfC did say, when we were originally discussing these
+issues, that it's okay for anyone who can log in to the wiki to be
+able to see anything in there.  The same is not true for API users, of
+course.  And anyway we've ended up applying similar access control
+granularity and standards to the wiki as to the API, even though
+that's a bit farther than the SOW required.
+
+Anyway, after the conversation with Jeff, we (Frank and Karl) decided
+to go the latter route: one wiki per competition instance.
+
+Some random notes:
+
+Going to a specific competition URL redirects you to a specific Okta
+app (an "app" is sort of like "domain" or "instance" in the Okta
+world).  After sign-in, that app redirects you back to some
+predetermined URL (which may or may not happen to be the same as the
+original URL).  It has to work this way, obviously: for security
+reasons, the user signing in cannot specify the URL to return the
+authenticated credentials to.
+
+Lock down the MediaWiki API to prevent write operations (e.g.,
+deletion of pages).
+
+There are some design and code ownership issues with the
+one-wiki-per-competition decision.  Creating a new Torque instance
+involves these ansible roles, which have all sorts of LfC- or
+OTS-specific stuff:
+[5 ansible instances](https://github.com/OpenTechStrategies/torque/tree/master/ansible/roles).
+
+Frank will first put "/100Change2017" on the dev site
+(wiki.opentechstrategies.com) then "/100Change2020" (the latter with
+data copied from production).  Question from Karl: my actual notes
+said those two would share a wiki (presumably because their two
+competitions within the same organization).  But I think that
+reflected our old, pre-Jeff-conversation understanding, and that what
+we really decided was that each of those two competitions would still
+get their own wiki, and that our plan really is one wiki per
+competition, period, at least for now.  Karl will check with Frank and
+update this paragraph.
+
+Karl will put the 100Change2017 data into the bigdata area.  Karl told
+Frank that we don't necessarily have the 2017 attachments zipfile
+anymore, so that those might have to come from the production instance
+(on macfound.opentechstrategies.com) or from a backup thereof.
+
+## 2020-03-02 Frank/Karl high-level status and issues check
+
+Notes from this meeting have been folded in to the 2020-03-03 meeting
+above, in order to organize the material better.  It was essentially
+one meeting spread out over two days.
+
 ## 2020-02-27 Frank/Jason/Karl UI discussion
 
 In the left side bar, change the "Torque" section to just "View" and
