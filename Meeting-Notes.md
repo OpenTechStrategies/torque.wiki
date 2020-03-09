@@ -65,7 +65,7 @@ specifically live in:
 There's also information for competitions like mediawiki logins that live
 in
 
-`/clients/macfound/torque-sites/<competition>/info`
+`/clients/macfound/torque-sites/<competition>/accounts`
 
 And then information for the machine that doesn't have anything to do
 with the competitions:
