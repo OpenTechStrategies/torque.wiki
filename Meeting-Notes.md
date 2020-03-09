@@ -101,8 +101,8 @@ These are helper scripts that call out to opass to generate
 inventories files for competitions with all the secrets put
 in right places.
 
-In subversion:
-  - `/clients/macfound/scripts`
+In github:
+  - `MacFound/scripts/`
 
 ### Do we need a one-stop all.yml playbook that freshly deploys all competition playbooks?
 
