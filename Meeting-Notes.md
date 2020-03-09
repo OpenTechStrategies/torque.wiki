@@ -49,7 +49,7 @@ In that, there will be subdirectories per playbook, with each
 one having a "ansible/deploy.yml"  Any competition specific ansible roles
 will live there as well.
 
-Note: The ETL pipelines will live in MacFound/<competition>/etl
+Note: The ETL pipelines will live in MacFound/\<competition\>/etl
 
 ### Where do ansible variables, including secrets live in opass?
 
@@ -60,17 +60,17 @@ like installation directory, deployment user, etc.
 Secret variables live in the OTS svn repository, in opass.  These
 specifically live in:
 
-`/clients/macfound/<competition>/ansible/<env>`
+`/clients/macfound/\<competition\>/ansible/\<env\>`
 
 There's also information for competitions like mediawiki logins that live
 in
 
-`/clients/macfound/<competition>/info`
+`/clients/macfound/\<competition\>/info`
 
 And then information for the machine that doesn't have anything to do
 with the competitions:
 
-`/clients/macfound/<machine>`
+`/clients/macfound/\<machine\>`
 
 ### Where do ansible hosts files live?
 
@@ -92,7 +92,7 @@ Per torque instance.  This requires torque to actually use a database.
 ### Where do server logs live?
 
 In subversion:
-  - `/clients/macfound/<env>/server.log`
+  - `/clients/macfound/\<env\>/server.log`
   - `/clients/macfound/dev/server.log` - tells you to look in the other place
 
 ### Where do OTS specific scripts live?
