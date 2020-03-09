@@ -11,11 +11,11 @@ after we got up to speed about the requirements and details.
 
 The toplevel overview is the following
 
-* ETL/Competition config lives in github/OTS/MacFound/<Competition>/{etl,ansible}
-* competition opass lives in clients/macfound/<competition>/ (see below for details)
-* machine opass lives in clients/macfound/<machine>
-* server logs live in svn:clients/macfound/<env>/server.log
-* confidential competition data lives, encrypted, in svn:clients/macfound/<competition>/
+* ETL/Competition config lives in github/OTS/MacFound/\<Competition\>/{etl,ansible}
+* competition opass lives in clients/macfound/\<competition\>/ (see below for details)
+* machine opass lives in clients/macfound/\<machine\>
+* server logs live in svn:clients/macfound/\<env\>/server.log
+* confidential competition data lives, encrypted, in svn:clients/macfound/\<competition\>/
 
 ### Moving to debian mediawiki package?
 
