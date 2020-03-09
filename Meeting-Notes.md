@@ -14,7 +14,7 @@ The toplevel overview is the following
 * ETL/Competition config lives in github/OTS/MacFound/\<Competition\>/{etl,ansible}
 * competition opass lives in clients/macfound/torque-sites/\<competition\>/ (see below for details)
 * machine opass lives in clients/macfound/\<machine\>
-* server logs live in svn:clients/macfound/\<env\>/server.log
+* server logs live in svn:clients/macfound/\<env\>/server-updates.log
 * confidential competition data lives, encrypted, in svn:clients/macfound/\<competition\>/
 
 ### Moving to debian mediawiki package?
@@ -92,7 +92,7 @@ Per torque instance.  This requires torque to actually use a database.
 ### Where do server logs live?
 
 In subversion:
-  - `/clients/macfound/\<env\>/server.log`
+  - `/clients/macfound/<env>/server-updates.log`
   - `/clients/macfound/dev/server.log` - tells you to look in the other place
 
 ### Where do OTS specific scripts live?
