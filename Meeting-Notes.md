@@ -3,6 +3,111 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## 2020-03-05 Frank/Jason discussion about multi competition
+
+The purpose of this meeting was to decide how to handle multiple
+competitions in the OTS world.  The following questions were answered
+after we got up to speed about the requirements and details.
+
+The toplevel overview is the following
+
+* ETL/Competition config lives in github/OTS/MacFound/<Competition>/{etl,ansible}
+* competition opass lives in clients/macfound/<competition>/ (see below for details)
+* machine opass lives in clients/macfound/<machine>
+* server logs live in svn:clients/macfound/<env>/server.log
+* confidential competition data lives, encrypted, in svn:clients/macfound/<competition>/
+
+### Moving to debian mediawiki package?
+
+We should do this, but it will require extensions to be shared across
+all competions, and then enabled per competition in their own LocalSettings
+file.
+
+May have to update backups to include these deployed files to make sure
+we can restore.  Maybe do some fancy simlinking to the ~deploy directory.
+
+### Where do ansible roles live?
+
+Decentralize the roles into each repo they live in.  For instance,
+the ansible role for the PickSome extension should live in the new
+OpenTechStrategies/PickSome repository.  Then figure out how to
+add the github repositories dynamically to the ansible galaxy
+when deploying.
+
+Also, for example, create a tiny repo for the ansible work done
+to deploy mwlib (the external book printing library)
+
+Note: While there will be a base mediawiki install role, each
+competition will likely get its own role that has the configuration
+specific to that competition if the configuration is sufficiently
+diverged enough from what can be easily expressed in configuration files.
+
+### Where do ansible playbooks live?
+
+In github/OpenTechStrategies/MacFound (probably to be renamed).
+In that, there will be subdirectories per playbook, with each
+one having a "ansible/deploy.yml"  Any competition specific ansible roles
+will live there as well.
+
+Note: The ETL pipelines will live in MacFound/<competition>/etl
+
+### Where do ansible variables, including secrets live in opass?
+
+Non secret variables live with ETL pipline.  These are usually OTS
+specific, but then, so is the whole ETL pipeline.  This includes things
+like installation directory, deployment user, etc.
+
+Secret variables live in the OTS svn repository, in opass.  These
+specifically live in:
+
+`/clients/macfound/<competition>/ansible/<env>`
+
+There's also information for competitions like mediawiki logins that live
+in
+
+`/clients/macfound/<competition>/info`
+
+And then information for the machine that doesn't have anything to do
+with the competitions:
+
+`/clients/macfound/<machine>`
+
+### Where do ansible hosts files live?
+
+In ETL pipeline.  Since each competition gets its own playbook with what
+roles it uses, the hosts need to live in conjunction with that playbook.
+This can have OTS specific machine information in it.  Need to look into
+how to centralize the cross competition information.
+
+
+### Do we reuse credentials for each competition for the base OTS mediawiki accounts (there are roughly five)?
+
+No!  New credentials for all.  Manage with scripts.  This includes
+database connection login/password
+
+### Does torque connect to that database server with the same credentials?
+
+Per torque instance.  This requires torque to actually use a database.
+
+### Where do server logs live?
+
+In subversion:
+  - `/clients/macfound/<env>/server.log`
+  - `/clients/macfound/dev/server.log` - tells you to look in the other place
+
+### Where do OTS specific scripts live?
+
+These are helper scripts that call out to opass to generate
+inventories files for competitions with all the secrets put
+in right places.
+
+In subversion:
+  - `/clients/macfound/scripts`
+
+### Do we need a one-stop all.yml playbook that freshly deploys all competition playbooks?
+
+Nope, because the backups world should take of redeployment
+
 ## 2020-03-03 Frank/Karl discussion about security and design
 
 We actually had two meetings, one at 11am CT and another at 5pm CT.
