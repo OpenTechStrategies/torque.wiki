@@ -60,12 +60,12 @@ like installation directory, deployment user, etc.
 Secret variables live in the OTS svn repository, in opass.  These
 specifically live in:
 
-`/clients/macfound/<competition>/ansible/<env>`
+`/clients/macfound/torque-sites/<competition>/ansible/<env>`
 
 There's also information for competitions like mediawiki logins that live
 in
 
-`/clients/macfound/<competition>/info`
+`/clients/macfound/torque-sites/<competition>/info`
 
 And then information for the machine that doesn't have anything to do
 with the competitions:
