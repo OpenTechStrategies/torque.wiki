@@ -3,6 +3,26 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## 2020-03-13 Frank/Jeff discussion about EO
+
+The purposes was to go over the newly deployed EO site, and fix any quick
+items and add todo's.
+
+* Update the main site with wiki text describing the competition
+  * Jeff did this
+* Add logo for competition to site.  This was done quick and dirty and
+  needs to be added to the ansible setup (after site is live)
+* Add teamcomments to site
+* Add SimpleFavorites to site
+* Add a listing of all Proposals (and update side bar)
+* Fix population having young adults twice
+
+Otherwise things look good for the first pass.
+
+Also some time was spent on looking at RSS on the main LFC site, and a todo
+item was added to make a given rss xml work.  Similarly, investigate maybe
+adding a twitter hashtag watching extension.
+
 ## 2020-03-05 Frank/Jason discussion about multi competition
 
 The purpose of this meeting was to decide how to handle multiple
