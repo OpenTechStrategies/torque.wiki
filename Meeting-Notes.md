@@ -23,6 +23,96 @@ Also some time was spent on looking at RSS on the main LFC site, and a todo
 item was added to make a given rss xml work.  Similarly, investigate maybe
 adding a twitter hashtag watching extension.
 
+## [2020-03-13] Frank/Karl check-in
+
+EO stuff up on or before Tuesday.  MediaWiki-local login for now;
+Frank has created an Admin user and will put it in encrypted vault.
+
+How will we let an API user (e.g., Candid) know that some data has
+been updated?  Well, short answer is: whenever we refresh the data
+(e.g., because we've gotten an updated spreadsheet), we rebuild the
+Whoosh search indexes.  We could easily add an API for "last updated
+date".  It would be at a whole-spreadsheet granularity, not per-row
+(let alone per-cell), but that's probably enough for Candid or anyone
+else to flush their cache and refetch as needed.
+
+Now, suppose LfC changes permissions such that a particular column
+becomes newly available to a certain API user.  In effect, even though
+the spreadsheet wasn't updated, that API user still needs to update
+any local caches they're keeping.  Fortunately, piggybacking on the
+Whoosh search indexes works out well in this case, because we're
+already keeping a separate Whoosh search index for each of permission
+group anyway.
+
+In other words, if we just remember the date of each Whoosh search
+index rebuild, and make that date available via the API to users whose
+permission set matches that search index, then that works.  We just
+need to be careful that this dependency between search indexes and the
+up-to-dateness API is not implemented fragilely: if we later change how
+we do search indexes, the API still needs to work.
+
+Frank points out that the HTTP `Last-Modified` header might be the
+right way to carry the information, though we didn't decide on that
+for sure.
+
+If some day we offer an API for gives per-row or even per-cell "last
+update date", then all of this gets more complex of course.
+
+Karl asked Jeff whether Candid needs the cache update ability given
+that there's no corrections UI yet anyway, in this email:
+
+      From: Karl Fogel
+      To: Jeff Ubois
+      CC: Frank Duncan
+      Subject: How can Candid find out when data has been updated.
+      Date: Mon, 16 Mar 2020 16:06:10 -0500
+      Message-ID: <874kuoj9h9.fsf@red-bean.com>
+
+## [2020-03-09] Jeff/Frank/Karl
+
+* Documenting the extra stuff
+
+  Karl to assemble for Jeff a list of everything we've done that
+  wasn't originally in contract.  C.f., memo from a few months ago
+  about iterative development.
+
+* EO challenge: the data is about to come in
+
+  Basically, we're ready.  Bring it on.
+
+  Re EO authentication: Local login is fine for now.  If MacFound IT
+  wants to use Okta for EO, then they'll need to set up a separate
+  Okta app.  Karl explained the dual-method route vs Okta-only route.
+  Jeff may have MacFound IT set up a new Okta app for this, since that
+  will probably be needed either way.
+
+* Consolidating information
+
+  Have an all-comments view.
+
+  Should we have a non-proposal page for global
+  (non-proposal-specific) comments?  Maybe.  Discussed, but did not
+  decide to do it yet.
+
+* Voting process
+
+  LfC will just use an Excel spreadsheet -- this is an 80% solution,
+  but it's the most direct way and requires no new technology.
+
+* A corrections interface
+
+  A vs B: Either we go down this path, or periodically they send us
+  corrections.  Option A is an enhancement to all future competitions.
+
+  Frank and Karl to estimate it, then follow up to Jeff.  DONE: Karl
+  later sent estimate to Jeff:
+
+        From: Karl Fogel
+        To: Jeff Ubois
+        Subject: Estimate for implementing a corrections mechanism.
+        Date: Wed, 11 Mar 2020 17:48:54 -0500
+        Message-ID: <87ftee4ieh.fsf@red-bean.com>
+
 ## 2020-03-05 Frank/Jason discussion about multi competition
 
 The purpose of this meeting was to decide how to handle multiple
@@ -35,7 +125,10 @@ The toplevel overview is the following
 * competition opass lives in clients/macfound/torque-sites/\<competition\>/ (see below for details)
 * machine opass lives in clients/macfound/\<machine\>
 * server logs live in svn:clients/macfound/\<env\>/server-updates.log
-* confidential competition data lives, encrypted, in svn:clients/macfound/\<competition\>/
+* confidential competition data lives, encrypted, in bigdata-svn:clients/macfound/\<competition\>/
+
+(Karl says +1 to the general idea above, but notes that specific paths
+may, in the medium-to-long-term, be different from what's above.)
 
 ### Moving to debian mediawiki package?
 
