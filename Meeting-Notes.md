@@ -3,6 +3,135 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## 2020-03-17 Frank/Karl discussion re EO and user/group permissions.
+
+* In the long run, enabling Okta for EO is the right move.
+
+  Keith sounds ready to do that right now.  TODO: Karl will check with
+  him and Jeff.  See
+  [Zulip](https://chat.opentechstrategies.com/#narrow/stream/45-Lever-for.20Change/topic/data/near/80199)
+  for the required configuration.
+
+  Frank notes that adding a new Okta app is about 30 minutes of work,
+  but coordinated between two people, one on MacFound IT side and one
+  on OTS side.  So in practice, it's going to be more than 30 min in
+  wall-clock time.
+
+* Open research about sharing Okta apps across multiple sites.
+
+  Frank wanted to see if we could enable Okta on both sites without
+  MacFound IT doing anything differently -- IOW, using the Okta app.
+  Frank has not had a chance to do that research yet though.  He is
+  about to, though.
+
+* Different permission sets for different competitions.
+
+  Probably LfC would want a different permission set for each instance
+  anyway.  There may not be an exact equivalent of a BoardMember for
+  each instance, and even if there were, the set of people who are
+  BoardMembers may differ from instance to instance: someone who's a
+  BoardMember on one competition might be have an advisory role in
+  another.
+
+* Generalizing our user group classes.
+
+  In general, what are our user classes?  Let's start from LfC's
+  groups as a guideline.  We have:
+
+    - TorqueAPI (Candid API)
+    - ForumOne (ForumOne API)
+    - LFCConsultant (e.g., an outside reviewer)
+    - PseudoBoardMember (staff member masquerading as board for testing)
+    - BoardMember
+    - Sysop (MediaWiki-based administrator group)
+    - LFCTorque (LfC staff member without administrative privileges)
+    - LFCTorqueAdmin (LfC staff member with administrative privileges;
+                     basically a synonym of Sysop)
+    - Robot (bot accounts like csv2wiki)
+  
+  Generalizing that, we might use the following as default Torque
+  groups (maybe we'll retroactively fix MacFound/LfC to use these):
+
+    - OutsideReviewer
+    - Staff
+    - PseudoDecisionMaker (for staff to test DecisionMaker interface)
+    - DecisionMaker
+    - Administrator
+    - Robot
+
+* What the EO experience should be.
+
+  The login page would have two buttons as choices:
+
+        [ Log in with Okta ]
+
+        [ Log in here with username/password ]
+
+  When you're logged in via Okta, you stay that way (until the cookie
+  expires), and visiting any page in the authorized site is a seamless
+  experience -- you do not get needlessly confronted with a login
+  page.  
+
+  If you're an Okta-enabled user going to a specific proposal page but
+  you *do* (for whatever reason) need to re-log-in, then Okta and
+  MediaWiki will cooperate to redirect you to the desired end page
+  once you've completed the Okta login dance again.
+
+  What about local login?  
+
+  Torque in general will need to support local login, in the long run.
+  We need to go over all the [available user rights in
+  MediaWiki](https://www.mediawiki.org/wiki/Manual:User_rights) and
+  define our groups ("OutsideReviewer" etc, as per the list given
+  earlier) in terms of those.  Our new groups will be defined in PHP:
+  this is default configuration that Torque will ship with out of the
+  box.
+
+  We may or may not need local login for EO right now.
+
+  (TODO: When asking about Okta, Karl will also check with Jeff
+  whether local login is actually needed at all for EO now.)
+
+* Extended discussion about Read vs SubmitChanges vs Write permission.
+
+  Under the hood, we have three kinds of data:
+
+    - MediaWiki data
+    - Torque data
+    - side data (like PickSome, TeamComments, etc)
+
+  Re read/write permissions for MediaWiki pages: we can hide the
+  "Edit" button, but truly protecting even from API calls is annoying
+  and hard.  It will save a lot of hassle to just say that stuff that
+  lives on the wiki itself can never be locked down from a write point
+  of view, although Torque data of course can (and has been).  
+
+  Take the Lists And Collections pages that Jeff creates, for example:
+  to lock those down so that only authorized users/groups can do what
+  they're allowed to do would be very hard.  The MediaWiki API is
+  finite but very large.  And then every time we update MediaWiki
+  we'll have to see what's new in the API and make sure our lockdown
+  changes get extended to that new stuff.  So either we need to build
+  in this ongoing extra cost into any SOW, or we need to make sure
+  everyone has a clear distinction between "data that lives in Torque"
+  and "data that lives in the wiki" and knows that we can only really
+  protect the former.
+
+  Or take this scenario: Candid staff uses API to get data from
+  Torque-based proposal pages and generate a new wiki-based page, and
+  wants the new page to have the same access perms for the same people
+  as all the proposal data from which it was derived (assume for the
+  sake of argument that that set of proposals is entirely in an
+  internally consistent access group).  How can Candid's staff ensure
+  that the new page is safely permissioned in the same sense that the
+  original data is?  Right now, they can't, and Frank says this is
+  impossible to do without hacking on the MediaWiki API layer, which
+  would be brittle in the face of upgrades of course.
+
+  Bottom line is: we're accumulating some design/tech debt because of
+  our dependency on MediaWiki.  Future SOWs need to take this into
+  account.
+
 ## 2020-03-13 Frank/Jeff discussion about EO
 
 The purposes was to go over the newly deployed EO site, and fix any quick
