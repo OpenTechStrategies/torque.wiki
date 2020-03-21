@@ -3,6 +3,36 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## 2020-03-19 Keith/Frank/Karl sorting out Okta authn and authz for EO.
+
+(This was really two meetings: a Keith/Karl phone meeting followed by a
+Frank/Karl phone meeting.)
+
+* Okta groups span an entire Okta organization.
+
+  That is, the groups available to MacFound/LfC are the same across
+  all the apps ("chiclets") within that organization.  The same groups
+  are always mapped to the same user: when a MacFound/LfC user logs in
+  via Okta, no matter via which app, that user gets all of their Okta
+  groups every time.  A user can, of course, be in multiple Okta
+  groups.
+
+* On the Torque side, we can map Okta groups to MediaWiki groups.
+
+  This mapping can happen on a per-competition (per-wiki) basis.  So a
+  user can have different MediaWiki groups in different competitions.
+
+So for example, Okta group "EO Donor" might map to MW group
+"DecisionMaker" (see the 2020-03-17 meeting notes for the default list
+of Torque/MW groups).
+
+Keith created the "LFC Staff" Okta group and put EO users in it.  We
+now need to map that to the "Staff" MW group.
+
+Frank will make it so that the Torque configuration page that controls
+authz will start using our new MediaWiki groups.  
+[More context in Zulip.](https://chat.opentechstrategies.com/#narrow/stream/45-Lever-for.20Change/topic/data/near/80377)
+
 ## 2020-03-17 Frank/Karl discussion re EO and user/group permissions.
 
 * In the long run, enabling Okta for EO is the right move.
