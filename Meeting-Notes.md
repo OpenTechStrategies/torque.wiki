@@ -3,6 +3,85 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## [2020-03-24] Frank/Karl sync-up
+
+2017 MacFound competitions are now migrated to Torque.  Partners site
+not yet migrated, but that should be easy now that MacFound's own site
+is done.
+
+We don't know what usage of the 2017 site is like these days.  Frank
+looked at the MediaWiki logs and discovered that some accounts were
+created in June of last year.  Our guess is that when they were
+starting the 2020 project they went back and looked at 2017.
+
+Frank will ensure that the newly-migrated site(s) are part of the
+regular backup rotation (see [his message to
+Jason](https://chat.opentechstrategies.com/#narrow/stream/37-Infra/topic/%28no.20topic%29/near/80930)).
+
+Frank will make sure that regular users (that is, regular wiki users
+in the newly-migrated 2017 site) can view proposal pages.
+
+We renamed the old `MacFound` repository to [torque-sites](https://github.com/OpenTechStrategies/torque-sites).
+
+We are complete feature-wise: everything in the SOW is done.  Now it's
+time to clean up tech debt.  We have a standard way that things should
+work -- we just need to document that standard better, and update the
+existing sites to consistently use it.
+
+TODO: Karl to ask Jeff about lfc/ to 100Change2020 rename and
+redirect.  We won't do that until we get sign-off from Jeff.
+
+TODO: Karl to let Jeff and Regina know that we're now entering regular
+maintenance mode.
+
+Current tech debt stack:
+
+- TODO: Code and system documentation everywhere, both in public code
+  and OTS-private stuff.
+
+- TODO: Documentation of APIs.  There are two distinctions to be made
+  here: overall, there's the internal API vs external API, and then for
+  the external API, there's the general API vs the LFC-specific API.
+
+  LFC-specific API documentation will live in the wiki itself, and the
+  appropriate place(s) in `torque-sites` will refer to it.
+
+- MAYBE DO OR MABE DEFER: We should use Debian packages for everything
+  (MediaWiki, SimpleSaml, etc).  Right now we're not.  Solving this is
+  a little bit hard: Debian puts MediaWiki in one systemwide place, so
+  the way we deploy plugins would have to change.  It's all doable,
+  but would take some study.  Jason and Frank will talk and decide
+  whether this is urgent enough to do.  Most likely we'll defer it
+  until our next Torque contract, and then do it "just-in-time" style
+  before starting on new sites.  But Jason and Frank will talk and
+  then come back with a recommendation.
+
+- DEFERRED: Moving off MySQL to Postgres for 100Change2020.
+
+- DEFERRED: DRYing out the `torque-sites` code.  There is a lot of
+  duplication within that repository, and we're not planning to clean
+  it up right now.  It's not urgent enough to do so; it's duplication
+  but not especially problematic duplication.  If we start hosting
+  more Torque sites, especially for more organizations, then it would
+  be worth de-duplicating that stuff.
+
+- DEFERRED: There's no error-checking on sysop admin actions right
+  now.  If you're an admin (e.g., Frank, not Jeff), you can easily
+  break the site and it will be hard to figure out why.  We'll handle
+  this opportunistically: see what errors we actually encounter and
+  add checks for those.
+
+- DEFERRED: We may have i18n / l10n problems in our code.  MediaWiki
+  itself is pretty fine in this regard; it's just our plugins that
+  need work.
+
+- DEFERRED: Torque currently stores the data spreadsheets directly in
+  the filesystem, and we want to move it to the database (for security
+  and consistency).
+
+Frank will make a `tech-debt` label in the issue tracker, and file
+the above as issues with that label.
+
 ## 2020-03-19 Keith/Frank/Karl sorting out Okta authn and authz for EO.
 
 (This was really two meetings: a Keith/Karl phone meeting followed by a
