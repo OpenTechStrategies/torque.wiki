@@ -28,10 +28,10 @@ time to clean up tech debt.  We have a standard way that things should
 work -- we just need to document that standard better, and update the
 existing sites to consistently use it.
 
-TODO: Karl to ask Jeff about lfc/ to 100Change2020 rename and
+DONE: Karl to ask Jeff about lfc/ to 100Change2020 rename and
 redirect.  We won't do that until we get sign-off from Jeff.
 
-TODO: Karl to let Jeff and Regina know that we're now entering regular
+DONE: Karl to let Jeff and Regina know that we're now entering regular
 maintenance mode.
 
 Current tech debt stack:
