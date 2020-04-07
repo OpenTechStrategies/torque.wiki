@@ -3,6 +3,18 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## [2020-04-07] Jeff/Frank/Karl sync-up
+
+At Jeff's request Frank added the organization to the [100&Change 2020
+TOC](https://torque.leverforchange.org/lfc/index.php/Finalist_Candidates).
+He did this by just editing [the
+template](https://torque.leverforchange.org/lfc/index.php/TorqueConfig:TOCTemplate),
+and he told us how [in
+Zulip](https://chat.opentechstrategies.com/#narrow/stream/45-Lever-for.20Change/topic/Checkins/near/81748).
+
+Other than that, this was mostly a business planning meeting not a
+technical meeting.
+
 ## [2020-03-24] Frank/Karl sync-up
 
 2017 MacFound competitions are now migrated to Torque.  Partners site
