@@ -3,6 +3,131 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## [2020-05-14] Jeff/Karl meeting sync-up and planning meeting.
+
+* Add new intermediate access level, "Partner".
+
+  Right now ,under the "View" option (drop-down menu in the left
+  sidebar), there are two options: "Full" and "Redacted".  We need to
+  add another, resulting in three options total:
+
+  - "Full"    (same as current "Full")
+  - "Partner" (new)
+  - "Public"  (same as current "Redacted")
+
+  Partners get a collection of proposal summaries, displaying a
+  limited set of proposals with a limited set of columns (this applies
+  to both display and to printing out subsets of proposals).
+
+  First we discussed some of the specifics of what "Partner" should
+  have access.  Jeff said they should have access to , but should hide these fields:
+
+      - SHOW peer and wise-head judging comments
+
+      - HIDE all comments from Board members
+
+      - HIDE some attachments:
+        + Financials
+        + Tech Review 
+
+      - SHOW other attachments:
+        + Application
+        + Covid Response
+        + Fact Sheet
+        + MOU
+ 
+  In the Snapshot, for *both* Partners and Public, remove "Rank" and
+  "Wise Head Panel Score".
+
+  Partners can see all proposals, apparently.
+
+  Then Jeff sent a spreadsheet with *all* the answers.  (Frank: it has
+  been committed as `access-matrix.xlsx` in r15838.)
+
+* Making logging show *what* the person viewed or did.
+
+  In https://torque.leverforchange.org/lfc/index.php/Special:Log, show
+  more information in each log line.  Or maybe make a separate, better
+  log page.  (Hmm, wait, did we do that already?  Check with Frank.)
+
+  (See ref:984e8492)
+
+  Question: who can view logs?  Right now, everyone can.  That's not
+  good.  It should be Admin, OR maybe the page looks different to
+  different roles, OR maybe we just create a different logs page
+  designed for our purposes -- similar to what we did with the "Recent
+  Comments" page.
+
+* Upcoming imports / data coming from Common Pool.
+
+  No problem here; we're ready.
+
+* Improvements to printing
+  - Include the Snaphot, or at least the parts of it that we want
+    Right now the print TOC includes a "Snapshot" item, but no
+    actual Snapshot data is present in the print version.
+  - Get rid of "- lfc" suffix in upper left
+  - Get rid of URL in upper right
+  - Get rid of date/time stamp in lower right
+
+* Logout button -- need one for users.  
+
+  But where would it take them?  Front page of site?  Does each wiki
+  have a home page that's visible when one is not logged in?  (Don't
+  think so, currently at least.)
+
+* Make sure that the role/template mapping system is documented for Jeff.
+
+  Some competitions, like EO, have both Okta and non-Okta logins.
+
+* Self-service file uploads [ref:c743a02e]
+
+  LfC should be able to self-service when putting up new attachments.
+
+  Can you update an existing uploaded file?  And is the previous
+  version saved as such, if so?
+
+  What about uploading a brand new file?
+
+  How to ensure something gets into the snapshot?  (Answer is
+  probably: just edit the template accordingly.)
+   
+  For now, Karl asked Jeff to hold off on trying to
+  self-service-upload replacement attachments.  Wants to talk to Frank
+  and make sure that wouldn't blow anything up.
+
+  See thread "Updating 7794 tech review attachment" from Jeff.
+
+* The planned Corrections Interface.
+
+* The Bat Cave View: a view-everything, cross-competition wiki just for LfC.
+
+* Similarity matching comparison / listing (an open AI problem).
+
+  To figure out how to group similar proposals, look at the "Lists
+  and Collections" pages we have right now.  That suggests Topic and
+  Geography as two primary concerns.
+
+  See also: https://xkcd.com/1425/
+
+## [2020-04-17] Frank/Karl meeting re newline formatting etc.
+
+Our ideas about improving wiki formatting by looking for patterns of
+consecutive newlines have foundered on the rocks of the inconsistency
+in the actual data.  And using a regexp to match bullet points isn't
+so easy either, because it's not clear where the final point ends and
+the next paragraph begins.  (See Frank's email ...)
+
+"some poor intern whose job it was to copy and paste the data into the
+CSV"
+
+Discovery that application PDF has most of the data.
+
+100&Change 7322: arabic in PDF became ?? in CSV
+
+Budget line items: xpdf->html more efficient than pdfminer (from
+cafr-parsing).  Cache the files etc.
+
 ## [2020-04-07] Jeff/Frank/Karl sync-up
 
 At Jeff's request Frank added the organization to the [100&Change 2020
