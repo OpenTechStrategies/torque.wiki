@@ -497,13 +497,16 @@ after we got up to speed about the requirements and details.
 The toplevel overview is the following
 
 * ETL/Competition config lives in github/OTS/MacFound/\<Competition\>/{etl,ansible}
-* competition opass lives in clients/macfound/torque-sites/\<competition\>/ (see below for details)
-* machine opass lives in clients/macfound/\<machine\>
-* server logs live in svn:clients/macfound/\<env\>/server-updates.log
-* confidential competition data lives, encrypted, in bigdata-svn:clients/macfound/\<competition\>/
+* competition opass lives in clients/lever-for-change/torque-sites/\<competition\>/ (see below for details)
+* machine opass lives in clients/lever-for-change/\<machine\>
+* server logs live in svn:clients/lever-for-change/\<env\>/server-updates.log
+* confidential competition data lives, encrypted, in bigdata-svn:clients/lever-for-change/\<competition\>/
 
 (Karl says +1 to the general idea above, but notes that specific paths
 may, in the medium-to-long-term, be different from what's above.)
+
+(Karl adds that on 2020-05-18 he retroactively adjusted some paths in
+this entry, above and below, to reflect the post-r15840 universe.)
 
 ### Moving to debian mediawiki package?
 
@@ -548,17 +551,17 @@ like installation directory, deployment user, etc.
 Secret variables live in the OTS svn repository, in opass.  These
 specifically live in:
 
-`/clients/macfound/torque-sites/<competition>/ansible/<env>`
+`/clients/lever-for-change/torque-sites/<competition>/ansible/<env>`
 
 There's also information for competitions like mediawiki logins that live
 in
 
-`/clients/macfound/torque-sites/<competition>/accounts`
+`/clients/lever-for-change/torque-sites/<competition>/accounts`
 
 And then information for the machine that doesn't have anything to do
 with the competitions:
 
-`/clients/macfound/<machine>`
+`/clients/lever-for-change/<machine>`
 
 ### Where do ansible hosts files live?
 
@@ -580,17 +583,14 @@ Per torque instance.  This requires torque to actually use a database.
 ### Where do server logs live?
 
 In subversion:
-  - `/clients/macfound/<env>/server-updates.log`
-  - `/clients/macfound/dev/server.log` - tells you to look in the other place
+  - `/clients/lever-for-change/<env>/server-updates.log`
+  - `/clients/lever-for-change/dev/server.log` - tells you to look in the other place
 
 ### Where do OTS specific scripts live?
 
 These are helper scripts that call out to opass to generate
 inventories files for competitions with all the secrets put
-in right places.
-
-In github:
-  - `MacFound/scripts/`
+in right places.  They live in GitHub, in [torque-sites](https://github.com/opentechstrategies/torque-sites).
 
 ### Do we need a one-stop all.yml playbook that freshly deploys all competition playbooks?
 
