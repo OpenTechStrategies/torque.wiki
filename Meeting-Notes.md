@@ -3,6 +3,33 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## [2020-05-18 6pm CT] Frank/Karl discussion about new "Partner" view.
+
+- Changing template name "Redacted" to "Public View".
+- Maybe changing template name "Full" to "All Roles".
+- Adding the "Partner" role in Torque
+- What we need to request from MacFound IT re Okta for "Partner"
+  (e.g., do we get a test account with this role?)
+- Discussing a better way to make other-party views available to the
+  right people. 
+
+## [2020-05-18 3pm CT] Frank/Karl discussion about new "Partner" view.
+
+First, we confirmed that the anticipated URL change ("lfc" ->
+"100Change2020") has not happened yet.
+
+Second, we discussed what's on the
+[TorqueConfig:MainConfig](https://torque.leverforchange.org/lfc/index.php?title=TorqueConfig:MainConfig)
+page.  Frank pointed out in Torque, "Template" always means a Jinja
+template.  Then Frank explained what the current "Full" versus
+"Redacted" view templates really are, and based on that, Karl [added a
+Notes
+column](https://torque.leverforchange.org/lfc/index.php?title=TorqueConfig:MainConfig&oldid=5971)
+to the Permissions table on the MainConfig page.
+
+Frank had to hop off, but we'll talk later today.  Agenda for that
+discussion is in the next entry.
+
 ## [2020-05-14] Jeff/Karl meeting sync-up and planning meeting.
 
 * Add new intermediate access level, "Partner".
