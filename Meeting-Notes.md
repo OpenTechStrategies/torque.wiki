@@ -3,15 +3,29 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
-## [2020-05-18 6pm CT] Frank/Karl discussion about new "Partner" view.
+## [2020-05-19] Yet more Frank/Karl discussion about permissions, views, etc.
+
+Agenda in progress:
 
 - Changing template name "Redacted" to "Public View".
+
 - Maybe changing template name "Full" to "All Roles".
+
 - Adding the "Partner" role in Torque
-- What we need to request from MacFound IT re Okta for "Partner"
-  (e.g., do we get a test account with this role?)
-- Discussing a better way to make other-party views available to the
-  right people. 
+
+- Finding a better way to make other-party views available to the
+  right people.
+
+## [2020-05-18 6pm CT] More Frank/Karl discussion about "Partner" view.
+
+Karl will ask Keith in MacFound IT to set up a Partner role in Okta.
+Note that we strip spaces on our side: "Partner Researcher" would
+become "PartnerResearcher".
+
+Regarding test accounts: You have to let MediaWiki know about the new
+group if you want to be able to assign it to local logins.  The only
+way to do that is a line of code in LocalSettings.php, which implies
+that one really should do it via ansible.
 
 ## [2020-05-18 3pm CT] Frank/Karl discussion about new "Partner" view.
 
