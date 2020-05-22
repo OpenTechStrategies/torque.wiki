@@ -346,6 +346,8 @@ authz will start using our new MediaWiki groups.
     - Administrator
     - Robot
 
+  (See [torque-sites issue #62](https://github.com/OpenTechStrategies/torque-sites/issues/62) for more on this.)
+
 * What the EO experience should be.
 
   The login page would have two buttons as choices:
