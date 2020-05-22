@@ -3,7 +3,7 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
-## [2020-05-19] Yet more Frank/Karl discussion about permissions, views, etc.
+## [TBD] Yet more Frank/Karl discussion about permissions, views, etc.
 
 Agenda in progress:
 
