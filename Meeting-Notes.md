@@ -39,7 +39,7 @@ template.  Then Frank explained what the current "Full" versus
 "Redacted" view templates really are, and based on that, Karl [added a
 Notes
 column](https://torque.leverforchange.org/lfc/index.php?title=TorqueConfig:MainConfig&oldid=5971)
-to the Permissions table on the MainConfig page.
+to the Templates table on the MainConfig page.
 
 Frank had to hop off, but we'll talk later today.  Agenda for that
 discussion is in the next entry.
