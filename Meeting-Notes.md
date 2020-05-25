@@ -3,18 +3,84 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
-## [TBD] Yet more Frank/Karl discussion about permissions, views, etc.
+## [2020-05-25 12pm CT] Frank/Karl discussion about logs and dev/staging sites.
 
-Agenda in progress:
+* Regarding development / staging sites
 
-- Changing template name "Redacted" to "Public View".
+  We should give `macfound.opentechstrategies.com` a new alias
+  (`torque-dev.opentechstrategies.com` or something) and use that.
+  Note that that's where the FeatureRequests page lives, so that needs
+  to be preserved.  But that's not really an obstacle to using that
+  server for dev testing.
 
-- Maybe changing template name "Full" to "All Roles".
+  Each deployment could use the "full deployment and ETL pipeline"
+  method **OR** the "restore from latest backup" method.  Using the
+  latter at least sometimes would be good, for obvious reasons.
 
-- Adding the "Partner" role in Torque
+* Improving the Torque log page.
 
-- Finding a better way to make other-party views available to the
-  right people.
+  See the
+  [ActivityLog](https://github.com/OpenTechStrategies/ActivityLog)
+  extension.  
+
+  The way to cause more information to appear on the usual
+  [Special:Log](https://torque.leverforchange.org/lfc/index.php/Special:Log)
+  page is to watch more hooks.  For example, in a
+  [main.yml](https://github.com/OpenTechStrategies/torque-sites/blob/master/100Change2020/ansible/roles/mediawiki/tasks/main.yml)
+  file, look at this block:
+
+  ```
+    - name: Enable ActivityLog
+      blockinfile:
+        path: "{{ mediawiki_install_directory }}/mediawiki-1.33.0/LocalSettings.php"
+        marker: "## {mark} ANSIBLE ACTIVITYLOG CONFIG"
+        block: |
+          wfLoadExtension('ActivityLog');
+          $wgActivityLogHooksToWatch["ArticleViewHeader"] = true;
+          $wgActivityLogHooksToWatch["UserLoginComplete"] = true;
+  ```
+
+  Right now we're just setting booleans.  We need to update the
+  extension to take anonymous callbacks.  Every MediaWiki hook has a
+  set of arguments that get passed to that hook, e.g., "ViewPage" gets
+  a user object and a page object.  We would then pass those to the
+  callback, and the callback would return a string that then gets
+  inserted into MediaWiki's database for logged items, which then gets
+  rendered to the
+  [Special:Log](https://torque.leverforchange.org/lfc/index.php/Special:Log)
+  page.
+
+  So instead of "`= true`" it'll be "`= anonymous_callback_code_here`".
+
+** We'll tolerate code duplication (in anonymous callbacks) for now.
+
+   The above method means a lot of competitions will probably end up
+   with the same anonymous callback code in their `LocalSettings.php`
+   files.  That's okay for now.  We're still learning what things
+   competitions want to differ on and what things they'll all be the
+   same on.  We don't know enough about their logging requirements
+   yet, so let's not prematurely avoid duplication when we don't yet
+   know exactly what the duplication will look like.  (The proposed
+   shared infrastructure would presumably have to go inside the
+   ActivityLog extension somewhere.)
+   
+** Contemplating different log access for different roles.
+
+   Eventually, different roles should have different levels of log
+   access.  If we do that, then we really need to have a dedicated
+   page for ActivityLog logs, which means that ActivityLog would need
+   its own database (instead of just hooking into the existing
+   MediaWiki logs database), etc.  It's a rather larger task than just
+   adding some anonymous callbacks to the right hooks, but it's still
+   not huge.
+
+** Where to find out more about MediaWiki hooks.
+
+   See https://www.mediawiki.org/wiki/Manual:Hooks (e.g.,
+   https://www.mediawiki.org/wiki/Manual:Hooks/ArticleViewHeader) for
+   a list of available hooks.  Warning: it's a long list, and the
+   documentation is not always clear about which each one does.
+   Experimentation is the norm.
 
 ## [2020-05-18 6pm CT] More Frank/Karl discussion about "Partner" view.
 
