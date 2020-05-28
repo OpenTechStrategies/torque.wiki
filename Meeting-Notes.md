@@ -52,35 +52,35 @@ reverse chronological order, that is, newest on top.
 
   So instead of "`= true`" it'll be "`= anonymous_callback_code_here`".
 
-** We'll tolerate code duplication (in anonymous callbacks) for now.
+  - We'll tolerate code duplication (in anonymous callbacks) for now.
 
-   The above method means a lot of competitions will probably end up
-   with the same anonymous callback code in their `LocalSettings.php`
-   files.  That's okay for now.  We're still learning what things
-   competitions want to differ on and what things they'll all be the
-   same on.  We don't know enough about their logging requirements
-   yet, so let's not prematurely avoid duplication when we don't yet
-   know exactly what the duplication will look like.  (The proposed
-   shared infrastructure would presumably have to go inside the
-   ActivityLog extension somewhere.)
+    The above method means a lot of competitions will probably end up
+    with the same anonymous callback code in their `LocalSettings.php`
+    files.  That's okay for now.  We're still learning what things
+    competitions want to differ on and what things they'll all be the
+    same on.  We don't know enough about their logging requirements
+    yet, so let's not prematurely avoid duplication when we don't yet
+    know exactly what the duplication will look like.  (The proposed
+    shared infrastructure would presumably have to go inside the
+    ActivityLog extension somewhere.)
    
-** Contemplating different log access for different roles.
+  - Contemplating different log access for different roles.
 
-   Eventually, different roles should have different levels of log
-   access.  If we do that, then we really need to have a dedicated
-   page for ActivityLog logs, which means that ActivityLog would need
-   its own database (instead of just hooking into the existing
-   MediaWiki logs database), etc.  It's a rather larger task than just
-   adding some anonymous callbacks to the right hooks, but it's still
-   not huge.
+    Eventually, different roles should have different levels of log
+    access.  If we do that, then we really need to have a dedicated
+    page for ActivityLog logs, which means that ActivityLog would need
+    its own database (instead of just hooking into the existing
+    MediaWiki logs database), etc.  It's a rather larger task than
+    just adding some anonymous callbacks to the right hooks, but it's
+    still not huge.
 
-** Where to find out more about MediaWiki hooks.
+  - Where to find out more about MediaWiki hooks.
 
-   See https://www.mediawiki.org/wiki/Manual:Hooks (e.g.,
-   https://www.mediawiki.org/wiki/Manual:Hooks/ArticleViewHeader) for
-   a list of available hooks.  Warning: it's a long list, and the
-   documentation is not always clear about which each one does.
-   Experimentation is the norm.
+    See https://www.mediawiki.org/wiki/Manual:Hooks (e.g.,
+    https://www.mediawiki.org/wiki/Manual:Hooks/ArticleViewHeader) for
+    a list of available hooks.  Warning: it's a long list, and the
+    documentation is not always clear about which each one does.
+    Experimentation is the norm.
 
 ## [2020-05-18 6pm CT] More Frank/Karl discussion about "Partner" view.
 
