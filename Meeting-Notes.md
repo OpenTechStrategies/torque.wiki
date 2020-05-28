@@ -19,9 +19,10 @@ reverse chronological order, that is, newest on top.
 
 * Improving the Torque log page.
 
-  See the
-  [ActivityLog](https://github.com/OpenTechStrategies/ActivityLog)
-  extension.  
+  (Note: This is now filed as [issue
+  #1](https://github.com/OpenTechStrategies/ActivityLog/issues/1) in the
+  [ActivityLog extension](https://github.com/OpenTechStrategies/ActivityLog)
+  extension.)
 
   The way to cause more information to appear on the usual
   [Special:Log](https://torque.leverforchange.org/lfc/index.php/Special:Log)
@@ -153,17 +154,23 @@ discussion is in the next entry.
 
 * Making logging show *what* the person viewed or did.
 
+  Note: This is now filed as [issue
+  #1](https://github.com/OpenTechStrategies/ActivityLog/issues/1) in the
+  [ActivityLog extension](https://github.com/OpenTechStrategies/ActivityLog)
+  extension.
+
   In https://torque.leverforchange.org/lfc/index.php/Special:Log, show
   more information in each log line.  Or maybe make a separate, better
   log page.  (Hmm, wait, did we do that already?  Check with Frank.)
-
-  (See ref:984e8492)
 
   Question: who can view logs?  Right now, everyone can.  That's not
   good.  It should be Admin, OR maybe the page looks different to
   different roles, OR maybe we just create a different logs page
   designed for our purposes -- similar to what we did with the "Recent
   Comments" page.
+
+  See also ref:984e8492 in OTS internal notes for some additional
+  though nonessential context.
 
 * Upcoming imports / data coming from Common Pool.
 
