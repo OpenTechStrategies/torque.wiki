@@ -34,8 +34,10 @@ As per the
 [2020-05-14](https://github.com/OpenTechStrategies/torque/wiki/Meeting-Notes#2020-05-14-jeffkarl-meeting-sync-up-and-planning-meeting)
 meeting, attachments in the categories *Sensitive to Applicant* and
 *Sensitive to LFC* should not be visible to `LFCResearchPartners`.
-They do have access to all the other attachments (yes, including
-*Agreements*).
+They do have access to the other specified attachments above
+(including *Agreements*), but for now they won't have access to stuff
+in the catch-all "Other" category (because we err on the side of
+conservatism until LFC tells us otherwise).
 
 Note that we only have non-anonymous Tech Review comments, while
 conversely we only publish anonymized versions of the Peer And
