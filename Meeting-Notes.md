@@ -61,6 +61,25 @@ up to the wiki along with a log message when you're done.  Karl said
 that the next time he's editing templates in the wiki, he'll implement
 that script.
 
+## [2020-05-29] Jeff/Karl discuss access control, third-party reviews, etc
+
+We agreed it was okay that LFCResearchPartners could -- maybe, in
+theory, *if* they were to have access to all proposals and know that
+they had access to all proposals -- rederive the rankings that are not
+directly shown to them.  That is, the individual trait scores 
+
+Karl told Jeff that we're now working on the permissioning for
+attachments and that should be done soon.  Big issue is the names of
+reviewers -- LFCResearchPartners should see only anonymized reviews.
+
+Regarding Muhsin's mail, Karl will ask if they can put into a
+parseable form, e.g. Excel.
+
+(Thanks to Jeff for taking notes and emailing them to Karl, when Karl
+had to call in to the meeting on his phone, from a park near The
+Medici, because power and cell phone service was out all around his
+neighborhood.)
+
 ## [2020-05-25 12pm CT] Frank/Karl discussion about logs and dev/staging sites.
 
 * Regarding development / staging sites
