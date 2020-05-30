@@ -3,7 +3,7 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
-## [2020-05-30 1:30pm CT] Frank/Karl discussion about LFC Research Partner attachment filtering.
+## 2020-05-30 1:30pm CT: Frank/Karl discussion about LFC Research Partner attachment filtering.
 
 Frank will categorize attachments as follows, so that we can control
 who has access to which attachments.  These categories may change in
@@ -71,7 +71,7 @@ up to the wiki along with a log message when you're done.  Karl said
 that the next time he's editing templates in the wiki, he'll implement
 that script.
 
-## [2020-05-29] Jeff/Karl discuss access control, third-party reviews, etc
+## 2020-05-29: Jeff/Karl discuss access control, third-party reviews, etc
 
 We agreed it was okay that LFCResearchPartners could -- maybe, in
 theory, *if* they were to have access to all proposals and know that
@@ -90,7 +90,7 @@ had to call in to the meeting on his phone, from a park near The
 Medici, because power and cell phone service was out all around his
 neighborhood.)
 
-## [2020-05-25 12pm CT] Frank/Karl discussion about logs and dev/staging sites.
+## 2020-05-25 12pm CT: Frank/Karl discussion about logs and dev/staging sites.
 
 * Regarding development / staging sites
 
@@ -170,7 +170,7 @@ neighborhood.)
     documentation is not always clear about which each one does.
     Experimentation is the norm.
 
-## [2020-05-18 6pm CT] More Frank/Karl discussion about "Partner" view.
+## 2020-05-18 6pm CT: More Frank/Karl discussion about "Partner" view.
 
 Karl will ask Keith in MacFound IT to set up a Partner role in Okta.
 Note that we strip spaces on our side: "Partner Researcher" would
@@ -181,7 +181,7 @@ group if you want to be able to assign it to local logins.  The only
 way to do that is a line of code in LocalSettings.php, which implies
 that one really should do it via ansible.
 
-## [2020-05-18 3pm CT] Frank/Karl discussion about new "Partner" view.
+## 2020-05-18 3pm CT: Frank/Karl discussion about new "Partner" view.
 
 First, we confirmed that the anticipated URL change ("lfc" ->
 "100Change2020") has not happened yet.
@@ -198,7 +198,7 @@ to the Templates table on the MainConfig page.
 Frank had to hop off, but we'll talk later today.  Agenda for that
 discussion is in the next entry.
 
-## [2020-05-14] Jeff/Karl meeting sync-up and planning meeting.
+## 2020-05-14: Jeff/Karl meeting sync-up and planning meeting.
 
 * Add new intermediate access level, "Partner".
 
@@ -311,7 +311,7 @@ discussion is in the next entry.
 
   See also: https://xkcd.com/1425/
 
-## [2020-04-17] Frank/Karl meeting re newline formatting etc.
+## 2020-04-17: Frank/Karl meeting re newline formatting etc.
 
 Our ideas about improving wiki formatting by looking for patterns of
 consecutive newlines have foundered on the rocks of the inconsistency
@@ -329,7 +329,7 @@ Discovery that application PDF has most of the data.
 Budget line items: xpdf->html more efficient than pdfminer (from
 cafr-parsing).  Cache the files etc.
 
-## [2020-04-07] Jeff/Frank/Karl sync-up
+## 2020-04-07: Jeff/Frank/Karl sync-up
 
 At Jeff's request Frank added the organization to the [100&Change 2020
 TOC](https://torque.leverforchange.org/lfc/index.php/Finalist_Candidates).
@@ -341,7 +341,7 @@ Zulip](https://chat.opentechstrategies.com/#narrow/stream/45-Lever-for.20Change/
 Other than that, this was mostly a business planning meeting not a
 technical meeting.
 
-## [2020-03-24] Frank/Karl sync-up
+## 2020-03-24: Frank/Karl sync-up
 
 2017 MacFound competitions are now migrated to Torque.  Partners site
 not yet migrated, but that should be easy now that MacFound's own site
@@ -601,7 +601,7 @@ Also some time was spent on looking at RSS on the main LFC site, and a todo
 item was added to make a given rss xml work.  Similarly, investigate maybe
 adding a twitter hashtag watching extension.
 
-## [2020-03-13] Frank/Karl check-in
+## 2020-03-13: Frank/Karl check-in
 
 EO stuff up on or before Tuesday.  MediaWiki-local login for now;
 Frank has created an Admin user and will put it in encrypted vault.
@@ -646,7 +646,7 @@ that there's no corrections UI yet anyway, in this email:
       Date: Mon, 16 Mar 2020 16:06:10 -0500
       Message-ID: <874kuoj9h9.fsf@red-bean.com>
 
-## [2020-03-09] Jeff/Frank/Karl
+## 2020-03-09: Jeff/Frank/Karl
 
 * Documenting the extra stuff
 
