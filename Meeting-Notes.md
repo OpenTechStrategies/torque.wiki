@@ -3,6 +3,64 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## [2020-05-30 1:30pm CT] Frank/Karl discussion about LFC Research Partner attachment filtering.
+
+Frank will categorize attachments as follows, so that we can control
+who has access to which attachments.  These categories may change in
+the future, but for now they're sufficient to handle the immediate
+access-control needs we have for the "LFC Research Partners" role.
+
+* **Sensitive to Applicant**:
+  - `Financials`
+
+* **Sensitive to LFC**:
+  - `Tech Review`
+
+* **Agreements**:
+  - `MOU`
+
+* **Not Sensitive**:
+  - `Application`
+  - `Covid Response`
+  - `Fact Sheet`
+
+* **Other**:
+  - (anything else goes here)
+
+As per the
+[2020-05-14](https://github.com/OpenTechStrategies/torque/wiki/Meeting-Notes#2020-05-14-jeffkarl-meeting-sync-up-and-planning-meeting)
+meeting, attachments in the categories *Sensitive to Applicant* and
+*Sensitive to LFC* should not be visible to `LFCResearchPartners`.
+They do have access to all the other attachments (yes, including
+*Agreements*).
+
+Karl will follow up some more in the thread about the new data from
+Muhsin et al, among other things starting the larger conversation
+about how to bring in third-party reviews in a way that will be
+compatible with Torque.
+
+Frank and Karl also discussed why we don't keep the wiki view
+templates in Git-based version control (Karl was wondering about this,
+when he was recently editing some templates).  The reason is that
+others, e.g. LFC, sometimes edit those templates too.  Also, whether
+others are editing the templates or not, they may want to view the
+templates' change history, so therefore that history is best kept in
+MediaWiki's built-in version control rather than in Git.
+
+Karl blue-skied for a bit about how we *could* in theory have it both
+ways: version the pages in git, but the upload script would check to
+see if the production page had changed, and if so then display the
+diff and offer the various next-steps options, etc.  But that's a lot
+of complexity for a rather minor process improvement. We agreed it's
+not worth it to implement that right now.
+
+*However*, Frank pointed out that it would be very nice to have a
+command-line script that when handed a wiki URL would grab the page
+into your `${EDITOR}` for editing, and then automagically push it back
+up to the wiki along with a log message when you're done.  Karl said
+that the next time he's editing templates in the wiki, he'll implement
+that script.
+
 ## [2020-05-25 12pm CT] Frank/Karl discussion about logs and dev/staging sites.
 
 * Regarding development / staging sites
