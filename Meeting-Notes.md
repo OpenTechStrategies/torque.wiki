@@ -14,12 +14,15 @@ access-control needs we have for the "LFC Research Partners" role.
   - `Financials`
 
 * **Sensitive to LFC**:
-  - `Tech Review`
+  - `Tech Review` *(when non-anonymous)*
+  - `Peer and Wise-Head Judging Comments` *(when non-anonymous)*
 
 * **Agreements**:
   - `MOU`
 
 * **Not Sensitive**:
+  - `Tech Review` *(when anonymous)*
+  - `Peer and Wise-Head Judging Comments` *(when anonymous)*
   - `Application`
   - `Covid Response`
   - `Fact Sheet`
@@ -33,6 +36,11 @@ meeting, attachments in the categories *Sensitive to Applicant* and
 *Sensitive to LFC* should not be visible to `LFCResearchPartners`.
 They do have access to all the other attachments (yes, including
 *Agreements*).
+
+Note that we only have non-anonymous Tech Review comments, while
+conversely we only publish anonymized versions of the Peer And
+Wise-Head Judging Comments.  Thus for the former, LFCResearchPartners
+won't have access to it, and for the latter they will.
 
 Karl will follow up some more in the thread about the new data from
 Muhsin et al, among other things starting the larger conversation
