@@ -170,6 +170,83 @@ neighborhood.)
     documentation is not always clear about which each one does.
     Experimentation is the norm.
 
+## 2020-05-27: Pirin/Jeff/Karl discussion about CSV formatting and escaping.
+
+We made some decisions about how escaping would work.  The notes here
+are from the meeting itself and from a followup email conversation.
+
+0. **Character set and encoding.**
+
+   CSV files are in Unicode UTF-8.
+
+1. **Basic plan for escaping special characters.**
+
+   In the CSV, backslash will be used to escape newline, double-quote,
+   and backslash itself, in the obvious ways:
+
+           \n    \"   \\
+
+   CSV-escaping happens after that, which means that each double-quote
+   character will be doubled: `""`.  Thus, if the user actually
+   entered a double-quote, we'll receive `\""`, which we'll first
+   convert to `\"` (because we un-CSV-escape it) and then to just `"`
+   (because we un-backslash it).
+
+   Current plan is for pipe to *only* be escaped (as `\|`) in columns
+   where it would otherwise be treated as special (see discussion of
+   budget tables below).  However, followup discussion may lead us to
+   always escape pipe, just to reduce the number of conditionals on
+   both sides.  We'll update this if that happens.
+
+2. **Handling lists.**
+
+   There will be a pipe (`|`) between the text blocks that represent
+   the selected items from the list.  This means that there will *not*
+   be a pipe at the end of the final item, but that's okay because the
+   CSV cell itself ends there.
+
+   There will never be a CSV cell that contains both list items and
+   free-form text entered by the user, so therefore we can know that,
+   in a CSV cell that contains list items, the end of the CSV cell is
+   also the end of the final selected list item.
+
+   Obviously, if there is an actual `|` in a list item's text, it will
+   be escaped with backslash (though in practice this is unlikely to
+   ever happen).
+
+3. **Incoming CSV data is not HTML-escaped.**
+
+   Neither the header row nor data rows are HTML-escaped.  Applicants
+   cannot do HTML-formatting when entering their data -- in other
+   words, if they enter the text "`<br>`", we will just treat that as
+   a literal four-character string, no different from "`fish`" or
+   "`star`".  (If they had wanted an actual line break, they could
+   have entered one or more newlines.)
+
+4. **Some list items come with prefixes pre-arranged.**
+
+   Some list items start with a prefix word like "Event: " or "Other:
+   " and that's fine -- we don't need to do anything special, we just
+   treat those like any other item.  The viewer will understand what
+   it represents (e.g., an "other" response that probably was offered
+   at the end of a set of list items).
+
+5. **Handling budget tables.**
+
+   A budget table is a little bit like a mini-CSV inside a CSV cell.
+   Here's how we'll represent it in that outer CSV cell:
+
+   Items in the same budget table row are separated with a single pipe
+   (`|`).  The rows themselves are separated with double pipe (`||`).
+
+   These are separators, not delimiters, so the list item in a row
+   does not end with `|`, and the last row does not end with `||`.
+
+   We won't get a header row for the budget table (e.g., the "line item
+   description" and "amount (us dollars)"), nor will we get the "Total"
+   row at the bottom.  We know the headers because we know what a budget
+   table is, and we can (re)calculate the total if we want to.
+
 ## 2020-05-18 6pm CT: More Frank/Karl discussion about "Partner" view.
 
 Karl will ask Keith in MacFound IT to set up a Partner role in Okta.
