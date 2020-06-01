@@ -3,6 +3,36 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## 2020-06-01 Discuss CSV formatting with Mary of Bridgespan.
+
+Mary happened to call Karl while Karl was on the phone with Frank, so
+we merged the calls and had a conversation about how to format the CSV
+files.  Here's what we decided:
+
+- Preserve all newlines.
+
+- Use a solid "•" (Unicode 8226) for top-level bullet points, and use
+  an empty dot "◦" (Unicode 9702) for second-level bullet points.
+  Note that the current spreadsheet uses lower-case "o" instead of
+  empty dot "◦".  While we could convert "o" if necessary, it's
+  certainly easier if we can just find a "◦" directly.
+
+- When text immediately following a bullet point stops at a colon
+  after a small number of words (say, 20), we will boldface the text
+  leading up to the colon and the colon itself.
+
+- Add two new columns to the overall spreadsheet: "Financial
+  Overview", for the paragraphs in the Financial Overview that precede
+  the table, and "Financial Overview Footnotes" for the footnotes that
+  follow the table.
+
+- The table itself will be in a file called
+  `N-financial-overview.csv`, where N is the proposal's identifying
+  number.
+  
+- For the financial overview table, OTS will make sure that dollar
+  numbers and percent numbers in parentheses are colored red.
+
 ## 2020-05-30 1:30pm CT: Frank/Karl discussion about LFC Research Partner attachment filtering.
 
 Frank will categorize attachments as follows, so that we can control
