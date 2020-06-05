@@ -3,6 +3,47 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## 2020-06-05 Frank/Karl discuss EO semifinalist data
+
+There are basically two ways to create the wiki page that contains all
+thirteen Bridgespan analyses:
+
+1) Torture the idea of a Table of Contents.  But we agree we don't
+   want this kind of kluge.  We have taste.
+
+2) Enhance Torque so that along with render tag, you can specify a
+   view template.  E.g., `{{ #tdcrender:EO2020/id/460.mwiki }}` would
+   now take an additional argument specifying the template, and then
+   there will be a single page that has some introductory material
+   (including a certain table -- see below) followed by a list of all
+   thirteen semifinalists, each using a `#tdrender` tags in this new
+   style.  This is obviously the way to go.
+
+Okay, great, we're decided on (2) then.  Here's how it will work:
+
+There will actually be two new templates.  One (call it
+"`BridgespanTemplate`") will render the information shown in each
+per-semifinalist Microsoft Word document from Bridgespan, though
+rendering it in wiki sectionized style not table style.  The other
+(call it "`BridgespanEntrySummaryTemplate`" or something like that)
+essentially provides a mini TOC for each semifinalist, and we will use
+thirteen of them in a row to render the entries shown on
+[Semifinalists_Supplemental_Materials](https://torque.leverforchange.org/EO2020/index.php/Semifinalists_Supplemental_Materials).
+Note that the table currently at the top of that page will be moved to
+the new Bridgespan analysis page -- this is the "certain table"
+referred to in (2) above.
+
+Frank will also rename the `MwikiTemplate` template pages to be named
+`DefaultTemplate` instead, so that we won't accidentally confuse them
+with the unrelated "`.mwiki`" extension that is used to request
+`#tdcrender` wiki output as opposed to JSON output.
+
+Frank will record the specifics of all the above changes in an entry
+in the SVN-controlled file
+`clients/lever-for-change/torque-sites/EO2020/maintenance/production-torque-updates.org`.
+
+Frank will update bigdata as discussed.
+
 ## 2020-06-01 Discuss CSV formatting with Mary of Bridgespan.
 
 Mary happened to call Karl while Karl was on the phone with Frank, so
