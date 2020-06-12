@@ -3,6 +3,36 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## 2020-06-12 3:30pm Frank/Karl check-in
+
+* LFCResearchPartner role may be getting more complex
+
+  We could consider moving to a capabilities-based model.  This would
+  be awkward, though, because MediaWiki prefers a person to be a
+  member of a group.  Capabilities would come over as groups, and we'd
+  have to know which groups are really groups and which are actually
+  representing capabilities.
+
+  We'll stick with the current way for now.
+
+* Regression checks.
+
+  We discussed the recent attachment-path bug.  Karl to find a place
+  for a new regression checklist to live.  Some items for it:
+
+  - If you've re-run the ETL pipeline, go view some proposals and make
+    sure everything's still there.
+
+  - Log in with various different permissions to view all the template
+    you just adjusted.  For each role, make sure all the data you
+    expect to be there is there, and that data you expect not to be
+    there is not there. 
+
+  - After a TOC change, view other TOCs and make sure they're still
+    rendering correctly.
+
+  - Check that attachments actually work.
+
 ## 2020-06-05 Frank/Karl discuss EO semifinalist data
 
 There are basically two ways to create the wiki page that contains all
