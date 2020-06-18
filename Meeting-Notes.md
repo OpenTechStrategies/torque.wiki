@@ -3,6 +3,121 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## 2020-06-17 12pm PT Jeff/Regina/Karl sync-up
+
+* Complexities of "LFC Research Partner" role and permissions
+
+  The ideal situation would be to have an administrative page that for
+  a given role presents a checklist of fields, and LFC would just
+  choose what fields that role can view.
+
+  However, that feature would take some time to write, and it might
+  not be the best prioritization right now.  After some discussion, we
+  decided that for the time being, these two roles will suffice
+
+  1) *LFC Research Partner*
+
+     Already set up.  It's basically like Staff, except that it has no
+     access to any rankings (neither wise-heads' nor judges'
+     rankings), nor to financial attachments.
+
+  2) *LFC Evaluator* (a.k.a. *Technical Assistants*)
+
+      Similar to LFC Research Partner, but with no access to any
+      judging data nor peer evaluation data.  In other words: no rank
+      (which is also true of LFC Research Partner), no total score, no
+      criteria comments, no criteria scores, no access to financial
+      attachments (which is also true of LFC Research Partner).
+
+  During that discussion, eventually concluded that Prospective Donors
+  (people who might want to dig deep into various competitions) are
+  the same as LFC Research Partners, in terms of what they should be
+  able to access.
+
+  Karl will make a single page somewhere that says what the different
+  roles see, and will link to it from the appropriate places.  That
+  new page should also link to the actual configuration pages.
+
+  We discussed what constitutes sensitive data (see the [2020-05-30
+  meeting
+  notes](https://github.com/OpenTechStrategies/torque/wiki/Meeting-Notes#2020-05-30-130pm-ct-frankkarl-discussion-about-lfc-research-partner-attachment-filtering)
+  for a previous discussion about what is considered "sensitive
+  data"):
+
+  - Board comments (should always stay within board + LFC staff)
+  - Rankings
+  - Scores
+  - Financials
+  - Tech review comments
+  - Pages that are specific to certain competitions 
+    (e.g., the Semfinalists page in EO)
+
+* Upcoming competition(s) will be arriving soon
+
+  Probably next week or maybe around July 1st.
+
+  (See ref:22e246ea in OTS internal notes for details.)
+
+* How to best incorporate third-party reviews (like, e.g., Bridgespan)
+
+  Jeff points out that the central high-level question here is "How do
+  we segregate proposals from diligence data?"
+
+  Can we present a summary view of a competition to donors?
+
+  Can we make a split-pane view possible, with proposal on the left
+  and comment forms on the right?
+
+  OTS to prototype the latter.  Think of it as a structured version of
+  [TeamComments](https://github.com/opentechstrategies/TeamComments)
+  (it's really a superset of TeamComments, and so the latter might
+  eventually get reimplemented using this new thing).
+
+* High-level prioritiziation of features
+
+  We need a place to see the current priorities list.  Basically, we
+  need a project management dashboard, or at least a running memo.
+
+  OTS would prefer not to use Asana, for various reasons, so what
+  we're going to do instead is create a "Torque Feature Requests"
+  Google Doc.  Karl will make that, bring it up to date (from the
+  existing Feature Requests page), link to it from all the right
+  places, and share it out.  This will be our new project management
+  place.  (Later we might consider Etherpad, or a Rich Text editor in
+  a wiki, but for now a Google Doc is a good most-of-the-way
+  solution.)
+
+  Current priority list:
+
+    - Adding the new LFC Evaluator role
+
+    - Better logging (for Cecilia among others)
+
+      (Note: should show API accesses, e.g., by Candid.)
+
+    - The cross-competition "global view" for LFC (see below)
+
+* Global View
+
+  Getting everything under one umbrella for LFC and research partners.
+
+  We basically understand what this is, but we may need to define it a
+  bit more concretely.  It will be a major feature advancement.
+
+* Report on what was fetched via API.
+
+  Is there an easy way to know or check on what data was ultimately
+  pulled via API by Candid?  Specifically, main contact email
+  addresses?
+
+  Karl will see if we can just go into DB and get this information.
+
+* Development forecast
+
+  Karl pointed out that we're in a slow time right now, because we're
+  hiring more people to do development, and that we will be making up
+  for it once the new folks are on board.
+
 ## 2020-06-12 3:30pm Frank/Karl check-in
 
 * LFCResearchPartner role may be getting more complex
@@ -130,6 +245,10 @@ access-control needs we have for the "LFC Research Partners" role.
 
 * **Other**:
   - (anything else goes here)
+
+(Note: See also our later discussion in the
+[2020-06-17](https://github.com/OpenTechStrategies/torque/wiki/Meeting-Notes#2020-06-17-12pm-pt-jeffreginakarl-sync-up)
+meeting about what constitutes sensitive data.)
 
 As per the
 [2020-05-14](https://github.com/OpenTechStrategies/torque/wiki/Meeting-Notes#2020-05-14-jeffkarl-meeting-sync-up-and-planning-meeting)
