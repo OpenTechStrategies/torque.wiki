@@ -87,6 +87,10 @@ reverse chronological order, that is, newest on top.
   a wiki, but for now a Google Doc is a good most-of-the-way
   solution.)
 
+  (UPDATE 2020-06-18: Karl has created the Google Doc and linked to it
+  from the old [Feature
+  Requests](https://macfound.opentechstrategies.com/lfc/index.php/FeatureRequests) page.)
+
   Current priority list:
 
     - Adding the new LFC Evaluator role
