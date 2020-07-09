@@ -3,6 +3,56 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## 2020-07-09 10am CT Mike/Frank/Karl roadmap planning meeting
+
+* Feature roadmap
+
+  (Reference: [LFC Torque Feature Requests and Roadmap](https://docs.google.com/document/d/1WmWvBj05P0nUyJuDb8CpCTP0Bwc5AinVWpyq-rNeAzk/edit#))
+
+  - Frank will take on "Adding the new LFC Evaluators role".
+
+  - Mike will take on "Better logging".
+
+  - Mike will take on "Editing proposal data".
+
+* Mike will take on the left-side view dropdown menu issue(s).
+
+  See issues [#22](https://github.com/OpenTechStrategies/torque/issues/22)
+  and [#19](https://github.com/OpenTechStrategies/torque/issues/19).
+
+* Frank to update LLIIA2020 to use the new-style standardized groups.
+
+  (See also [issue #64](https://github.com/OpenTechStrategies/torque-sites/issues/64).)
+
+* Karl to propose Monday, Tue, or Thursday for meeting with LFC.
+
+  Monday preferred.
+
+* Karl to re-encrypt all of LFC bigdata to include Mike
+
+* (DONE) Karl to request Okta accounts for Mike and himself
+  In the "LFC Torque Admin" group.
+
+* Karl to document our design decision to use the distro/OS MediaWiki
+
+  ...as opposed to some containerized thing.  See issues
+  [#56](https://github.com/OpenTechStrategies/torque-sites/issues/56)
+  and
+  [#55](https://github.com/OpenTechStrategies/torque-sites/issues/55).
+
+* Karl to give Mike a copy of the SOW.
+
+* (DONE) Karl to grant Mike the necessary SVN path accesses
+
+* See r16157 and r16159 in the internal repository.
+  We discussed a couple of non-public items.
+
+## 2020/07/01-2020/07/09 Frank/Mike various meetings in Zulip chat
+
+Mike Nolan joined and [started familiarizing
+himself](https://chat.opentechstrategies.com/#narrow/stream/45-Lever-for.20Change/topic/torque/near/86576)
+with Torque and the competitions.
+
 ## 2020-06-17 12pm PT Jeff/Regina/Karl sync-up
 
 * Complexities of "LFC Research Partner" role and permissions
