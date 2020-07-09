@@ -24,7 +24,7 @@ reverse chronological order, that is, newest on top.
 
   (See also [issue #64](https://github.com/OpenTechStrategies/torque-sites/issues/64).)
 
-* Karl to propose Monday, Tue, or Thursday for meeting with LFC.
+* (DONE) Karl to propose Monday, Tue, or Thursday for meeting with LFC.
 
   Monday preferred.
 
