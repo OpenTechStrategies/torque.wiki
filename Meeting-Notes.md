@@ -28,10 +28,14 @@ reverse chronological order, that is, newest on top.
 
   Monday preferred.
 
-* Karl to re-encrypt all of LFC bigdata to include Mike
+* (DONE) Karl to re-encrypt all of LFC bigdata to include Mike
+
+  See `bigdata:r96` and [torque-sites commit c9a5ddb684b](https://github.com/OpenTechStrategies/torque-sites/commit/c9a5ddb684b4a8695ffc6c3bc2b8bd101e1428f0).
 
 * (DONE) Karl to request Okta accounts for Mike and himself
   In the "LFC Torque Admin" group.
+
+  Keith in MacFound IT created these right away when asked.
 
 * Karl to document our design decision to use the distro/OS MediaWiki
 
