@@ -3,6 +3,55 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## 2020-07-16 Jeff/Regina/Frank/Mike/Karl roadmap meeting
+
+* [Features Roadmap](https://docs.google.com/document/d/1WmWvBj05P0nUyJuDb8CpCTP0Bwc5AinVWpyq-rNeAzk/)
+
+* Permissions on who can view logs.
+
+* Changing `/lfc` URL path to `100Change2020`.
+
+## 2020-07-13 Frank/Karl discussion about next things to do
+
+* Frank to grab Better Logging from Mike
+
+  Will create an issue in `torque-sites`.  Events to log:
+
+  - Viewing a page
+  - Making a comment
+  - Doing any kind of PickSome
+  - SimpleFavorites action
+  - API "dump all" request
+  - Logged in for the first time
+  - Logged in
+  - Created a (non-proposal) page
+  - Edited a (non-proposal) page
+  - Deleted a (non-proposal) page
+  - Renamed a (non-proposal) page
+  - our bot refreshed all the proposal data
+  - referer page (but only if within torque.leverforchange.org)
+
+  Look into possibility of storing an arbitrary JSON blob as the log
+  item text, and then specifying a callback for the rendering.  This
+  would allow us to change the output format retroactively in the
+  future.
+
+* Tech debt discussion
+
+- Centralizing ETL pipeline Python code
+
+  This will involve creating a shared library of ETL pipeline
+  functions.  This will still live in `torque-sites`, just in its own
+  top-level subdirectory.
+
+- Centralizing MediaWiki and SimpleSample to use distro packages
+
+  ...and cleaning up how LocalSettings.php is configured.  Long term
+  benefits would include Jason's maintenance time, upgrades, new
+  developer onboarding.
+
+* +1 for Mike to script the setup process with current sample data
+
 ## 2020-07-09 10am CT Mike/Frank/Karl roadmap planning meeting
 
 * Feature roadmap
