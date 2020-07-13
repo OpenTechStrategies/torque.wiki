@@ -37,14 +37,14 @@ reverse chronological order, that is, newest on top.
 
   Keith in MacFound IT created these right away when asked.
 
-* Karl to document our design decision to use the distro/OS MediaWiki
+* (DONE) Karl to document our design decision to use the distro/OS MediaWiki
 
   ...as opposed to some containerized thing.  See issues
   [#56](https://github.com/OpenTechStrategies/torque-sites/issues/56)
   and
   [#55](https://github.com/OpenTechStrategies/torque-sites/issues/55).
 
-* Karl to give Mike a copy of the SOW.
+* (DONE) Karl to give Mike a copy of the SOW.
 
 * (DONE) Karl to grant Mike the necessary SVN path accesses
 
