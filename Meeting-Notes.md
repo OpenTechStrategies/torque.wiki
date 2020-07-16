@@ -3,15 +3,140 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
-## 2020-07-16 Jeff/Regina/Frank/Mike/Karl roadmap meeting
+## 2020-07-16 Jeff/Frank/Mike/Karl roadmap meeting
 
-* [Features Roadmap](https://docs.google.com/document/d/1WmWvBj05P0nUyJuDb8CpCTP0Bwc5AinVWpyq-rNeAzk/)
+Mike Nolan's first meeting -- welcome, Mike!
 
-* Logging, and permissions on who can view logs.
+Reference: [Features Roadmap](https://docs.google.com/document/d/1WmWvBj05P0nUyJuDb8CpCTP0Bwc5AinVWpyq-rNeAzk/) (Google Doc)
 
-  Start [here](https://torque.leverforchange.org/LLIIA2020Demo/).
+Notes:
 
-* Changing `/lfc` URL path to `100Change2020`.
+* We'll set up the "LFC Evaluators" role in all competitions.
+
+  A general question to ask about new roles is: which proposals can
+  the role see?  For now, we're going with "all the proposals that
+  Board Members can see".  Another possibility would be a superset of
+  that, for example, including proposals that didn't pass peer-review.
+
+* Next two deliverables are "Logging" and "Editability".
+
+  Logging is mostly done.  See demo notes a bit father down in these
+  meeting notes.
+
+  Proposal editability is in mid-development, and we'll show something
+  as soon as we have it.
+
+  (Both features are described further in the [features
+  roadmap](https://docs.google.com/document/d/1WmWvBj05P0nUyJuDb8CpCTP0Bwc5AinVWpyq-rNeAzk/)
+  doc.)
+
+* Moved "Global View" feature onto the roadmap.
+
+  After completion of the Logging and Editability features, the
+  long-awaited Global View is up next.  OTS will do some internal
+  design work first, and then have a meeting with LFC to resolve
+  design and UI questions that OTS can't figure out on its own.
+
+  Note that researchers do not need the Global View feature to do
+  their much-anticipated machine learning experiments.  They can
+  already loop over the (mere) 4 or so current competitions and use
+  the API to grab all the proposals from each.  So the experiments can
+  start any time.  There is no need to wait for Global View to be
+  implemented, although Global View will simplify these kinds of
+  large-scale data grabs once it's done.
+
+* Three new competitions coming soon.
+
+  - **2030Climate**:  We won't put the "2020" suffix on this one, 
+    to avoid causing the obvious confusion.
+
+  - **LSP**: Lone Star Prize: Economic Development in Texas 
+
+  - **ECW**: (See ref:6d7efeb8 in internal notes.)
+
+* Can we unify two different sets of climate proposals?
+
+  MacFound already has a climate program.  Now LFC will be helping to
+  run a separate competition involving climate proposals.  It would be
+  nice to be able to view all those proposals together, but the two
+  programs have different sets of fields (columns).
+
+  *Karl:* Let's create a union set and run that through ETL.
+
+  *Frank:* No, let's expose both field sets in the same competition
+  wiki, because there's no rule that says every proposal in a
+  competition has to use the same template.  That way, all our ETL has
+  to know is which template to use for which proposal.  To make this
+  work, there would be some generalization we'd need to do to the
+  `TorqueConfig:MainConfig` page, but those improvements would help
+  with other upcoming work anyway (e.g., global view).
+
+  *Karl:* Frank is smart.
+
+* LLIIA2020 status.
+
+  - Geographic TOC is done
+
+  - Topic TOC(s) are waiting for LFC to tell OTS what field(s) to use
+
+  - Jeff polished up the left side panel, introductory text, etc.
+
+  - Make sure to keep Muhsin in the loop for LLIIA2020 correspondence.
+
+* Left-side panel standarization.
+
+  For future competitons, we'll implement a standard base left-side
+  panel which LFC may then customize further once the competition is
+  up.  We'll base this standard on the EO2020 competition.  We'll
+  probably defer this until we're also doing the ETL unification
+  project, though, since a shared standard panel will obviously be
+  easier to implement in a unified ETL system.
+
+  Now filed as [issue #72](https://github.com/OpenTechStrategies/torque-sites/issues/72).
+
+* Demonstration of in-progress logging feature.
+
+  Demo'd [here](https://torque.leverforchange.org/LLIIA2020Demo/).
+
+  OTS will make further formatting improvements, as Frank and Karl
+  discussed in a follow-up call immediately after this meeting:
+
+  - Trim down the "Logs" selection menu at the top of the control box.
+
+  - Get rid of "Tag filter:" and "Show additional logs:" subsections
+    in the control box.
+
+  - After each log item's datestamp, put widespace-emdash-widespace.
+
+  - All occurrences of `(talk | contribs | block)` after a username
+    should go away
+
+  - The word "User" before a username (in some MediaWiki-generated log
+    entries) should go away.  
+
+  - However, note that entries that say "User account So-And-So was
+    created by..." should keep the words "User account" on the front,
+    although of course they should still lose the occurrences of
+    `(talk | contribs | block)` as per earlier.
+
+   - The `(Created page with "...page content...")` parentheticals
+     should go away
+
+* Handling proposal evaluation/review by third parties.
+
+  The main thing is, put OTS in touch with the third party as early as
+  possible, so we can tell them to send us the information in a
+  spreadsheet, along with a sample of roughly how they'd like it
+  visually formatted so we can set up the wiki page accordingly.
+
+  (We'll probably want real a third-party review feature built into
+  Torque at some point in the future, but for now we're still
+  gathering data on what that feature would look like, so it's
+  probably best for us to handle these manually for a bit longer.)
+
+* When to change `/lfc` URL path to `100Change2020`?
+
+  Not yet.  We'll wait until that competition becomes truly archival.
 
 ## 2020-07-13 Frank/Karl discussion about next things to do
 
