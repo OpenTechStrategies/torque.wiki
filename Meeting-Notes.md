@@ -7,7 +7,9 @@ reverse chronological order, that is, newest on top.
 
 * [Features Roadmap](https://docs.google.com/document/d/1WmWvBj05P0nUyJuDb8CpCTP0Bwc5AinVWpyq-rNeAzk/)
 
-* Permissions on who can view logs.
+* Logging, and permissions on who can view logs.
+
+  Start [here](https://torque.leverforchange.org/LLIIA2020Demo/).
 
 * Changing `/lfc` URL path to `100Change2020`.
 
