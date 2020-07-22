@@ -3,6 +3,43 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## 2020-07-20 Jeff/Regina/Frank/Karl near-term feature priorities
+
+Note that much of the output from this meeting is in the
+[Features Roadmap](https://docs.google.com/document/d/1WmWvBj05P0nUyJuDb8CpCTP0Bwc5AinVWpyq-rNeAzk/) document.
+
+* *LFC Evaluators*
+
+  Discussed; see the *Features Roadmap* document.
+
+* *"Shareable" template to replace "Redacted"*
+
+  Discussed; see the *Features Roadmap* document.
+
+* *Demo Competition*
+
+  Discussed; see the *Features Roadmap* document.
+
+* *Improve the Comments display interface*
+
+  Discussed; see the *Features Roadmap* document.
+
+* *Revised proposals and proposal reviews coming in September.*
+
+  In September, we’ll get revised proposals and proposal reviews
+  (various domain-specific analyses).  These will be PDF documents,
+  written by consultants who will want their formatting left as-is.
+
+  For 100Change2020, the revised proposals come from the applicants,
+  and are just big PDFs.  Fortunately, there are only six of them.
+  They’ll be significantly different from the original proposals,
+  though.
+
+## 2020-07-16 Jeff/Frank/Mike/Karl feature prioritization meeting
+
+Outcomes from this meeting are all reflected in the
+[Features Roadmap](https://docs.google.com/document/d/1WmWvBj05P0nUyJuDb8CpCTP0Bwc5AinVWpyq-rNeAzk/) document.
+
 ## 2020-07-16 Jeff/Frank/Mike/Karl roadmap meeting
 
 Mike Nolan's first meeting -- welcome, Mike!
