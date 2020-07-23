@@ -3,6 +3,28 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## 2020-07-24 Mike/Karl editability feature check-in
+
+TBD
+
+## 2020-07-23 Mike/Karl discussion of setup overhead
+
+Some notes about things that could be improved in the dev setup process.
+
+- Installation of MediaWiki itself could be automated
+
+- SimpleSaml gets downloaded and unpacked, then a script is run.
+  But something apparently failed.
+
+- Are we getting third-party stuff from a stable place on a server we control?
+
+- Manual creation of DB user in MariaDB / MySQL
+  (That is, the user mw connects to the DB with.)  Automated creation
+  fails somehow?  Anyway, ansible tries to run a script later on that
+  tries to modify the DB and that script fails.  Mike just blew away
+  the user and recreated it with the right permissions, but obviously
+  he shouldn't have to do that.
+
 ## 2020-07-20 Jeff/Regina/Frank/Karl near-term feature priorities
 
 Note that much of the output from this meeting is in the
