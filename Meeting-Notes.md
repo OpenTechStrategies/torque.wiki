@@ -3,9 +3,76 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## 2020-07-28 Mike/Frank/Karl editability feature check-in.
+
+We reviewed and discussed the user interface, which has made a lot of
+progress: the edit buttons now open up an inline edit form.  We then
+discussed various UI design and implementation considerations.  Our
+decisions are listed below.
+
+* **DECISION**: *Each edit button's position and styling will be controlled from the proposal template.*
+
+  The reason this level of control is necessary is the heterogeneity
+  of fields on a proposal page.  Some fields correspond to (say) a
+  single paragraph of text from a single column in the proposal.
+  Other fields, such as address fields, might correspond to an
+  assemblage of data from different columns; for example, in an
+  address field the "Chicago" and "Illinois" might actually come from
+  different columns.  Still other fields *look* like they're assembled
+  from multiple columns but actually come from one column; for
+  example, in a top-level "Comments" field there might be a subfield
+  "Magnitude of Impact", which contains a bullet-point list of
+  comments -- but those bullet points are all coming from one field,
+  which has them actually written out as bullet points, and we need to
+  be able to position an edit button so that it is clear that it
+  applies to the entire field, not just to the first or the last
+  bullet point.
+
+* **DECISION**: *The overlay table will live in memory the same way current Torque data does.*
+
+  This means we'll defer decisions about [issue
+  #26](https://github.com/OpenTechStrategies/torque/issues/26) ("Move
+  spreadsheet storage to postgres") until later.
+
+* **DECISION**: *We settled on what fields the overlay "table" should have.*
+
+   Those fields are now listed in [issue
+   #32](https://github.com/OpenTechStrategies/torque/issues/32#issuecomment-665167663).
+
+* **DECISION**: *Ensure that data writes for the edit data are atomic.*
+
+  Atomicity in proposal data now matters for the first time, since
+  these edits are effectively becoming part of the proposal data.
+  This never mattered before because the only proposal data being
+  written was the original spreadsheet data, and we could always just
+  re-run ETL as part of the recovery.
+
+  As long as we're making data writes of edit data be atomic, we might
+  as well use the same functionality to make the original spreadsheet
+  writes be atomic too, just for good form.
+
+  (Note that features that have their own plugins, such as
+  TeamComments, were using the database already, so they have
+  atomicity and are not a concern here.)
+
+* **DECISION**: *Make the dev-demo wiki public and not require login.*
+
+  This is so we can easily show the in-progress feature to LFC.
+
+Also, Mike experienced some
+[problems](https://chat.opentechstrategies.com/#narrow/stream/45-Lever-for.20Change/topic/torque/near/88534)
+with `opass`; Karl will debug, asking Mike for help reproducing the
+bug as necessary.
+
+## 2020-07-27 Mike/Karl editability feature check-in
+
+Another quick check in.  Progress looking good; we made some more
+decisions about how the UI should work.  See the next meeting for
+a more substantive report.
+
 ## 2020-07-24 Mike/Karl editability feature check-in
 
-TBD
+Just a quick check in.  Progress looking good.
 
 ## 2020-07-23 Mike/Karl discussion of setup overhead
 
