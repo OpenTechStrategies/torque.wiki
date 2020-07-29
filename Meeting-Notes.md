@@ -3,6 +3,51 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## 2020-07-29 Mike/Karl editability feature UI check-in.
+
+* Button code in template.
+
+  We discussed the possibility of compressing the long button
+  expressions into a shorter new jinja template code for buttons, but
+  we decided to defer, since we don't yet know how many different
+  types of button styles we'll need.  We can introduce new template
+  codes at any time, and furthermore it doesn't even have to be done
+  all at once, so let's find out more about the problem space before
+  we make this abstraction.
+
+* Editing list-type items.
+
+  Yes, just edit the full spreadsheet cell value as one text field,
+  with the understanding that the user will need to preserve the
+  newlines (e.g., in a list of cities).  However, when it is a
+  list-type item -- which we can determine unambiguously, as the
+  spreadsheet itself uses row 2 to give type information -- we'll
+  display a warning next to the edit form about how the newline-based
+  separation has to be preserved.
+
+* Document steps to remove login gateway.
+
+  Once Mike figures out how to disable login (e.g., for demo sites),
+  he will document the steps in `INSTALL.md`.
+
+* Include log message in the overlay table that records edits.
+
+  Karl has already [updated issue
+  #32](https://github.com/opentechstrategies/torque/issues/32#issuecomment-665167663)
+  accordingly.
+
+* Next checkin will be Friday morning.
+
+  We'll do it early (3:30pm London / 8:30am Chicago).  If progress is
+  sufficiently far along, Karl will then schedule a demo with LFC.
+
+* Mike was having some `opass` problems yesterday.
+
+  Solved; we successfully debugged this.
+
+  We also discussed setting up opass path completion in the shell.
+  See `utils/bash-completion` in the OTS SVN tree for how to do it.
+
 ## 2020-07-28 Mike/Frank/Karl editability feature check-in.
 
 We reviewed and discussed the user interface, which has made a lot of
