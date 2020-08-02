@@ -3,6 +3,49 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## 2020-07-31 Frank/Karl check-in.
+
+* Frank will set up demo site.
+
+* Frank will do the first draft of the pseudonymized comments.
+  The hard part is actually coming up with stable pseudonyms.
+
+* Frank reviewed Yaxel's [PR #35](https://github.com/OpenTechStrategies/torque/pull/35).
+
+## 2020-07-31 Mike/Karl editability feature UI check-in.
+
+* Progress looking good!  
+
+* Discussed design for back-end representation and storage of edits.
+  See [commit
+  3f36624e7dee](https://github.com/OpenTechStrategies/torque/commit/3f36624e7dee)
+  on branch
+  [32-editability-feature](https://github.com/OpenTechStrategies/torque/tree/32-editability-feature),
+  which Karl created for Mike to store his work on (i.e., it should be
+  a continuation of the
+  [torque-edit2](https://github.com/Nolski/torque/tree/torque-edit2)
+  branch in Mike's clone repository).  Karl added a [note to issue
+  #32](https://github.com/OpenTechStrategies/torque/issues/32#issuecomment-667686196)
+  to that effect.
+
+* Discussed OTS preference for dev branches to live in the OTS repository.
+
+  I.e., not in one's personal clone, though it's not a big deal either
+  way, and see below for how this relates to SSH key policy.
+
+* SSH key policy.
+
+  SSH private keys that give access to OTS resources shouldn't live on
+  machines we don't control, like AWS servers.  This is related to the
+  choice to use one's own clone to hold branches, since then one can
+  have a repository-specific SSH key for one's own repository on (say)
+  an AWS server and it doesn't matter for OTS -- we just review the PR
+  when it comes in.  Karl and James will discuss, refine, and document
+  this policy (they did so right after this meeting).
+
+* Preference to push to GitHub regularly.  Karl and James will
+  document this too.
+
 ## 2020-07-29 Mike/Karl editability feature UI check-in.
 
 * Button code in template.
