@@ -3,6 +3,26 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## 2020-08-03 Frank/Karl check-in.
+
+* Demo site.
+
+  Demo site is ready: https://torque.leverforchange.org/DemoView/ .  
+  I [customized the sidebar](https://torque.leverforchange.org/DemoView/index.php/MediaWiki:Sidebar).
+
+  Frank will contact MacFound IT about getting Okta logins for the demo site.
+
+* Pseudonymized comments.
+
+  The design for pseudonymized comments is done.  Frank is starting
+  implementation now and expects to finish very soon (possibly today,
+  but anyway days not weeks).
+
+* LFC Evaluator role.
+
+  The LFC Evaluator role is done, except for the pseudonymized
+  comments part of course.
+
 ## 2020-07-31 Frank/Karl check-in.
 
 * Frank will set up demo site.
