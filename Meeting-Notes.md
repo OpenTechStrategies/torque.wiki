@@ -3,6 +3,86 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## 2020-08-04 Jeff/Frank/Yaxel/Karl demos and roadmap discussion.
+
+Note that many of the detailed outcomes from this meeting are recorded
+in the [LFC Torque Features Requests and
+Roadmap](https://docs.google.com/document/d/1WmWvBj05P0nUyJuDb8CpCTP0Bwc5AinVWpyq-rNeAzk/)
+document, and only referred to from here.
+
+* Logging feature to be deployed.
+
+  **DECISION**: Deploy logging feature to production for all
+  competitions.  Frank has confirmed that only LFC Staff and LFC
+  Admins can see the logs page (other groups, e.g., Board Members,
+  cannot see it).
+
+* Walk-through of new editability feature.
+
+  The results of this walk-through are recorded in [issue
+  #32](https://github.com/opentechstrategies/torque/issues/32#issuecomment-668783199).
+
+* Walk-through of new DemoView site.
+
+  - **DECISION**: Show every feature in the DemoView site.
+
+    Throw all the sinks in the kitchen on to the DemoView site, at
+    least for now.  If it ever gets too cluttered, LFC will let us
+    know and we’ll adjust accordingly then.
+
+  - **DECISION**: Keep the “Semifinalist Memos” page in DemoView.
+
+  - Jeff may make a video to go with the demo site.
+
+  - Jeff may ask MacFound IT for direct Okta admin capability.
+
+  - Discussion of user/group management.
+
+    We need the ability to add someone to specific competitions (e.g.,
+    LLIIA2020), and for that person to be a member of "LFC Decision
+    Makers".
+
+    However, we *think* that Okta can't have a given user be in a
+    certain group for certain competitions yet not be in that group
+    for other competitions.  In other words, if someone is in "LFC
+    Decision Makers" for one competition (that they log in to using
+    Okta), then they're in that group for *every* competition to which
+    they have access via Okta.  Jeff is going to discuss this with
+    Keith.
+
+  - DONE (well, in review): Karl to put The Canonical List of Okta
+    groups into this document.  See [PR
+    #73](https://github.com/OpenTechStrategies/torque-sites/pull/73).
+    Karl will send Jeff a link to the appropriate Torque docs once
+    this PR is merged.
+
+  - TODO: Karl to mail Keith and Jeff proposing a set of demo users/roles.
+
+  - TODO: Frank to add “Torque Configuration” to the left-side menu panel, under “Tools”.
+
+* Various LLIIA2020 changes.
+
+  See the "LLIIA2020 requests" item in the [google
+  doc](https://docs.google.com/document/d/1WmWvBj05P0nUyJuDb8CpCTP0Bwc5AinVWpyq-rNeAzk/).
+  We're tracking these requests there instead of here because we want
+  to go over them at the next meeting, and that's the doc we'll be
+  looking at during that meeting.
+
+* Pseudonymous Comments.
+
+  Frank will push the new Pseudonymous Comments feature out to all
+  competitions (especially important to get it deployed to
+  `100Change2020`, a.k.a., `lfc`, since they're going to be using the
+  feature right away), and enable the Pseudonymous-only Comments view
+  for "LFC Evaluators" and "LFC Research Partners" (but make sure that
+  a user sees their own comments as being by them).  Yaxel will do
+  code review; Karl will try to do some too.  Code review should be
+  completed by EOD tomorrow, so Frank can push on Thursday morning.
+
+* Global View feature.
+
+  We'll meet tomorrow to focus on this.
+
 ## 2020-08-03 Frank/Karl check-in.
 
 * Demo site.
