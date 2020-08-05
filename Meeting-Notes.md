@@ -17,6 +17,10 @@ document, and only referred to from here.
   Admins can see the logs page (other groups, e.g., Board Members,
   cannot see it).
 
+  This is **DONE** as of the morning of 2020-08-05 (see
+  [here](https://chat.opentechstrategies.com/#narrow/stream/45-Lever-for.20Change/topic/torque/near/89114)
+  for details).
+
 * Walk-through of new editability feature.
 
   The results of this walk-through are recorded in [issue
@@ -58,11 +62,12 @@ document, and only referred to from here.
 
   - TODO: Karl to mail Keith and Jeff proposing a set of demo users/roles.
 
-  - TODO: Frank to add “Torque Configuration” to the left-side menu panel, under “Tools”.
+  - IN PROGRESS: Frank to add “Torque Configuration” to the left-side menu panel, under “Tools”.
+    In progress as of Wednesday, 2020-08-05; see [PR #40](https://github.com/OpenTechStrategies/torque/pull/40).
 
 * Various LLIIA2020 changes.
 
-  See the "LLIIA2020 requests" item in the [google
+  See the "LLIIA2020 requests (as of 2020-08-04)" item in the [google
   doc](https://docs.google.com/document/d/1WmWvBj05P0nUyJuDb8CpCTP0Bwc5AinVWpyq-rNeAzk/).
   We're tracking these requests there instead of here because we want
   to go over them at the next meeting, and that's the doc we'll be
