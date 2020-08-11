@@ -3,6 +3,58 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## 2020-08-11 Frank/Karl 100Change2017 access and roles, etc.
+
+* Adding modern access roles to 100Change2017.
+
+  Karl has followed up in the email discussion about this:
+
+      From: Karl Fogel
+      To: Frank Duncan
+      Cc: Jeff Ubois
+      Subject: Re: Research Partner confusion
+      Date: Tue, 11 Aug 2020 11:56:54 -0500
+      Message-ID: <87tux9jf3d.fsf@red-bean.com>
+
+* Getting Okta enabled for 100Change2017
+
+  Frank will ask MacFound IT to create an Okta app for 100Change2017.
+  He did so right after the meeting:
+
+    From: Frank Duncan
+    Subject: Okta Configuration needed for 2017 100&Change competition
+    To: MacFound IT / DevOps
+    Cc: Jeff Ubois, Karl Fogel, Regina Shoykhet
+    Date: Tue, 11 Aug 2020 10:41:44 -0500
+    Message-ID: <CAK=DgqdwOpcLGQKH4QTwghdicP21R0kiK-+-u=PkN09yHn1A_w@mail.gmail.com>
+
+  And depending on the outcome of the email thread mentioned in the
+  previous item in these notes, Frank may also ask MacFound IT to
+  grant the "LFC Evaluators" and/or "LFC Research Partners" roles to
+  the appropriate Okta users.  Once that's done, he can update the
+  100Change2017 user-group configuration and those users would then be
+  able to log in and see the right things.
+
+* Updating the look-and-feel of 100Change2017.
+
+  Frank will update the look and feel of 100Change2017 to match the
+  modern competitions.  Specifically: give it a Snapshot box and
+  update the formatting of the judging data.
+
+* Frank reviewed Yaxel's [PR #39](https://github.com/OpenTechStrategies/torque/pull/39) and [PR #35](https://github.com/OpenTechStrategies/torque/pull/35).
+
+* Karl will respond in the email thread about geography nomenclature.
+
+  Frank alerted Karl to it in the meeting.  Karl followed up right
+  after the meeting:
+
+      From: Karl Fogel
+      To: Frank Duncan
+      Cc: Muhsin Hassan, Jeff Ubois
+      Subject: Re: [COMPETITION NAME REDACTED] Wiki Geography TOC
+      Date: Tue, 11 Aug 2020 12:09:49 -0500
+      Message-ID: <87imdpjehu.fsf@red-bean.com>
+
 ## 2020-08-04 Jeff/Frank/Yaxel/Karl demos and roadmap discussion.
 
 Note that many of the detailed outcomes from this meeting are recorded
