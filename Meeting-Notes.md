@@ -3,6 +3,55 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## 2020-08-14 Mike/Karl editability feature and browser compatibility.
+
+Mike, Frank, Karl.
+
+Mike will:
+
+* Resolve the JS mis-minification bug.
+
+  We started by debugging what appears to be a Mediawiki JS
+  minification bug w.r.t. our JS.  Upgrading MediaWiki to 1.35 might
+  do it; Mike will try that first.
+
+* Test with Firefox `68.11.0esr` (or a nearby version)
+
+  Karl was experiencing problems that Frank and Mike (with their more
+  recent Firefoxes) were not experiencing.  Specifically, hitting
+  `Edit` and then `Cancel` would result in the editable text-field
+  remaining in place, over the regular text, and then hitting `Edit`
+  again would stack a new editable text-field above or below the first
+  one.  Etc, etc, lather, rinse, repeat until you have an infinitely
+  tall stack of text fields.
+
+* Make a candidate list of browsers and versions for testing.
+
+  We may not cover all of them, but we want to at least start from a
+  known list and then work backwards from that.
+
+* File a bug report about the "duplicate fields on a page" situation.
+
+  What happens if the same spreadsheet field (e.g., `Description`) is
+  used in two different places on a proposal page, and someone edits
+  one of those places?  The other place will not be updated until the
+  page is refreshed.  But we don't necessarily want to refresh on
+  every save-after-an-edit, because a person might have scrolled to
+  get to the place where they are in the page (instead of having
+  landed their directly via an anchored URL) in which case refreshing
+  could confusingly reposition the page to somewhere unrelated to the
+  edit they just made.
+
+  We don't have to solve this to ship v1, but we want to remember it.
+
+* Maybe improve the link between edit button and editable field.
+
+  Mike and Frank are thinking about how best to programmatically
+  (symbolically) link the edit button to the target field.  There is a
+  `data-field` attribute right now, but there might still be
+  improvements possible.  (This might be related to the previous item
+  too; not sure.)
+
 ## 2020-08-11 Frank/Karl 100Change2017 access and roles, etc.
 
 * Adding modern access roles to 100Change2017.
