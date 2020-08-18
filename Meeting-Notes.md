@@ -3,6 +3,78 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## 2020-08-18 Mike/Frank/Karl editability feature and browser compatibility.
+
+* We'll kick the browser-compat can down the road for now.
+
+  For now, manual testing in recent browsers will do.  However, see
+  [issue #42](https://github.com/OpenTechStrategies/torque/issues/42)
+  for some research Mike did into browser testing strategies and
+  services.
+
+* Plugins can interfere with the editability feature.
+
+  The Firefox [Edit With
+  Emacs](https://addons.mozilla.org/en-US/firefox/addon/edit-with-emacs1/)
+  plugin currently interferes with the Torque editability feature.  If
+  you have the plugin enabled, then clicking edit then clicking cancel
+  will result in both the editable text field and the original
+  rendered text being present, the former stacked above the latter, as
+  described in [an earlier
+  meeting](https://github.com/OpenTechStrategies/torque/wiki/Meeting-Notes#2020-08-14-mikekarl-editability-feature-and-browser-compatibility)
+  where we first discovered it.
+
+  Mike will figure out exactly why the plugin has this effect, just in
+  case it has any wider implications for the robustness of our
+  editability feature.
+
+* Protect against the usual concurrent-edits race condition problem.
+
+  1. X loads page P
+  2. Y loads page P
+  3. X starts editing field F
+  4. Y starts editing field F
+  5. Y saves her edits
+  6. X saves her edits, thus overwriting Y's edits.
+
+* Edits can sometimes be lost, probably because JS call is asynchronous.
+
+  Mike will figure out what's going on and fix.
+
+* Problem of filtered lists.
+
+  If the user is getting a filtered version of a list (e.g., the authz
+  is such that the user sees only a proper subset of the field's full
+  contents), then if that user edits the list, the version of the list
+  they save will now become the complete list -- so any items the user
+  couldn't see in the first place will now have been removed.
+
+  Karl isn't sure we actually have such authz anywhere in Torque yet,
+  but we need to keep this possibility in mind.  Not sure what the
+  right solution is yet, except "don't let such users edit things".
+
+* Text we insert in the template could become part of an edit.
+
+  Sometiems we insert text into a field directly in the template
+  (e.g., indentation markers for spacing, or the word "CONFIDENTIAL:"
+  or something like that.  This text which does not come from the
+  spreadsheet data itself should not be part of any edit.
+
+  Mike and Frank discussed some possible solutions.  They sounded
+  reasonable to Karl, but Karl doesn't remember exactly what they
+  were, so he sure hopes Mike and Frank do.
+
+* Mike will set up the editability demo on DemoView.
+
+  Will just do a few fields now, to demonstrate editing of an entire
+  text field, a list-type field, and maybe a span-type field.  Will
+  leave most of the template un-editable, and especially will not add
+  edit buttons to fields likely to be problematic.
+
+* See internal OTS rev r16327 for another topic we discussed.
+
+  It's an addition to the onboarding checklist.
+
 ## 2020-08-14 Mike/Karl editability feature and browser compatibility.
 
 Mike, Frank, Karl.
