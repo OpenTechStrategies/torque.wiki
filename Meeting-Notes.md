@@ -4,10 +4,136 @@ We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
 ## 2020-08-19 LFC/OTS regular progress check-in.
+Jeff, Regina, Jenna, Frank, Karl
 
-See [roadmap
-doc](https://docs.google.com/document/d/1WmWvBj05P0nUyJuDb8CpCTP0Bwc5AinVWpyq-rNeAzk/edit)
-for agenda.
+(The [LFC Torque Feature Requests and
+Roadmap](https://docs.google.com/document/d/1WmWvBj05P0nUyJuDb8CpCTP0Bwc5AinVWpyq-rNeAzk/edit)
+doc is a useful reference for these meetings, as always.)
+
+* Answers to questions about the Lone Star Prize competition.
+
+  - Is the competition itself confidential?
+  
+    Nope, it's public.
+  
+  - Is there a competition logo?
+
+    Jenna will send.
+  
+  - What should shortname be for this competition?
+  
+    "LoneStar2020"
+  
+  - Okta login vs local login?  Both?
+  
+    Regular login only.
+
+  - What groups/roles will be accessing this competition's data?
+
+    We will set up [all the standard groups](https://github.com/OpenTechStrategies/torque-sites/blob/master/DESIGN.md#user-groups).
+  
+  - What permissions do the groups need, especially regarding attachments?
+  
+    LFC will get back to us on this.
+
+  - Which proposals (rows) should be included?
+  
+    LFC will get back to us on this.
+  
+  - Which columns are to be included and which are not.
+  
+    Don't include the "Participant Key" fields, they're long and
+    pointless for normal people.  Every other column can be included
+    for the first draft; LFC will then review and let us know if
+    anything needs changing.
+
+  - How should proposals be sorted initially?
+
+    Sort alphabetical by organization name.
+  
+  - What categorizations do we want to have Tables of Contents for?
+  
+    These:
+
+      + A TOC page organized by "Solution Category"
+      + A TOC page organized by "Current Location of Work" (by county in Texas)
+      + A TOC page organized by "Future Location of Work" (by county in Texas)
+      + A TOC page sorted by organization annual budget
+      + A TOC page sorted by number of employees
+
+  - Is any review/evaluation/ranking data included at competition creation time?
+  
+    We'll have P2P review data.
+
+  - Will review spreadsheets be coming later?
+
+    Yes, more review data will be coming later.
+  
+  - How many different stages of review will there be? (This is not always knowable in advance, and that's fine, but the more we know ahead of time the better.)
+  
+    2 stages: end of Sep we get P2P, end of Oct we get judges'/evaluators' reviews.
+
+  - Do we know what followup information (budget tables, etc?) might be coming later?
+  
+    None anticipated.
+
+  - Any special instructions regarding attachments?
+  
+    No, not at this time.  Should be similar to LLIIA2020 in terms of
+    audited financials attachments, MOUs, etc.
+
+  - Will "Comments" be used?
+  
+    Yes, for DecisionMakers.
+
+  - Will the "Pick Some" extension (e.g., Wild Card selection) be used?
+  
+    Not sure yet; don't enable for now, but this might chnge.
+
+  - Will the "Simple Favorites" feature be used?
+
+    Yes.
+  
+  Based on the above answers, Karl may reorganize and even trim our
+  standard [new-competition question
+  list](https://github.com/OpenTechStrategies/torque-sites/blob/master/INSTALL.md#questions-to-ask-before-creating-a-new-competition)
+  a bit.  For some of those questions, we don't really need to know
+  the answer before setting up the competition.
+
+* Do we need to develop a Personal Notes feature (i.e., user-private comments)?
+
+  **DECISION**: No, not yet.  We may revisit this in the future, but
+  for now we won't schedule it into the roadmap.
+
+* Do we need audited financials and MOU attachments for LLIIA2020?
+
+  OTS doesn't have them.  LFC will let us know if they are needed, and
+  supply them if so.
+
+* Karl to make the "New Competition Questions" list more easily available.
+
+  It's now linked to from the new "References" section at the top of
+  the [roadmap
+  doc](https://docs.google.com/document/d/1WmWvBj05P0nUyJuDb8CpCTP0Bwc5AinVWpyq-rNeAzk/edit).
+
+* Recent log-in issues.
+
+  We discussed how to avoid Matti's experience being repeated.
+
+  We also investigated Regina's issues logging into 100Change2017 via Okta.
+
+  See the [roadmap doc](https://docs.google.com/document/d/1WmWvBj05P0nUyJuDb8CpCTP0Bwc5AinVWpyq-rNeAzk/edit)
+  for more details about both.
+
+* Re "LFC Evaluators" role
+
+  See item "Check that LLIIA2020 handles the “LFC Evaluators” role correctly."
+  in the [roadmap doc](https://docs.google.com/document/d/1WmWvBj05P0nUyJuDb8CpCTP0Bwc5AinVWpyq-rNeAzk/edit).
+
+* Upcoming new competition.
+
+  See OTS internal `ref:93afa164` for confidential information about
+  an upcoming competition.
 
 ## 2020-08-19 Mike/Frank/Karl editability feature check-in
 
