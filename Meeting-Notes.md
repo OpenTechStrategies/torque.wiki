@@ -3,6 +3,44 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## 2020-08-19 Mike/Frank/Karl editability feature check-in
+
+* Frank will complete the set up of DemoView for LFC meeting today.
+
+  Will show editablity for a couple of regular text fields and a
+  couple of lists.  We'll also make sure logging of edits works.
+
+* Large text fields need correspondingly large/tall edit boxes.
+
+  Also, if the editable text is going to extend below the bottom of
+  the edit field, then the field needs a scrollbar.
+
+* Editability of fields that are next to the Snapshot box.
+
+  Due to the effects of CSS float positioning, editing, say, the
+  "Executive Summary" field at the top is wonky -- the edit field
+  shows up way down below the snapshot box, because of how the box
+  is floated.  We need those fields to be editable too, though.
+
+* Editing validated lists
+
+  E.g., "Coding (subject, population, location)" with
+  
+    - Children and youth
+    - Low-income people
+    - People with disabilities
+
+  as its list value.  Those are pre-set values; in fact they get
+  turned in to links.  They can't just be changed to any arbitrary
+  string via editing -- that would break things.  So we should instead
+  present a pre-validated list instead of a text-field.
+
+* What about editing things that are mirrored in the snapshot?
+
+  We can't wait for a page refresh to get the snapshot updated -- it
+  should update when the underlying data gets updated, that is, right
+  when the "Save" button is clicked after editing.
+
 ## 2020-08-18 Mike/Frank/Karl editability feature and browser compatibility.
 
 * We'll kick the browser-compat can down the road for now.
