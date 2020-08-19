@@ -3,6 +3,12 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## 2020-08-19 LFC/OTS regular progress check-in.
+
+See [roadmap
+doc](https://docs.google.com/document/d/1WmWvBj05P0nUyJuDb8CpCTP0Bwc5AinVWpyq-rNeAzk/edit)
+for agenda.
+
 ## 2020-08-19 Mike/Frank/Karl editability feature check-in
 
 * Frank will complete the set up of DemoView for LFC meeting today.
@@ -10,97 +16,17 @@ reverse chronological order, that is, newest on top.
   Will show editablity for a couple of regular text fields and a
   couple of lists.  We'll also make sure logging of edits works.
 
-* Large text fields need correspondingly large/tall edit boxes.
+  (UPDATE: Frank ran into problems.  We'll sync up with Mike tomorrow.)
 
-  Also, if the editable text is going to extend below the bottom of
-  the edit field, then the field needs a scrollbar.
-
-* Editability of fields that are next to the Snapshot box.
-
-  Due to the effects of CSS float positioning, editing, say, the
-  "Executive Summary" field at the top is wonky -- the edit field
-  shows up way down below the snapshot box, because of how the box
-  is floated.  We need those fields to be editable too, though.
-
-* Editing validated lists
-
-  E.g., "Coding (subject, population, location)" with
+* See [this checklist comment in issue #32](https://github.com/OpenTechStrategies/torque/issues/32#issuecomment-676565506).
   
-    - Children and youth
-    - Low-income people
-    - People with disabilities
-
-  as its list value.  Those are pre-set values; in fact they get
-  turned in to links.  They can't just be changed to any arbitrary
-  string via editing -- that would break things.  So we should instead
-  present a pre-validated list instead of a text-field.
-
-* What about editing things that are mirrored in the snapshot?
-
-  We can't wait for a page refresh to get the snapshot updated -- it
-  should update when the underlying data gets updated, that is, right
-  when the "Save" button is clicked after editing.
+  It lists other things that we discussed in this meeting.
 
 ## 2020-08-18 Mike/Frank/Karl editability feature and browser compatibility.
 
-* We'll kick the browser-compat can down the road for now.
-
-  For now, manual testing in recent browsers will do.  However, see
-  [issue #42](https://github.com/OpenTechStrategies/torque/issues/42)
-  for some research Mike did into browser testing strategies and
-  services.
-
-* Plugins can interfere with the editability feature.
-
-  The Firefox [Edit With
-  Emacs](https://addons.mozilla.org/en-US/firefox/addon/edit-with-emacs1/)
-  plugin currently interferes with the Torque editability feature.  If
-  you have the plugin enabled, then clicking edit then clicking cancel
-  will result in both the editable text field and the original
-  rendered text being present, the former stacked above the latter, as
-  described in [an earlier
-  meeting](https://github.com/OpenTechStrategies/torque/wiki/Meeting-Notes#2020-08-14-mikekarl-editability-feature-and-browser-compatibility)
-  where we first discovered it.
-
-  Mike will figure out exactly why the plugin has this effect, just in
-  case it has any wider implications for the robustness of our
-  editability feature.
-
-* Protect against the usual concurrent-edits race condition problem.
-
-  1. X loads page P
-  2. Y loads page P
-  3. X starts editing field F
-  4. Y starts editing field F
-  5. Y saves her edits
-  6. X saves her edits, thus overwriting Y's edits.
-
-* Edits can sometimes be lost, probably because JS call is asynchronous.
-
-  Mike will figure out what's going on and fix.
-
-* Problem of filtered lists.
-
-  If the user is getting a filtered version of a list (e.g., the authz
-  is such that the user sees only a proper subset of the field's full
-  contents), then if that user edits the list, the version of the list
-  they save will now become the complete list -- so any items the user
-  couldn't see in the first place will now have been removed.
-
-  Karl isn't sure we actually have such authz anywhere in Torque yet,
-  but we need to keep this possibility in mind.  Not sure what the
-  right solution is yet, except "don't let such users edit things".
-
-* Text we insert in the template could become part of an edit.
-
-  Sometiems we insert text into a field directly in the template
-  (e.g., indentation markers for spacing, or the word "CONFIDENTIAL:"
-  or something like that.  This text which does not come from the
-  spreadsheet data itself should not be part of any edit.
-
-  Mike and Frank discussed some possible solutions.  They sounded
-  reasonable to Karl, but Karl doesn't remember exactly what they
-  were, so he sure hopes Mike and Frank do.
+* See [this checklist comment in issue #32](https://github.com/OpenTechStrategies/torque/issues/32#issuecomment-676565506).
+  
+  It lists things we discussed in this meeting.
 
 * Mike will set up the editability demo on DemoView.
 
@@ -117,50 +43,9 @@ reverse chronological order, that is, newest on top.
 
 Mike, Frank, Karl.
 
-Mike will:
-
-* Resolve the JS mis-minification bug.
-
-  We started by debugging what appears to be a Mediawiki JS
-  minification bug w.r.t. our JS.  Upgrading MediaWiki to 1.35 might
-  do it; Mike will try that first.
-
-* Test with Firefox `68.11.0esr` (or a nearby version)
-
-  Karl was experiencing problems that Frank and Mike (with their more
-  recent Firefoxes) were not experiencing.  Specifically, hitting
-  `Edit` and then `Cancel` would result in the editable text-field
-  remaining in place, over the regular text, and then hitting `Edit`
-  again would stack a new editable text-field above or below the first
-  one.  Etc, etc, lather, rinse, repeat until you have an infinitely
-  tall stack of text fields.
-
-* Make a candidate list of browsers and versions for testing.
-
-  We may not cover all of them, but we want to at least start from a
-  known list and then work backwards from that.
-
-* File a bug report about the "duplicate fields on a page" situation.
-
-  What happens if the same spreadsheet field (e.g., `Description`) is
-  used in two different places on a proposal page, and someone edits
-  one of those places?  The other place will not be updated until the
-  page is refreshed.  But we don't necessarily want to refresh on
-  every save-after-an-edit, because a person might have scrolled to
-  get to the place where they are in the page (instead of having
-  landed their directly via an anchored URL) in which case refreshing
-  could confusingly reposition the page to somewhere unrelated to the
-  edit they just made.
-
-  We don't have to solve this to ship v1, but we want to remember it.
-
-* Maybe improve the link between edit button and editable field.
-
-  Mike and Frank are thinking about how best to programmatically
-  (symbolically) link the edit button to the target field.  There is a
-  `data-field` attribute right now, but there might still be
-  improvements possible.  (This might be related to the previous item
-  too; not sure.)
+* See [this checklist comment in issue #32](https://github.com/OpenTechStrategies/torque/issues/32#issuecomment-676565506).
+  
+  It lists things we discussed in this meeting.
 
 ## 2020-08-11 Frank/Karl 100Change2017 access and roles, etc.
 
