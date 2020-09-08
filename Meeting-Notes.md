@@ -3,6 +3,66 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## 2020-09-08 Frank/Karl post-vacation catch-up.
+
+* Login UI flow
+
+  Make sure to loop James in on UI review.
+
+* PostgreSQL: we'll use Django ORM with Flask.
+
+* DemoView status and sample data
+
+  It's now using its own independent Torque server.
+
+  We used DemoView for recent editability feature demo.
+
+  DemoView is still using live data, but will soon switch to fake
+  sample data once 
+  [PR #43](https://github.com/OpenTechStrategies/torque/pull/43) 
+  is merged.
+
+* Frank will put commas in "Total Projected Costs" column.
+
+  If field is numeric (i.e., can be parsed by `float()`), then we'll
+  put commas in the amount here (as we do in the Amount column in the
+  Budget Table); otherwise, we'll leave it alone.
+
+* DONE: Right-align amounts on LLIIA2020 budget tables.
+
+  [Here](https://torque.leverforchange.org/LLIIA2020/index.php/HerSkills:_A_Durable_Solution_for_Syrian_Refugees_in_Turkey_(28)#Resources_and_Budget),
+  for example.  Frank did this right before the meeting, in response
+  to my email.  Dang, that's fast.
+
+* Global View
+
+  Karl to schedule internal design meeting.  DONE:
+
+    From: Karl Fogel
+    To: James Vasile, Frank Duncan, Mike Nolan
+    Cc: Jeff Ubois
+    Subject: Internal design meeting for LFC competitions "Global View".
+    Date: Tue, 08 Sep 2020 11:48:17 -0500
+    Message-ID: <87o8mg5i5q.fsf@red-bean.com>
+
+* Geocoding, marker pins, etc.
+
+  Karl to start Google Maps vs OSM discussion with Mike.  DONE:
+
+    From: Karl Fogel
+    To: Mike Nolan, Frank Duncan
+    Subject: Mapping in Torque: Google Maps vs OpenStreetMap.
+    Date: Tue, 08 Sep 2020 15:19:18 -0500
+    Message-ID: <877dt458e1.fsf@red-bean.com>
+
+* Organization duplication analysis.
+
+  Back burner for now until Karl has chance to prioritize it w/ LFC.
+
+* Frank will review PRs [41](https://github.com/OpenTechStrategies/torque/pull/41), [43](https://github.com/OpenTechStrategies/torque/pull/43), and [44](https://github.com/OpenTechStrategies/torque/pull/44).
+
+* Frank will incorporate the new spreadsheet from Jenna into LoneStar2020
+
 ## 2020-08-19 LFC/OTS regular progress check-in.
 Jeff, Regina, Jenna, Frank, Karl
 
