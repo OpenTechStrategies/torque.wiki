@@ -3,6 +3,101 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## 2020-09-10 LFC and OTS discuss review templates, etc.
+Jeff, Regina, Jenna, Muhsin, Frank, Karl
+
+* Login issues
+
+  For now, we'll just try to anticipate problems and make sure to be
+  ready to provide tech support around time of initial login.  The
+  recent redesign of the Okta-vs-regular login choice UI may help.
+  Usually when there are problems it's just that the person clicked in
+  the wrong place or didn't fully grok the instructions; sometimes
+  it's 2FA-related; occasionally it's something we muffed.
+
+* Demo of LoneStar2020 on Monday
+
+  Jenna sent the three people who will be logging in on Monday will be
+  DecisionMakers.
+
+* LLIIA2020 ranking by judges
+
+  Frank knows what this is and will do it.
+
+* Set up DecisionMakers group for LoneStar2020 and LLIIA2020.
+
+  Frank will make sure DecisionMakers group is set up for both
+  LLIIA2020 and LoneStar2020, and coordinate with Keith.
+
+* LLIIA2020 DecisionMakers will see just the Top 15
+
+* LLIIA2020 review template
+
+  Basically, implement it like a "Talk" page, but call it the "LFC
+  Analysis" page.  Have a template on it that matches the review
+  template that they'd like to use.
+
+  - Deadline for this is Sep. 16th/17th.  LFC will be using it heavily
+    starting the week of the 21st.  (On the 15th they'll have the Top
+    15, then till the 24th to finalize.)
+
+  - Separate tab for "LFC Analysis" page, showing template with
+    fields, and Edit buttons for fields that should support editing.
+
+    Each Edit button will correspond to a row in our DB, so everything
+    will be logged as usual.
+
+    Once we've captured that information from the "LFC Analysis" page,
+    we can update the primary page template to display some of it
+    (e.g., in the Snapshot box)
+
+    As soon as possible, LFC will give OTS spreadsheets for the budget
+    tables that need to show up on the "LFC Analysis" pages, and OTS
+    will load them up.  These budget tables are not going to be
+    editable.
+
+  - The "LFC Analysis" page will use the template Jeff sent, which
+    Frank has, so even though Karl isn't sure what it looks like (and
+    it's Karl writing these notes), Karl has complete confidence that
+    everyone *else* knows what this means.
+
+  - We may include links to the analysis page(s) from appropriate
+    places in the TOC.
+
+* Global view, search, API.
+
+  We didn't discuss these in depth in this meeting, but there is much
+  excitement over the upcoming Global View.
+
+## 2020-09-10 Frank/Karl/Mike Global View internal design meeting.
+
+* Started with mini-discussion about internal review interface 
+  
+  Re recent email thread with Jeff, Muhsin, et al: how to incorporate
+  internal review comments into something more like a Talk Page.
+
+* Global view
+
+  - See details in the Global View section of [the usual
+    place](https://docs.google.com/document/d/1WmWvBj05P0nUyJuDb8CpCTP0Bwc5AinVWpyq-rNeAzk/edit).
+
+  - Mike to do some PostgreSQL FTS research and come back tomorrow
+    with a more informed time estimate.
+
+  - Frank to review Yaxel's PostgreSQL changes so far.
+
+  - Frank to set up a basic Global View instance.
+
+* Deploying editability
+
+  - Server-side needs to check permission too
+  - Still need to actually save (pickle) the edit
+  - All the templates need to be updated
+  - No approval UI yet, but that's okay
+
+  Karl to ask Jeff which competitions should get editability,
+  but suspects the answer is "all of them".
+
 ## 2020-09-08 Frank/Karl post-vacation catch-up.
 
 * Login UI flow
