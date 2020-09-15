@@ -3,6 +3,80 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## 2020-09-16 Frank/Mike/Karl Feature and data design discussion.
+
+WIP agenda:
+
+* Editability.
+
+* "LFC Analysis" pages.
+
+* Data design and semantics discussion.
+
+## 2020-09-15 Frank/Mike/Karl Editability UI and design meeting.
+
+* Need more contrast between Save/Cancel buttons in editability feature.
+
+  The two buttons should be more distinct: Save should be the big blue
+  button (the clear default, appx 70% of the width) and Cancel should
+  be the small gray or white button (appx 15% of the available width).
+  The remaining width should be separating space between the buttons.
+
+* Support MediaWiki syntax when editing.
+
+  Paragraph breaks inserted by the user will be paragraph breaks in
+  the result; asterisk-demarcated lists will be real lists in the
+  result, etc.  This requires a round-trip to the server and a full
+  DOM refresh, but the user experience should be okay because the
+  viewpane position on the page won't change.
+
+  This change will mean that default text (i.e., text that's present
+  only in the template, e.g., for fields in the "LFC Analysis" pages)
+  will no longer be present in the text field when you edit.  That's
+  okay, in fact is even a desirable outcome.  And naturally this will
+  fix -- "for free" -- the bug whereby hitting edit and then canceling
+  immediately would result in the default text being rendered in roman
+  type instead of italic until you do something to refresh the page.
+
+  This change also requires assigning the edit button to the editable
+  element unambiguously in the template, which means we have to update
+  all the templates where editing is enabled (just two competitions
+  right now).
+
+* Review of near-term priorities.
+
+  1. Right away:
+
+     - Mike to make the editability fixes discussed above.
+
+       He expects it to be done by tomorrow's meeting.
+
+     - Frank to set up the new 2030 Climate Challenge competition
+
+     For now, no more work is needed on "LFC Analysis", other than to
+     merge Mike's new editability changes as soon as they're ready.
+
+  2. Next up:
+
+     - Mike to continue on search and Global View.
+
+     - Frank to ETL-ize the new sampled data for DemoView.
+
+       Note this happens in `torque` not in `torque-sites`.
+
+  3. A while later:
+
+     - Frank to do the long-needed ETL refactoring.
+
+     - Frank to incorporate org name into TOCs when printing.
+
+       This needs to not affect page titles, so it will involve
+       spelunking in the printing code.
+
+Karl will update [LFC Torque Feature Requests and
+Roadmap](https://docs.google.com/document/d/1WmWvBj05P0nUyJuDb8CpCTP0Bwc5AinVWpyq-rNeAzk/edit)
+accordingly for all the above.
+
 ## 2020-09-10 LFC and OTS discuss review templates, etc.
 Jeff, Regina, Jenna, Muhsin, Frank, Karl
 
