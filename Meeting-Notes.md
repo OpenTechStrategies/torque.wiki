@@ -45,6 +45,20 @@ reverse chronological order, that is, newest on top.
 
 * Climate2030 data received; competition setup will be in next day or two.
 
+### Part 2, Followup with Muhsin
+
+* **DECISION**: Budget table is being replaced by Financial Overview section, to be
+  entered in through wiki edit interface
+
+* **DECISION**: "LFC Consulting Partners" will have ability to edit LFC Analysis
+  (Jeff was involved on this decision)
+
+* **DECISION**: There will be a third tab "Evaluation" that has the Peer Review
+  and Expert Panel comments.  This will be for all of them
+
+* **DECISION**: "DecisionsMakers" will only be able to see the 16 proposals
+  for all TOCs and whatnot.
+
 ## 2020-09-16 11am CT Frank/Mike/Karl Feature and data design discussion.
 
 Review of editability feature, especially on "LFC Analysis" pages.
