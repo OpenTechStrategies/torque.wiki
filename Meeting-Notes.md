@@ -3,15 +3,76 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
-## 2020-09-16 Frank/Mike/Karl Feature and data design discussion.
+## 2020-09-16 1:20pm CT Jeff/Frank/Mike/Karl LFC Analysis pages and editability
 
-WIP agenda:
+* **DECISION**: Make a new authz group "LFC Consulting Partners"
 
-* Editability.
+  This one is like "LFC Staff" but it's for non-LFC-employees, and
+  they won't have TorqueAdmin access.  They have the DecisionMaker
+  (non-Admin) view into the wiki, but they can see all information
+  about proposals, and can see (but not edit) "LFC Analysis" pages.
 
-* "LFC Analysis" pages.
+* **DECISION**: Permissions for "LFC Analysis" will be as follows:
 
-* Data design and semantics discussion.
+  - Everyone can see "LFC Analysis" pages.
+
+  - Only "LFC Staff" has edit ability.
+
+  - Note that some groups don't see ranks.
+
+    (We already know who -- this is well-known and documented.)
+
+* **DECISION**: Deploy "LFC Analysis" to LLIIA2020.
+
+  More likely tomorrow morning than today, because it involves also
+  deploying the new editability feature, of course.
+
+* Frank will take care of the requested new user accounts.
+
+  Four of them: three were already in Frank's queue, and the fourth
+  is [given here](https://chat.opentechstrategies.com/#narrow/stream/45-Lever-for.20Change/topic/torque/near/91545).
+
+  Frank will make sure Jeff has a chance to test-drive the accounts
+  before the real account holders are notified.
+
+* Budget table spreadsheets will soon be on "LFC Analysis" page.
+
+  Frank and Muhsin will work out how OTS gets the information; it's
+  going to be spreadsheets of some kind.  Note there will be no way to
+  edit those tables in the "LFC Analysis" pages, of course.
+
+* **DECISION**: Change "Page" to "Proposal" for proposals that have "LFC Analysis".
+
+* Climate2030 data received; competition setup will be in next day or two.
+
+## 2020-09-16 11am CT Frank/Mike/Karl Feature and data design discussion.
+
+Review of editability feature, especially on "LFC Analysis" pages.
+
+Frank did some live-coding to make various minor adjustments:
+
+* Made paragraph breaks work by using the `replace` function in
+  Jinja templates to replace a newline with a double "<br/>".
+  This is magic that Karl had not been previously aware of.
+  Search for occurrences of "replace" in
+  [this diff](https://torque.leverforchange.org/DemoView/index.php?title=TorqueConfig%3ALFC_Analysis&type=revision&diff=467&oldid=429)
+  for details.
+
+* Adjusted cell padding: now 5px from top and 7px from left.
+
+* Moved the "[edit]" button to the lower left of each cell.
+
+* Decided to leave the single-item lists in the lower table, 
+  because that's how they were in the original Word doc.
+
+* Decided to leave the horizontal lines dividing the top fields, again
+  because that's how the original Word doc is.
+
+* Decided to leave field names in blue, after some experimentation.
+
+  Even though that blue is close to the "I am a link" color, and these
+  are not links, it's still visually nice, so let's leave it.  If LFC
+  ever wants clearer distinction from links, we can revisit this.
 
 ## 2020-09-15 Frank/Mike/Karl Editability UI and design meeting.
 
