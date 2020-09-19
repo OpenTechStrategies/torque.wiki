@@ -3,6 +3,22 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## 2020-09-21 Frank/Karl Check-in
+
+Agenda in progress:
+
+* Check remaining TODOs for log-in improvements.
+
+  See item near top of [roadmap doc](https://docs.google.com/document/d/1WmWvBj05P0nUyJuDb8CpCTP0Bwc5AinVWpyq-rNeAzk/edit#).
+
+* Is "Better integration/display of Comments" addressed by "LFC Analysis" etc?
+
+* Go over the remaining [editability checklist](https://github.com/OpenTechStrategies/torque/issues/32#issuecomment-676565506).
+
+* Go over decisions and todos from the most recent 2020-09-16 meeting.
+
+* Data design for Global View and search.
+
 ## 2020-09-16 1:20pm CT Jeff/Frank/Mike/Karl LFC Analysis pages and editability
 
 * **DECISION**: Make a new authz group "LFC Consulting Partners"
