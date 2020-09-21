@@ -7,13 +7,28 @@ reverse chronological order, that is, newest on top.
 
 * Climate2030: up by end of today or tomorrow
 
+* Karl emailed LFC regarding trying out the "LFC Analysis" pages soon.
+
+  Basically, please don't wait until right before the meeting with
+  donors, because this is a new feature and if anything goes wrong we
+  want to have time to fix it.
+
+  DONE, in this email:
+
+        From: Karl Fogel
+        To: Jeff Ubois, Jenna Schornack, Muhsin Hassan, Regina Shoykhet
+        Cc: Frank Duncan
+        Subject: Climate2030 up by EOD tomorrow; plus, "LFC Analysis" thoughts.
+        Date: Mon, 21 Sep 2020 12:51:50 -0500
+        Message-ID: <87eemvauh5.fsf@red-bean.com>
+
 * Made an example ETL pipeline on top of the new sample data from Yaxel.
 
   See the
-  (36-sample-data)[https://github.com/OpenTechStrategies/torque/blob/36-sample-data/EXAMPLE.md]
+  [36-sample-data](https://github.com/OpenTechStrategies/torque/blob/36-sample-data/EXAMPLE.md)
   branch right now, but Frank will merge it into `master` soon anyway.
 
-  This will also merge [PR 43](https://github.com/OpenTechStrategies/torque/pull/43) is basically done.
+  This will also merge [PR 43](https://github.com/OpenTechStrategies/torque/pull/43).
 
 * **DECISION**: Change `master` branch to `main` in all our Torque-related repositories:
 
@@ -54,12 +69,6 @@ reverse chronological order, that is, newest on top.
   roadmap doc.
 
 * Go over the remaining [editability checklist](https://github.com/OpenTechStrategies/torque/issues/32#issuecomment-676565506).
-
-* Karl to email Muhsin, Regina, and Jeff re using "LFC Analysis" pages.
-
-  Please don't wait until right before the meeting with donors,
-  because this is a new feature and if anything goes wrong we want to
-  have time to fix it.
 
 ## 2020-09-16 1:20pm CT Jeff/Frank/Mike/Karl LFC Analysis pages and editability
 
