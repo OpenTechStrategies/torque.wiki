@@ -5,21 +5,67 @@ reverse chronological order, that is, newest on top.
 
 ## 2020-09-21 Frank/Karl Check-in
 
-Agenda in progress:
+* Climate2030: up by end of today or tomorrow
 
-* Check remaining TODOs for log-in improvements.
+* Made an example ETL pipeline on top of the new sample data from Yaxel.
 
-  See item near top of [roadmap doc](https://docs.google.com/document/d/1WmWvBj05P0nUyJuDb8CpCTP0Bwc5AinVWpyq-rNeAzk/edit#).
+  See the
+  (36-sample-data)[https://github.com/OpenTechStrategies/torque/blob/36-sample-data/EXAMPLE.md]
+  branch right now, but Frank will merge it into `master` soon anyway.
+
+  This will also merge [PR 43](https://github.com/OpenTechStrategies/torque/pull/43) is basically done.
+
+* **DECISION**: Change `master` branch to `main` in all our Torque-related repositories:
+
+  - `torque`
+  - `torque-sites`
+  - `PickSome`
+  - `SimpleFavorites`
+  - `TeamComments`
+  - `ActivityLog`
+
+* **DECISION**: Make a `GenericDemo` site using this data.
+
+  We are not replacing the LFC DemoView instance right now.
+  We'll show LFC this new site and then they can decide.
+
+* ETL refactoring is up next.
+
+* Review the feature checklist for [issue #32: editability improvements](https://github.com/OpenTechStrategies/torque/issues/32).
+
+  Frank and I brought [this
+  checklist](https://github.com/OpenTechStrategies/torque/issues/32#issuecomment-676565506)
+  up to date.
+
+  Only "Editing validated lists" (not so urgent) and
+  "Protect against the usual concurrent-edits race condition"
+  (somewhat urgent) are left now.
+
+* Frank merged [PR 41](https://github.com/OpenTechStrategies/torque/pull/41) during this meeting.
+
+* [PR 44](https://github.com/OpenTechStrategies/torque/pull/44) is not ready yet.
+
+  Frank and Karl have set a dedicated meeting on Thursday to discuss
+  this, along with more-general Torque data design questions.
 
 * Is "Better integration/display of Comments" addressed by "LFC Analysis" etc?
 
+  Yes, we hypothesized.  Karl moved it to the "Done" section in the
+  roadmap doc.
+
 * Go over the remaining [editability checklist](https://github.com/OpenTechStrategies/torque/issues/32#issuecomment-676565506).
 
-* Go over decisions and todos from the most recent 2020-09-16 meeting.
+* Karl to email Muhsin, Regina, and Jeff re using "LFC Analysis" pages.
 
-* Data design for Global View and search.
+  Please don't wait until right before the meeting with donors,
+  because this is a new feature and if anything goes wrong we want to
+  have time to fix it.
 
 ## 2020-09-16 1:20pm CT Jeff/Frank/Mike/Karl LFC Analysis pages and editability
+
+   (Note: on 2020-09-21, Frank mentioned that everything decided
+   below, including the superseding decisions from after Muhsin
+   joined, has now been done.)
 
 * **DECISION**: Make a new authz group "LFC Consulting Partners"
 
