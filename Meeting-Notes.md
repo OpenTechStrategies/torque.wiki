@@ -3,6 +3,53 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## 2020-09-24 Frank/Karl design discussion
+
+Original idea: torque does not contain data, torque is a front for
+data that is provided to us.  We'd have the spreadsheet on disk, then
+suck it into memory.  So data lives in spreadsheets, permissions live
+in wikis, and everything else is a cache.
+
+Then search got involved, necessitating a new cache.  Then we did
+edits... and Global View is coming... So now we've evolved to "Torque
+is no longer a cache, it's a data repository."
+
+Possible paths forward:
+
+* Static structure: encode business logic in core
+
+  Create a rigorous definition of what a Proposal is, and do things
+  based on that definition.
+
+* Dynamic structure: flexible data engine for wikis.
+
+  Do not rigorously define what a Proposal is.  Treat Torque as a
+  general-purpose data engine for wikis.
+
+Costs of dynamicism show up in:
+
+  - TOCs
+  - Editability and validation
+  - Search, and faceting thereof (n.b. intertwingulated with permissions)
+  - Configuration (templates)
+
+For example, right now if you do an edit on a field that's a TOC
+field, it won't automatically update the TOC.  In order to get that,
+we'd have to enhance the data-description language.
+
+**DECISION**: Nevertheless, dynamic is the way to go.  It means we
+incur a fixed overhead on development, which is noticeable, but we
+retain flexibility not just for other possible non-proposal uses of
+Torque but for unexpected feature requests from LFC.
+
+* Agenda for upcoming conversation with LFC
+  SSO, managing own accounts, changing passwords.
+
+* Frank's schedule through October:
+  - Out Fridays until 3pm, at least through October.
+  - Mon, Tue, Thu will be best for meetings.
+  - Wednesday is merely okay.
+
 ## 2020-09-21 Frank/Karl Check-in
 
 * Climate2030: up by end of today or tomorrow
@@ -539,6 +586,22 @@ doc is a useful reference for these meetings, as always.)
 * See internal OTS rev r16327 for another topic we discussed.
 
   It's an addition to the onboarding checklist.
+
+## 2020-08-17 Frank/Karl new competitions check-in.
+
+* Reformatted budget data for LLIIA2020 came in.
+
+  Frank will handle this and get the data into SVN.
+
+* LSP initial competition setup.
+
+  Frank will get the data into Subversion.
+
+  Karl will ask LFC
+  [The Questions](https://github.com/OpenTechStrategies/torque-sites/blob/master/INSTALL.md#questions-to-ask-before-creating-a-new-competition),
+  CC'ing Frank.
+
+* Frank has requested some changes in Yaxel's #39 and #35.
 
 ## 2020-08-14 Mike/Karl editability feature and browser compatibility.
 
