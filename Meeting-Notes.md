@@ -36,7 +36,7 @@ the mediawiki images do some kind of http server running, but the question
 is how many of them can you spin up on one machine.
 
 Right now, it's not necessary to dockerize torque itself, but it might
-be an big lift as the server is so small.  See
+not be a big lift as the server is so small.  See
 https://github.com/OpenTechStrategies/torque/issues/37 for more discussion
 on that.
 
