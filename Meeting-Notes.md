@@ -3,6 +3,48 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## 2020-10-01 Frank/James Docker discussion
+
+Right now we have a large duplication of ansible file, that needs to be
+refactored.  Do we use Docker?
+
+Docker is great for upgrading, and for deploying similar systems that
+are just configured via environment variables.  The competitions for
+lfc fit that profile, and so it's a natural move to use docker.
+
+The process would be:
+
+1. Create a docker file for our competitions that extends the mediawiki
+   docker image (https://hub.docker.com/_/mediawiki)
+
+2. Add all the extensions, and basic configurations (like permissions)
+   to this base image.
+
+3. Create an ansible file, or scripts, that configure that docker image
+   for a given competition (name, extensions enabled, etc), with maybe
+   some extra php code as needed.
+
+4. When upgrades need to happen, deploy those upgrades from within
+   the torque-sites repository, potentially with rebuilding images.
+
+One concern is that docker is not a current OTS deployment method, but
+that looks to be changing, and it's become a general skill many people
+would have coming into the organization.
+
+Another concern is how heavyweight these images would be.  Right now,
+the mediawiki images do some kind of http server running, but the question
+is how many of them can you spin up on one machine.
+
+Right now, it's not necessary to dockerize torque itself, but it might
+be an big lift as the server is so small.  See
+https://github.com/OpenTechStrategies/torque/issues/37 for more discussion
+on that.
+
+James to talk to Karl about this, and put it on the roadmap if it seems
+the correct path.  James to also do some basic research into how resource
+intensive the base mediawiki docker image is.
+
+
 ## 2020-09-24 Frank/Karl design discussion
 
 Original idea: torque does not contain data, torque is a front for
