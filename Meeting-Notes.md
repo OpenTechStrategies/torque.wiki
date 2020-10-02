@@ -44,6 +44,160 @@ James to talk to Karl about this, and put it on the roadmap if it seems
 the correct path.  James to also do some basic research into how resource
 intensive the base mediawiki docker image is.
 
+## 2020-10-01 Jeff/Regina/Frank/Karl Broad-ranging discussion.
+
+* Discussion based on feedback from awards directors.
+
+  Overall question: "How do we best explain what we have?"
+
+  LFC is going to make an introductory video per competition, with
+  some stock footage re-used from the DemoView competition.
+
+  **TODO**: Frank will put the new sample data into DemoView, as one
+  outcome of the almost-done ETL refactoring.
+
+  Let's solidify our canonical "menu of offerings".  The canonical
+  list we tentatively came up with in this meeting is:
+
+    - Favorites
+    - Picking and Voting
+    - Comments
+    - Edits (by LFC Staff)
+
+  (Note this is related to the [Questions to ask before creating a new
+  competition](https://github.com/OpenTechStrategies/torque-sites/blob/main/INSTALL.md#questions-to-ask-before-creating-a-new-competition).)
+
+* Implement the point-distribution voting feature.
+
+  **TODO**: It's time to implement voting feature whereby each
+  Decision Maker gets X points to spread across Y proposals.  Karl
+  will put this on the [LFC Torque Feature Requests and
+  Roadmap](https://docs.google.com/document/d/1WmWvBj05P0nUyJuDb8CpCTP0Bwc5AinVWpyq-rNeAzk/edit)
+  and we can check in about its priority at our next meeting.
+  
+  (C.f.  [ElectionBuddy](https://ElectionBuddy.com/)
+  https://ElectionBuddy.com/ the service that Regina used when the
+  MacFound Board was deciding 100Change2020.)
+
+* Make tables be sortable in-place and downloadable as CSV.
+
+  **TODO**: Frank to make all tables have class "wikitable-sortable".
+
+  **TODO**: Frank to explore and install the
+  [ExportTables](https://www.mediawiki.org/wiki/Extension:ExportTables)
+  extension if it looks good, so that we get "download wiki table as
+  CSV" functionality.
+
+  Some discussoin about about generating tables from proposal data.
+
+* Make the "All Proposals" page be a table instead of a list.
+
+  Columns Org, Proposal Title, Application ID, Rank
+
+  All other TOCs will remain lists for now.
+
+* Improve visual styling
+
+  Muhsin and Jenna are showing this off; it would sure help to have
+  better visual styling.
+
+  Frank pointed out that there's an old todo that we never really
+  explored of creating our own style guide, and even tweaking
+  individual competitions to look like their upstream competition
+  site.
+
+  **TODO**: Start with an overall improvement, using LFC/BSN sites as a
+  reference, but not customized per competition.
+
+* ("medium priority"): Allow LFC Staff to flip to Decision Maker, etc view
+
+  Dropdown menu of roles to flip view to, so LFC Staff can see the
+  competition as others see it.
+  
+* WMF Grants: we'd planned to apply for some -- what's the status?
+
+  **TODO**: Karl to talk to Mike about helping with this.
+
+* Common Grant Application
+
+  Other foundations (Gates, Ford, MacArthur, et al) are talking about
+  the idea of a Common Grant Application system, similar to the Common
+  Application that some colleges and universities use.
+
+  There are already initiatives:
+
+  - ActionForImpact (Gates)
+  - Covid Philanthropy Commons (Funding Research Group?)
+  - JustFundMe (?)
+
+  See this email from Jeff:
+
+        From: Jeff Ubois
+        Subject: Platforms 
+        To: John Mohr, Karl Fogel
+        Date: Wed, 30 Sep 2020 15:47:22 +0000
+        Message-ID: <DB1C37A2-294D-44BE-853A-580AB1CCF6B8@macfound.org>
+
+  **TODO**: Jeff to set up meeting about SSO and this
+
+* We need a first-class user management solution.
+
+  Control of per-user groups (access controls), different groups per
+  user per competition, authenticating users via SSO (including API
+  users), etc.
+
+  **DONE**: Karl to send out email(s) about the [issue #76](https://github.com/OpenTechStrategies/torque-sites/issues/76) plan:
+
+        From: Karl Fogel
+        To: Jeff Ubois, Keith Krellwitz, Regina Shoykhet,
+            Muhsin Hassan, Jenna Schornack, Frank Duncan
+        Subject: Planned user account management improvements for Torque.
+        Date: Fri, 02 Oct 2020 10:18:46 -0500
+        Message-ID: <87h7rcejvt.fsf@red-bean.com>
+
+    and
+
+        From: Karl Fogel
+        To: Jeff Ubois
+        Cc: Christopher Andreen, Keith Krellwitz, 
+            Frank Duncan, Regina Shoykhet
+        Subject: Re: Discussion re: account management, API
+                 access to proposal data, and marketplaces
+        Date: Fri, 02 Oct 2020 10:22:23 -0500
+        Message-ID: <87d020ejps.fsf@red-bean.com>
+
+* Competition is on the horizon -- be aware.
+
+  The Submittable + Airtable combination is formidable.  Also, as
+  always there is also pressure to just build systems on Salesforce.
+  Torque needs to have clear advantages over either of these routes.
+
+## 2020-09-28 Jeff/Frank/Karl SSO etc discussion.
+
+* Some accounts will need access to multiple wikis.
+
+* Should people be able to sign up for wikis, w/ approval.
+
+* John Moore / Chris / Keith
+
+  Can Okta do this?  
+
+* Shared ICONIQ account question.
+
+  Yes, this was done.  "ICONIQ" account created.  (When you think
+  about it, Candid's API access is also effectively a shared account.)
+
+  **DONE**: Karl documented this policy in [commit
+  55856b823c](https://github.com/OpenTechStrategies/torque-sites/commit/55856b823c268663a1b18271bfc2aa1956d61345).
+
+* Frank fixed printing
+
+  **TODO**: Check whether to restrict it to just analysis pages or let
+  it be wiki-wide general CSS.
+
+* Disabled edit for DMs on LLIIA2020.
+
+  **TODO**: Will get propagated to other wikis.
 
 ## 2020-09-24 Frank/Karl design discussion
 
@@ -762,7 +916,7 @@ document, and only referred to from here.
     Karl will send Jeff a link to the appropriate Torque docs once
     this PR is merged.
 
-  - TODO: Karl to mail Keith and Jeff proposing a set of demo users/roles.
+  - DONE: Karl to mail Keith and Jeff proposing a set of demo users/roles.
 
   - IN PROGRESS: Frank to add “Torque Configuration” to the left-side menu panel, under “Tools”.
     In progress as of Wednesday, 2020-08-05; see [PR #40](https://github.com/OpenTechStrategies/torque/pull/40).
@@ -1926,10 +2080,10 @@ maintenance mode.
 
 Current tech debt stack:
 
-- TODO: Code and system documentation everywhere, both in public code
+- DONE: Code and system documentation everywhere, both in public code
   and OTS-private stuff.
 
-- TODO: Documentation of APIs.  There are two distinctions to be made
+- DONE: Documentation of APIs.  There are two distinctions to be made
   here: overall, there's the internal API vs external API, and then for
   the external API, there's the general API vs the LFC-specific API.
 
@@ -2006,7 +2160,7 @@ authz will start using our new MediaWiki groups.
 
 * In the long run, enabling Okta for EO is the right move.
 
-  Keith sounds ready to do that right now.  TODO: Karl will check with
+  Keith sounds ready to do that right now.  DONE: Karl will check with
   him and Jeff.  See
   [Zulip](https://chat.opentechstrategies.com/#narrow/stream/45-Lever-for.20Change/topic/data/near/80199)
   for the required configuration.
@@ -2090,7 +2244,7 @@ authz will start using our new MediaWiki groups.
 
   We may or may not need local login for EO right now.
 
-  (TODO: When asking about Okta, Karl will also check with Jeff
+  (DONE: When asking about Okta, Karl will also check with Jeff
   whether local login is actually needed at all for EO now.)
 
 * Extended discussion about Read vs SubmitChanges vs Write permission.
