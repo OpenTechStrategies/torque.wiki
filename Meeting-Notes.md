@@ -3,6 +3,46 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## 2020-10-05 Frank/Mike/Karl Global View and Search check-in.
+
+Yaxel's PR made some progress on converting stuff to Django.  Mike has
+been finishing that and can import a spreadsheet into the database.
+He's now debugging the API endpoints.  His current high-level todo
+list is:
+
+- Fixing API endpoints.
+- User testing.
+- Performance work.
+
+But that all just gets us to the current Torque functionality,
+operating with a PostgreSQL database backend instead of in-memory
+spreadsheets.  How will the new Global View features work?
+
+Answer: Global View is a wiki that just happens to have access to more
+than one competition.  The trick is to get the `tdcrender` tags to use
+the right template / configuration for each competition.  That link
+between the Global View wiki and the various competition wikis still
+needs to be designed and built.  For v1, GV will just piggyback on the
+search caches and templates and permissions for each wiki.
+
+**DECISION**: We accept that certain things will be implemented in
+Python rather than in the database queries -- that is, for performance
+reasons we can't restrict ourselves to working purely through the ORM.
+Sometimes we'll need to collect a large set of results (perhaps in
+memory, or perhaps streamed through a cursor) and then do further
+filter in Python, because there will inevitably be cases where our
+logic (particularly around permissions) will be much more efficient if
+done as Python code than as relational joins in a database.
+
+First deliverable will be a Global View TOC.  We'll check in on
+progress on Thursday, 8 Oct.  It's not expected to be ready by then,
+but Mike will be better able to estimate where we are.
+
+Once the underlying infrastructure is done and can handle the basics
+(displaying an all-proposals TOC, visiting a proposal from any
+competition, and doing searches), rolling out any further Global View
+features will be pretty easy.
+
 ## 2020-10-01 Frank/James Docker discussion
 
 Right now we have a large duplication of ansible file, that needs to be
