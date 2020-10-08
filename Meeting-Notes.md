@@ -3,6 +3,23 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## 2020-10-08 Frank/Mike/Karl Global View and Search check-in.
+
+Progress is good.  Mike is choosing to put some data in files -- that
+is, PostgreSQL `file` type column instead of `string` type, e.g.,
+templates, since they can get large-ish.
+
+We noted that all data (except edits) can be re-created by just
+re-running the ETL pipeline.  But Mike should wait until tomorrow to
+run it, since Frank is almost done refactoring the ETL code!
+
+Once the new ETL pipeline is ready, Mike should become as comfortable
+as Frank at running it.
+
+Global TOC is still the first user-visible goalpost.  We'll meet next
+Tuesday to check in on it, and Mike will let us know if he gets it
+done sooner.
+
 ## 2020-10-05 Frank/Mike/Karl Global View and Search check-in.
 
 Yaxel's PR made some progress on converting stuff to Django.  Mike has
