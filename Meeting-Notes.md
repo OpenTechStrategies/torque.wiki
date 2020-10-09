@@ -3,6 +3,153 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## 2020-10-08 Jeff/Regina/Jenna/Frank/Karl check-in.
+
+* Setting up the upcoming "Equality Can't Wait" competition.
+
+  - Is the competition itself confidential?
+
+    No.
+
+  - Is there a competition logo?
+
+    Yes.  Jenna sent it during the meeting.
+
+  - What should shortname be for this competition?
+
+    `ECW2020`
+
+  - Okta vs local login?  Both?  Some other SSO service?
+
+    Just local login: username / password for all users.
+
+  - What groups/roles will be accessing this competition's data?
+
+    + Decision Makers
+    + LFC Staff
+    + LFC Evaluators
+    + LFC Research Partners
+
+  - What permissions do the groups need, especially regarding attachments?
+
+    Just normal permissions.  Use LLIIA2020 as an example.
+
+  - Which proposals (rows) should be included?
+
+    There will be a "Valid/Invalid" column; just use that.  
+    (This is becoming standard.)
+
+  - How should proposals be sorted initially?
+
+    By organization name, same as Lone Star.
+
+  - What categorizations do we want to have Tables of Contents for?
+
+    + Geography: state and city (this competition is just within the U.S.).
+      Split these into current and future, though.
+
+    + Strategic Approach
+
+    + Number of Employees
+
+    + Budget
+
+    + Priority Population
+
+    + Issue Area (but only if this response has meaningful differences
+      between proposals).
+
+  - Is any review/evaluation/ranking data included at competition creation time?
+
+    Nope.
+
+  - Will review spreadsheets be coming later?
+
+    Yes.  Peer Review coming on Dec. 1st.
+
+  - How many different stages of review will there be?
+
+    Peer to Peer, then Expert.
+
+    (Which is the standard nowadays.)
+
+  - Do we know what followup information (budget tables, etc?) might be coming later?
+
+    We don't know yet.
+
+  - Any special instructions regarding attachments?
+
+    Nope.
+
+  - What plugin-based features will be enabled?
+
+    + SimpleFavorites
+    + TeamComments
+    + PickSome (number of choices is not known yet)
+
+* Lone Star.
+
+  We already have Peer Judges' data, but other judging data is coming.
+
+  We'll use the new separate tabs for analysis data.  Jenna confirms
+  that the tab structure is good:
+
+    Proposal / Judge Comments / LFC Analysis
+
+  However, she'd like three minor changes to the "LFC Analysis" pages:
+
+    - Add a Solution Category ranking.
+    - Add one box about donor's relationship with the grantee.
+    - Add a section in Financial Overview about previous funding.
+
+  She will send an email with details.
+
+  Expect a gnarly week starting around Nov. 1st, as judging data comes
+  in.  Frank will try to be extra available on Nov. 4th and 5th.
+
+  LFC needs a commenting view such that Decision Makers can't see
+  comments.
+
+  **TODO**: Frank will make that adjustment for Lone Star.
+
+  (Note that if that needs to be done elsewhere, some extra work would
+  be involved.  Frank and Karl discussed it a bit in this call: the
+  shortest route would be to put comments on different pages -- e.g.,
+  Decision Maker comments go on the proposal page, while LFC comments
+  go on the "LFC Analysis" page -- because then the two instances of
+  Comments can be permission differently.)
+
+  Regarding printing:
+
+  **TODO**: Frank to port LLIIA2020 printing improvements over to 
+  Lone Star, to make sure "LFC Analysis" pages print well.
+
+* ETA for updated Demo Wiki.
+
+  Frank will send everyone an announce when this is done.
+
+* The generic ICONIQ login.
+
+  This is done on LLIIA2020.  
+
+* Discussion about role mapping.
+
+  We're getting revised proposals in some competitions, for a stage 2,
+  now.  The evaluation process for stage 2 will be different.  LFC
+  will want to hide comments from some evaluators.
+
+  - *LFC Research Partner*: Limit access to comments made by donors.
+
+  - *LFC Evaluator*: Let them see those comments, as LFC Evaluators
+     are closer to staff.
+
+  Ball is in LFC's (specifically Jeff's) court on this for now, but
+  OTS will be ready to make these changes as needed.
+
+* Let's have a regular bi-weekly meeting.
+
+  Regina will send out a calendar invitation to everyone.
+
 ## 2020-10-08 Frank/Mike/Karl Global View and Search check-in.
 
 Progress is good.  Mike is choosing to put some data in files -- that
