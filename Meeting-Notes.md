@@ -3,6 +3,45 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## 2020-10-14 Chris/Keith/Regina/Jeff/Frank/Karl Authentication discussion.
+   (See [issue #76](https://github.com/OpenTechStrategies/torque-sites/issues/76) for context.)
+
+   **DECISIONS**:
+
+   MacFound IT will set up a new "LFC Torque" Okta instance, and all
+   Torque competitions will use it as the only way interactive users
+   log in.
+
+   (Flavor notes for Chris and Keith: the new instance is "more of an
+   app identity provider, not an enterprise SSO instance".)
+
+   Torque will use only this new LFC Torque Okta instance, and will
+   stop using the current MacFound Okta instance.  Torque will also
+   stop allowing wiki-based local-login (i.e., username/password
+   accounts) for interactive human users.  Thus, Torque competitions
+   will no longer have a big blue login button on the front page.
+   Instead, if a user isn't currently logged in to Okta, Torque will
+   just auto-redirect them over to Okta for authentication.
+
+   External (i.e., non-LFC) users of Torque will have Okta accounts in
+   this new instance.  Jeff will have Okta's "App Admin" and "Group
+   Admin" powers in the new instance (and so will Regina, if only she
+   can accept responsibility along with power).
+
+   For internal LFC users (e.g., Regina, Jeff, Jenna, Muhsin), regular
+   MacFound Okta will delegate to this new instance, meaning that
+   those people will have to deal with at most one extra click from
+   time to time when authenticating.
+
+   Regarding API access:
+
+   Organizations that access the Torque API won't use Okta for that.
+   They will continue to authenticate as they do now (which is
+   something similar to username/password).  OTS will make sure to
+   choose secure passwords, and make sure those passwords can only be
+   reset by OTS and not by the clients.  OTS will do an audit of
+   current API users to ensure this is the case for all of them.
+
 ## 2020-10-08 Jeff/Regina/Jenna/Frank/Karl check-in.
 
 * Setting up the upcoming "Equality Can't Wait" competition.
