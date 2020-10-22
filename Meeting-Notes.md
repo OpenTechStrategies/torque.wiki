@@ -3,6 +3,40 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## 2020-10-22 Jeff/Regina/Frank/Karl Regular check-in meeting.
+
+Everything from this meeting is reflected in detail in the
+[LFC Torque Feature Requests and Roadmap](https://docs.google.com/document/d/1WmWvBj05P0nUyJuDb8CpCTP0Bwc5AinVWpyq-rNeAzk/edit)
+document.  Below is just a summaray:
+
+* **DECISION**: Always upload all submitted proposals.
+
+  Both valid and invalid proposals should be included.  This is
+  actually what we already do; it's just a matter of documenting it as
+  a policy and ensuring that the API can take advantage of it.
+
+* OTS to deliver a more complete multi-competition org report.
+
+* OTS to handle Emma Poole's request (see "One More Wiki Question" thread).
+
+* **DECISION**: Yes, when recording "done" things, include activities
+    things like Karl's meeting with SJ Klein and James Weis at the MIT
+    Knowledge Futures Group.
+
+* Some day LFC will start providing "phase" information for proposals.
+
+  That is, what phase of evaluation did a proposal make it to (e.g.,
+  semi-finalist, finalist).  Right now, we don't have that information
+  represented in any consistent, formal way -- it's not a column in a
+  spreadsheet or anything.  Once we have have a formal representation
+  for it, a certain class of queries will become possible that are not
+  possible right now.
+
+* Regina will help steer OTS's site-stylation questions to the right
+  folks.
+
+* Table-ized TOCs and table sorting + CSV exports coming RSN.
+
 ## 2020-10-14 Chris/Keith/Regina/Jeff/Frank/Karl Authentication discussion.
    (See [issue #76](https://github.com/OpenTechStrategies/torque-sites/issues/76) for context.)
 
