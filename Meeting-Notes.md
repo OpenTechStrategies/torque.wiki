@@ -3,6 +3,55 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## 2020-10-22 Frank/Karl discuss upcoming table-ized TOC layout.
+
+**DECISIONS**:
+
+* Columns from left to right are: `Organziation`, `Title`, `ID #`, and `Rank`.
+
+* The `Title` column will be the link to the proposal.
+
+* Right-justify the numeric columns (`ID #` and `Rank`).
+
+## 2020-10-22 Frank/Karl chat about API usage, groups, etc.
+
+* Need to create a group that works cross-competition and shows all
+  proposals.
+
+  Long discussion about how our so-called "permissions" system is
+  really expressing "permprefs".  It's not only about what you *can*
+  access, it's also about who you are and what your common use case or
+  access mechanism is: API users are different from LFC staff.  This
+  is because there are often things you technically have access that
+  you still shouldn't see by default in TOCs and other places where
+  Torque is determining what's presented (e.g., just because you are
+  allowed to see invalid proposals, say, or non-finalist proposals,
+  doesn't mean you should ever enounter them in normal workflow).
+
+  Given this, for API users we'll create permissions groups that have
+  the `API_` prefix.  Right now that's going to be as follows (some
+  will need their named changed over from a legacy group that was
+  created from before this naming convention was established):
+
+    - `API_KFG`       (MIT Knowledge Futures Group)
+    - `API_ForumOne`  (new name for group "ForumOne")
+    - `API_Candid`    (new name for group "TorqueAPI")
+    - `API_OTS`       (Open Tech Strategies)
+
+  We use underscores in in our portions, and may inherit CamelCase
+  from the appropriate native short-form of someone's name but
+  otherwise will avoid introducing it ourselves.  E.g., ForumOne gets
+  "API_ForumOne", but OTS is "API_OTS".
+
+  Frank notes that we'll need to create an all-proposals page for
+  every competition.
+
+* New skin will get its own repository: `torque-lfc-theme`
+
+* We theorize that past API speed issues are likely due to permission
+  calculation.  As Karl uses the API, he'll check in with Frank and
+  we'll solve problems as they come up.
+
 ## 2020-10-22 Jeff/Regina/Frank/Karl Regular check-in meeting.
 
 Everything from this meeting is reflected in detail in the
