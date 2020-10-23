@@ -46,6 +46,10 @@ reverse chronological order, that is, newest on top.
   Frank notes that we'll need to create an all-proposals page for
   every competition.
 
+  Frank will also do some ansible re-organizing as a prerequisite to
+  standardizing these new permissions groups, so that we have less of
+  "say the same thing in N different places" going on.
+
 * New skin will get its own repository: `torque-lfc-theme`
 
 * We theorize that past API speed issues are likely due to permission
