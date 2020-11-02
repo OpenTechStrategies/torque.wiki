@@ -3,6 +3,30 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## 2020-11-01 Authentication, passwords, MySQL, etc.
+
+* **DECISION**: Switch to different DB creds for each competition.
+
+  Right now every wiki (competition) uses the same DB creds to access
+  MySQL.  Although the security risks of this are fairly low, given
+  our threat models, still it would be better to have separate creds
+  for every competition, so we're going to switch to doing that as
+  part of the current ansible refactoring.
+
+  DB username will be `CompetitionName_rw` ("_rw" standing for
+  "read-write"; we might later have "_ro" for a "read-only" DB user,
+  e.g., for backups).
+
+  (Note: Eventually we'll be changing our MediaWiki instances to use
+  PostgreSQL instead of MySQL, to match Torque itself, but that's a
+  project for a future point and is not related to this topic.  More
+  about that in [issue
+  #57](https://github.com/opentechstrategies/torque-sites/issues/57).)
+
+* **TODO**: Karl to ping Jeff about upcoming competition.
+
+  To discuss threat model questions.
+
 ## 2020-10-22 Frank/Karl discuss upcoming table-ized TOC layout.
 
 **DECISIONS**:
