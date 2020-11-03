@@ -3,6 +3,60 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## 2020-11-03 Mike/Frank/Karl Global View check-in.
+
+* Setting up the Global View demo.
+
+  Frank will start setting this up right now, treating it as highest
+  priority.  We'll all check in tomorrow morning at 11am CT / 5pm UK.
+
+  We'll put it at the expected production URL for Global View.
+  `100Change2020` and `LLIIA2020` are the two competitions for the
+  initial demonstration.  For the demo, this will involve making
+  separate copies of those two competitions, because we don't want to
+  undertake the process of upgrading all the production wikis to the
+  new PostgreSQL back end right now (that's a separate step to be
+  taken later once we're deploying GV for real).
+
+  Proposals will be visible directly in Global View.  I.e., you don't
+  pass through to the original proposal's wiki to see that proposal in
+  Global View, instead you see it directly in Global View.  
+
+  (Of course, what Global View shows you may be restricted in various
+  ways, depending on who you are.  This is because someone might have,
+  say, the LFC Evaluator role in Global View without otherwise having
+  explicit access to individual competitions.  Karl is still a little
+  bit confused on the precise semantics of this, by the way, but Frank
+  and Mike seemed to be in complete mutual agreement about it, so Karl
+  will see if he can think his way out of his confusion before asking
+  any more questions about it.)
+
+  The URL to a proposal will be "title_(competition:review_number)",
+  or something like that -- here Karl just typed out what he thought
+  he heard Frank suggest, but Frank please go with whatever you were
+  thinking; it'll be easy to tweak if we want.
+
+* In general, let's give demos an up-to-date LFC look and feel.
+
+  We'll deploy our demonstrations from `torque-sites` instead of from
+  the `torque` example site, because right now demos (even when
+  they're purely internal) are always ultimately for LFC, and
+  therefore we should be looking at the latest LFC UI/UX.
+
+* In the example wiki, why are [Topic](http://ec2-3-129-18-236.us-east-2.compute.amazonaws.com/DemoView/index.php/Topic) and [Population](http://ec2-3-129-18-236.us-east-2.compute.amazonaws.com/DemoView/index.php/Population) TOC pages empty?
+
+  Answer: most likely because the corresponding templates either don't
+  exist or don't have the right names.  Mike will debug.
+
+* Various issues with editing; Mike will look into these.
+
+  - Editing fields doesn't work.
+
+  - Section titles are editable but shouldn't be.
+
+  - Tried to edit the "Review Number" field (in proposal 243), got
+    "undefined" as the value.
+
 ## 2020-11-01 Authentication, passwords, MySQL, etc.
 
 * **DECISION**: Switch to different DB creds for each competition.
