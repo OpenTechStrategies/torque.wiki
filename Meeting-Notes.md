@@ -3,6 +3,28 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## 2020-11-05 11am CT Jeff/Regina/Frank/Mike/Karl Regular check-in meeting.
+
+Agenda in progress:
+
+* ECW competition arrival; what we can do to make it look good.
+
+* Lone Star and final last minute edits before it goes to them for a decision.
+
+* More incoming Lonestar stuff soon (another page needs another tab, etc).
+
+  Plus some additional tables from Bridgespan?
+
+* Revised proposals and how we manage them.
+
+* That big table of orgs that applied to more than one competition.
+
+* Look-and-feel redesign status update.
+
+## 2020-11-05 9am CT Frank/Mike/Karl check-in on Global View.
+
+(Notes to come -- this is a placeholder.)
+
 ## 2020-11-03 Mike/Frank/Karl Global View check-in.
 
 * Setting up the Global View demo.
