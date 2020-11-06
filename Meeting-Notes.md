@@ -5,25 +5,140 @@ reverse chronological order, that is, newest on top.
 
 ## 2020-11-05 11am CT Jeff/Regina/Frank/Mike/Karl Regular check-in meeting.
 
-Agenda in progress:
+Everything below has been incorporated into the [LFC Torque Feature
+Requests and
+Roadmap](https://docs.google.com/document/d/1WmWvBj05P0nUyJuDb8CpCTP0Bwc5AinVWpyq-rNeAzk/edit)
+document as needed, but I've left a lot of detail here too because
+we covered a lot of ground in this meeting.
 
-* ECW competition arrival; what we can do to make it look good.
+* ECW competition arrival, and making it look good.
 
-* Lone Star and final last minute edits before it goes to them for a decision.
+  ECW (when it arrives) and LoneStar (see below) get top priority.
 
-* More incoming Lonestar stuff soon (another page needs another tab, etc).
+  We'll give ECW the new look and feel from the get-go.
 
-  Plus some additional tables from Bridgespan?
+* LoneStar2020: some final updates before it goes to them for a decision.
 
-* Revised proposals and how we manage them.
+  LFC will send CSV files (or maybe multi-sheet spreadsheets) to OTS,
+  and we'll get them on to the "LFC Analysis" pages.
 
-* That big table of orgs that applied to more than one competition.
+* Handling proposals that get revised in the semi-finalist stage.
+
+  Once a competition gets down to semi-finalists, they get to work
+  with an army of consultants on improving their proposal and adding
+  information.  This only happens to 5-10 proposals per competition.
+
+  (Jeff will send OTS the written guidance he has about this process.)
+
+  Regina will talk to Kristen and see if a consistent CSV format can
+  be imposed on those armies of consultants.  (Karl will follow up to
+  Regina's email thread about this; see her forward message from
+  Kristen in "FW: Donor Due Diligence Info--wiki conversation".)
+  Regina would strongly prefer to just enforce input standards, rather
+  than have us deal with all sorts of ad hoc documents coming back and
+  having to somehow get integrated into the semi-finalist proposals.
+
+  On the implementation side, we discussed the possible route of just
+  making an entirely new proposal entry for each revised semi-finalist
+  proposal, e.g., with a review number that starts with "sf-" or
+  something.  The new revised proposal would point back to their
+  original proposal for reference & comparison.
+
+  Note that there will still be some new attachments coming in for
+  semi-finalists, no matter how CSV-y the overall process is, so this
+  raises the priority of the upload UI feature (discussed more below).
+
+* Multi-competition orgs CSV etc.
+
+  Generated new CSV using the [new open source code for
+  this](https://github.com/OpenTechStrategies/torque-sites/blob/main/bin/find-multi-competition-orgs)
+  and sent it.  We can regenerate a new CSV report at any time as new
+  competitions come in.
+
+  We'll put that CSV up as a wiki page in Global View once Global View
+  launches.
 
 * Look-and-feel redesign status update.
 
+  Coming very soon.  Mike is working hard on it.  Will show preview as
+  soon as we have it, and ECW will get the new design.
+
+* The "lfc" -> "100Change2020" rename (and redirect) will happen Saturday.
+
+  Frank's deploying a lot of stuff on Saturday, actually, and this
+  long-awaited name consistification will be part of that.
+
+  (Technical note: we'll do the redirects at the Apache level.)
+
+* Global View.
+
+  Frank will set up Okta for Global View with MacFound IT.
+
+  The two competitions first shown in GV will be LoneStar and
+  LLIIA2020.
+
+* Per-user proposal access restrictions.
+
+  3rd-party evaluators often need to have access to just a subset of
+  proposals in a given competition.  Amazingly, we completed the
+  technical designd work right here in the meeting and decided how to
+  implement this (Frank got inspired):
+
+  On the `TorqueConfig:MainConfig` page of a competition, in the
+  "Permissions" table, just list a specific user by username, as if
+  they were their own group.
+
+  In that user's row in the "Columns" column, give them access to
+  whatever columns they should have access to, that is, by referring
+  to the appropriate page that lists columns (usually this would be
+  just the standard `TorqueConfig:ResearchPartnerColumns` page).
+
+  However, over in the "Proposal Groups" column, list a new page, say,
+  `TorqueConfig:JaneDoeProposals` (instead of the usual
+  `TorqueConfig:ValidProposals`), and of course that new page will
+  just have the proposals that Jane Doe should be able to see.
+
+  On the back end, when we see that a user's name is present in the
+  leftmost column of the "Permissions" table, then we automatically
+  use that row's permissions for that user.  We do this by creating a
+  MediaWiki *group* with the same name as the user (or maybe we'll
+  have a certain prefix on that group name, like "LFCRRPJaneDoe"?).
+
+  Meanwhile, MacFound IT will put that user into the special group
+  `LFC Restricted Evaluators`, so that if Jane Doe logs in and her
+  name is *not* present in the "Permissions" table, then we know to
+  fail over to zero access -- she can't see anything (rather than the
+  alternative, which would be to see all valid proposals, if she
+  defaulted to regular `LFC Research Partner`).
+
+* Prioritization conversation.
+
+  1. Self-service uploads
+
+     (And just put them always in the Attachments section in the
+     Snapshot box.)
+
+  2. PickSome improvements
+
+  3. Switching user identity: 
+
+     Defer until after new redesign, as we're not sure we'll still
+     need it after the redesign is done.
+
+* Exploring the GuideStar API
+
+  GuideStar has
+  [APIs](http://help.guidestar.org/en/articles/2865344-guidestar-apis).
+
+  OTS to explore using them to fetch information about organizations
+  (probably only when we have the org's EIN), so we can present that
+  information in some convenient way in Torque.  E.g., via a popup
+  infobox when you hover over the organization’s name.
+
 ## 2020-11-05 9am CT Frank/Mike/Karl check-in on Global View.
 
-(Notes to come -- this is a placeholder.)
+Good conversation, but happened already too long ago for Karl to
+remember what notes he wanted to take here.  Anyway, we checked in.
 
 ## 2020-11-03 Mike/Frank/Karl Global View check-in.
 
