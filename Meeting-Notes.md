@@ -3,6 +3,51 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## 2020-11-09 4pm CT Frank/Karl check-in.
+
+* General discussion about request prioritization.
+
+  The amount of custom data-slinging and presentation work is
+  increasing, but we're also getting faster at it.  A useful data
+  point: Ingesting those new one-off budget tables that Jeff sent took
+  nearly as much time as setting up a whole new competition (ECW2020).
+
+  LoneStar2020 budget tables: we should mention that setting schedule
+  expectations clearly will help a lot.  E.g., OTS came out of
+  Thursday's meeting thinking ECW2020 setup took priority even over
+  the Lone Star budget tables, but that may not have been correct.
+
+  Styling/presentation work is very interrupty.  It's never hard, per
+  se, it's just unpredictable time-sensitive.  "The hardest part is
+  parsing the need."  Three different people email; sometimes they're
+  emailing about the same thing, sometimes they're not.  The project
+  management part takes some time.  It's not onerous or anything, but
+  it just takes time.
+
+* What's on Frank's plate.
+
+  - Finishing up Global View, and deploying the GV demo.
+
+  - Upgrading production sites based on recent refactoring:
+  
+    This includes, but is not limited to:
+
+      + Upgrading MediaWiki instances
+
+      + Some changes to MySQL (but note we are not switching to
+        PostgreSQL right now; that's more of a project and we're
+        allocating time for it as such)
+
+      + The "lfc" -> "100Change2020" name change & forwarding.
+
+  - Lots of little things.
+
+    E.g., updating the memory limit (i.e., porting production hot patch over to ansible).
+
+* What's on Karl's plate.
+
+  - Review Mike's draft new stylations ([did this later](https://chat.opentechstrategies.com/#narrow/stream/45-Lever-for.20Change/topic/new.20style/near/95715)).
+
 ## 2020-11-05 11am CT Jeff/Regina/Frank/Mike/Karl Regular check-in meeting.
 
 Everything below has been incorporated into the [LFC Torque Feature
