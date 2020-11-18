@@ -3,6 +3,23 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## 2020-11-17 1:15pm CT Frank/Karl Global View check-in.
+
+Ready for demo, though Karl asked Frank to change the styles of the
+items in the TOC list if it's not too hard to do so before Thursday:
+
+- ORG (non-linked)
+- TITLE + REVIEW NUMBER (linked)
+- COMPETITION-in-parens (non-linked)
+
+We expect that LFC will have more to say about the TOC format, of
+course.
+
+There were some minor search bugs (noted in [this Zulip
+thread](https://chat.opentechstrategies.com/#narrow/stream/45-Lever-for.20Change/topic/Global.20View/near/96157),
+but we don't have to have those fixed for the demo -- let not the
+perfect be the enemy of the good and all that.
+
 ## 2020-11-09 4pm CT Frank/Karl check-in.
 
 * General discussion about request prioritization.
