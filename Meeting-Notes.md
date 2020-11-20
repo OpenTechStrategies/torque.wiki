@@ -3,6 +3,133 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## 2020-11-19 11am CT Regular check-in meeting.
+Keith, Regina, Jeff, Frank, Mike, Karl
+
+* Resolving some authn/authz questions about Okta groups.
+
+  (The meeting started early with Keith, Frank, and Karl discussing
+  some Okta group and authentication/Authorization issues.)
+
+  First, terminology: "chiclet" == "competition" == "application".
+  
+  Each user is linked directly to a competition (chiclet).  Also,
+  independently of that, users are assigned to groups in Okta.  So
+  whatever groups a user is a member of, those are the groups that user
+  is in in for the competitions that they have access to.
+  
+  Now, although technically Okta *can* assign a group itself to a
+  chiclet, we don't want to do that for most groups.  Except, we do want
+  to do it for the two groups "LFC Staff" and "LFC Torque Admins",
+  because obviously people in those groups should have access to all
+  competitions, so it's easier to just assign those two *groups* to all
+  competitions instead of assigning those users on a per-user basis.
+  
+  Immediate action items:
+  
+  - Allegra gets LFC DM, and gets assigned to ECW2020.
+  
+  - Jeff's new test gmail address goes into LFC DM, and gets assigned
+    to ECW2020, to test out Allegra's view.
+  
+  - For LLIIA2020, undo the link between LFC DM group and the
+    LLIIA2020 competition, and then add user Matti to LLIIA2020.
+  
+  (Keith did most or all of the above during the meeting.)
+
+  Frank notes that the the "Board Members" group *might* be assigned to
+  100Change2020.  We need to get that cleaned up.
+  
+  **TODO**: Karl to send Keith and Chris the link to the canonical
+  list of groups.  Karl also to dig up Chris's recent email that gives
+  the current State of the Onion about all Torque-related groups, and
+  follow up to it with any needed instructions for fixing the world.
+
+* Quick review of in-progress Global View 
+
+  - **DECISION**: No, we don't want TeamComments.
+
+  - **DECISION**: Yes, we do want want attachments.
+
+  - **GUIDANCE**: Usage mode will generally to filter by competition
+    on a per-task / per-action basis.  I.e., let's *not* build a modal
+    interface where you set up your "which competitions to show/hide"
+    filter once at the beginning of a long work session and then work
+    within that mode.  Instead, offer the ability to quickly filter a
+    given action or set of search results on a one-off basis.
+
+  - Karl wants to change the text "Signing in to Global View Wiki"
+
+    This is from Okta, before logging in.  Let's to change the wording
+    to not say "Wiki", because from the users' point of view these are
+    competitions, not wikis.
+
+  - Stray `<teamcomments/>` tag underneath Snapshot box.
+
+  - Budget table bug.  See GVLoneStar2020 : 312 for an example.
+
+* Big finalist evaluation process is coming up for 100Change2020
+
+  The MacFound Board will soon be looking at 100Change2020 finalists.
+  A pile of diligence is going to come.  We'll be getting at least one
+  big PDF from each applicant, plus maybe a few littler PDFs and other
+  supplemental things.  Material from the 6 finalists is expected to
+  come on Dec. 11th.
+
+  Highest priorities:
+
+    - Self-service upload of attachments.
+
+    - Ability to embed a PDF document in a page.
+
+    - Printing: needs to be stable and look good.
+
+  With the first two items, then they'd be able to upload an
+  attachment and see it displayed on one of the evaluation tabs.  Then
+  the printing should just be "click here" to print the entire revised
+  proposal and evaluations in one step.
+
+  (The printing process for Lonestar was no fun: took a bunch of Word
+  docs, jammed them into the wiki in wiki format, made edits, and then
+  printed.  It was cumbersome and one-off.  We want to avoid the
+  printable-Word-to-unprintable-wiki path -- that's not a happy path.)
+
+  There will be a bunch of new tabs on the finalists's proposal pages.
+
+  Then we want a table, with one row per each finalist proposal (so,
+  e.g., 6 of them, for 100Change2020, to be selected from among in
+  March of next year).  Each finalist is submitting a revised
+  proposal, and each will get a bunch of diligence.  Some of that
+  diligence will come in PDF form, some in CSV form.  The table should
+  summarize that diligence and link to it, where it be page or tab.
+  See https://torque.leverforchange.org/100Change2020/index.php/Lists
+  for an idea of where things are going.
+
+  For each proposal, we should extend the original proposal page w/ a
+  set of tabs: legal analysis, financial analysis, etc, etc.
+
+  The "revised proposal is totally self-contained".  This means don't
+  shadow through any fields from the original proposal.  People can go
+  look at the original if they want to get at those fields.  E.g., the
+  revised proposal is the second tab, analyses are subsequent tabs.
+
+* Jeff and Frank need to chat about Climate2030 login accounts.
+
+  ECW2020 (for example) doesn't have any button at all for
+  local-login, and Frank would like to make that standard, but
+  there've been some complications re Climate2030, where apparently
+  two local-login accounts have been created, albeit not by OTS, so
+  OTS doesn't have the passwords or anything.  Frank knows the
+  details, and wants to discuss this with Jeff.  
+
+  Karl has sent them a reminder to schedule this conversation:
+
+      From: Karl Fogel
+      To: Jeff Ubois, Frank Duncan
+      Subject: Discussion about Climate2030 local-login accounts.
+      Date: Fri, 20 Nov 2020 00:06:42 -0600
+      Message-ID: <87lfew5zpp.fsf@red-bean.com>
+
 ## 2020-11-17 1:15pm CT Frank/Karl Global View check-in.
 
 Ready for demo, though Karl asked Frank to change the styles of the
