@@ -3,6 +3,97 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## 2020-11-20 10am CT Meeting about Printing/Uploads
+Frank, Mike, Jeff
+
+* Printing
+
+  Jeff signed on to say that there are three main needs for printing:
+
+  - When a word document comes in, and it's translated to the wiki, there
+    are often edits to the wiki.  Then someone wants it printed back out,
+    and the best printout of the page is the word document, but the best
+    information is on the wiki.
+
+  - There's a donor that wants a large printout of a number of proposals.
+    For instance, the finalists for a competition
+
+  - The "Water in India" problem.  Someone wants to figure out which
+    proposals in all of the competitions are related to some topic.  LFC
+    would like to be able to send those people a pdf of that information,
+    rather than giving access to the whole wiki
+
+  * Solutions:
+
+    - Continue to build out the new styling, with printing in mind.  Because
+      a lot of what we need is hand in hand with formatting of proposals
+      in general to look good, the new styling is a natural place to put
+      this functionality.
+
+    - Create a way for them to create a long wiki page with many `#tdcrender`
+      tags in it for them to print to pdf.  A little training on how to
+      build those, but then they can create the page to their liking.
+
+    - Look into the book creator and update to use print from chrome
+      rather than from the mwlib library.  So the same collections
+      interface gets to be used, but we handle the rendering.  This could,
+      under the covers, use the above
+
+  * Issues:
+
+    - If we're rendering, page numbers get lost, for creating a TOC
+      at the beginning of the book
+
+
+* Uploads
+
+  Jeff signed on to say that the major need to be solved here is when
+  a plethora of new documents is coming for a number of proposals after
+  the initial rounds are completed.
+
+  The big noise around it right now is the 100&Change 2020 competition,
+  which has a lot of new information coming in in the form of outside
+  documents.
+
+  * Solutions:
+
+    - Create general upload area.  But this has various problems, mainly
+      in how these documents are permissioned.  For instance, the workflow
+      would be to create a page where the user can upload the document,
+      while specifying what proposal it needs to be attached to, as well
+      as what column it should look for for permissions.  Then, inserting
+      it into the proposal at the right place is challenging because the
+      templates need to be edited.
+
+    - A second solution is that previous to the upload, we add a field
+      to the spreadsheet, like the LFC Analysis Fields, and put it into
+      the template somewhere.  Then, when the spreadsheet is absent,
+      and upload button appears that attaches to that column, and the
+      upload is only there for people who have permissions to it.
+
+    - While both of those solutions solve this issue, it may not be
+      truly necessary, as there's only 6 proposals, and all the pdfs
+      will be received on December 11th, with no immediate need to
+      get them on the site.  That means we can just take care of it
+      from the backend.
+
+
+* Logins
+
+  For Climate2030, and for all competitions, the question is what to
+  do about accounts that require local logins, such as shared accounts.
+  It's noted that no one likes that these accounts exist, for all the
+  obvious reasons.
+
+  Because we want to automatically use Okta to reduce confusion for
+  normal users, we will always redirect to Okta.  However, we need
+  to write a new page "locallogin.php" that will redirect the person
+  to the login page with a flag set such that they can log in locally.
+
+  They will need to use this page each time they want to log in, after
+  the wiki logs them out.  This may actually be a boon as it will
+  disincentivize people from using these kinds of accounts.
+
 ## 2020-11-19 11am CT Regular check-in meeting.
 Keith, Regina, Jeff, Frank, Mike, Karl
 
