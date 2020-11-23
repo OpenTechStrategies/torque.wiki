@@ -3,6 +3,51 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## 2020-11-23 11:30am CT Frank/Karl sync-up.
+
+* Random stuff + tech debt cleanup is costing time.
+
+  Data cleanups cost us development time.  Also, Frank went through
+  all competitions to make sure all "LFC Evaluators" can't see ranks,
+  for example.  Then Thursday was the meetings with Keith et al.
+
+* Book printing.
+
+  Book printing is broken right now because of customized layout
+  things, such as:
+
+    - Snapshot box
+    - "LFC Analysis" pages
+    - Budget tables
+
+  How we'll fix it:
+
+  Continue to use Collection (or some derivative thereof) to collect
+  the relevant pages, and then use a headless browser (likely headless
+  Chromium) instead of mwlib firing off to PediaPress's renderer to do
+  per-page-printing.  Then assemble those pages into a multi-page
+  book-ish document.  (See also [Mike's
+  description](https://chat.opentechstrategies.com/#narrow/stream/45-Lever-for.20Change/topic/Book.20Printing/near/96557)
+  of the solution in Zulip.)
+
+  This will in theory make book printing look like what's on the wiki,
+  with some CSS adjustments conditionalized for printing.  In
+  practice, right now the web pages don't look good for printing --
+  MediaWiki's Vector skin makes it hard to fix that.  Making our own
+  new skin would solve that, of course; there are other possible
+  intermediate solutions too.
+
+  We'll generate one PDF file per proposal, then concatenate the PDFs,
+  creating a TOC page (from an out-of-band list of proposal titles and
+  other proposal metadata, which we'll easily have of course) and
+  calculating all the page numbers programmatically and inserting them
+  via standard PDF manipulation tools.  This will allow us to handle
+  page numbering and have a real TOC on every book.
+
+  New repository will be named `SimpleBook` (Frank has created it) and
+  will start as a clone (regular clone, not a GitHub fork) of upstream
+  [Collection](https://gerrit.wikimedia.org/g/mediawiki/extensions/Collection).
+
 ## 2020-11-20 10am CT Meeting about Printing/Uploads
 Frank, Mike, Jeff
 
