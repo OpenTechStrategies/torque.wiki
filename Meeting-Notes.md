@@ -3,7 +3,122 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
-## 2020-11-23 11:30am CT Frank/Karl sync-up.
+## 2020-11-24 10:30am CT Frank/Karl sync-up.
+
+* Frank is enabling the edit interface for Climate2030.
+
+  Bad formatting in some of the Climate2030 raw data.  This is what
+  the edit interface is for.  So Frank is enabling the edit interface
+  in the Climate2030 template right now.
+
+* Putting LFC Analysis tabs on Climate2030.
+
+  This involves updating the ETL pipeline -- one-liner that just says
+  "generate these pages for GIVEN_LIST of proposals", but GIVEN_LIST
+  comes from the confidential list (i.e., from Subversion).  Then the
+  LFC Analysis page template needs to be written.  It is usually
+  similar to, but not exactly the same as, the LFC Analysis page from
+  some other competition.
+
+  So adding these tabs to the finalists is not a trivial thing.
+
+* Global View: new and interesting questions keep coming up.
+
+  In Lone Star, they care only about Texas; in 100&Change they care
+  about the whole world.  How do we make a Geographic TOC that works
+  for both of those?
+
+  We're probably going to have to make the renderer aware of who is
+  rendering it, so that it displays things correctly for native
+  competition versus GV.  For example, when rendering a proposal
+  (which GV does by simply calling out to the native competition's
+  template), in that proposal the "Location" field's value is usually
+  a link (to that location's corresponding section a geographic TOC
+  specific to that competition).  So when rendering it in GV, that
+  shows up as a red link because that TOC page naturally doesn't exist
+  -- in fact it was Regina who noticed this.
+
+  Or another example: Many proposals now have an evaluations tab (or
+  even multiple such tabs).  The proposal's own Evaluations section
+  even now links over to those tabs directly.  But right now that's
+  meaningless in GV, and thus either should not be rendered or else
+  the rendering would need to be handled in some new way that will
+  require a lot of thought to be given to it.
+
+  Unexpected things like the above will keep coming up in GV.
+
+* Self-service uploads.
+
+  When uploading, link vs inline-embedding will be pre-decided in the
+  template -- it's not something the user chooses at upload time.
+
+  Every attachment is associated with a column in the spreadsheet.  A
+  given column can hold multiple attachments.  Each attachment knows
+  which column it is associated with, but a column does not know which
+  attachments it is associated with.  Sometimes a given column's data
+  is the attachment filename, and the template knows how to use that
+  filename to create the link to the attachment.
+
+  We use all this in some interesting ways.  For example, we create a
+  column named "Can view financial attachments".  Its value is
+  ignored, but if a given user has access to that column, then that
+  user can view financial attachments!
+
+  So we'll handle self-service upload icons the same way we handle
+  edit buttons: we just put the icon in the desired fields in the
+  template, where we want it.
+
+  Namespace management will be needed.  If a bunch of different
+  attachments all named "review.pdf" get uploaded, obviously they need
+  to have unique names within this competition.  So some combination
+  of proposal review number, and maybe even field within proposal?
+  Anyway, Frank says this is is solved by PostgreSQL, and we have
+  multiple ETL pipelines that segregate attachments by proposal
+  already -- so basically, this is already solved, we just to solve it
+  the same way again.
+
+  Self-service uploads are not urgent for 2020 in practice: we can
+  handle the finalist documents they receive for the current six
+  competitions manually.  But it will be important in the long run.
+
+  Karl wants to get them done in Q1 2021, because the anti-pattern we
+  will keep seeing is that competitions go through intense times when
+  they suddenly have a bunch of attachments to upload (e.g., for
+  finalists, for updated versions of previous attachments, etc), and
+  during that time we suddenly all wish we had self-service uploads
+  implemented.  Then the intense period is over, and the need stops
+  feeling urgent.  But it will come back!  We should anticipate this.
+
+* Printing
+
+  Mike is working on it right now.  See detailed design discussion
+  from previous (2020-11-23) meeting.
+
+* PostgreSQL rollout.
+
+  Currently the PostgreSQL back-end is only in effect for draft GV.
+  PostgreSQL is not used on the live competitions in any way yet.
+  However, we'd like to migrate from the current flat-file world to
+  PostgreSQL.  That's a biggish task.
+
+  For example, search in alpha GV is not fast, and that's with just
+  two small-ish competitions.  So what does this imply for a single
+  large competition under PostgreSQL?  Right now it's slow (we tested
+  it); obviously that can be fixed, but we have investigate and fix
+  it.
+
+  Also, we have to make sure redeployment is properly idempotent under
+  PG.  And we have to write an ETL route for current edit data to get
+  into PG universe.  And, for example, today we found out that
+  attachments don't work.  
+
+  So, there's a bunch of work and testing to be done before PG
+  launches fully.  That testing will be done by OTS.  We don't want
+  LFC to spend their time testing something that has regressions.
+  They've been great about testing new functionality, but regressions
+  are a different story and they shouldn't be exposed to those.
+
+## 2020-11-23 11:30am CT Frank/Karl meeting about book printing, etc.
 
 * Random stuff + tech debt cleanup is costing time.
 
