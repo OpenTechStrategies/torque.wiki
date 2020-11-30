@@ -3,6 +3,16 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## 2020-11-30 2pm CT Frank/Karl sync-up.
+
+Installing the latest ExportTables would require upgrading to
+MediaWiki 1.35, which we want to do but which is highly non-trivial --
+a bunch of things, including Javascript and book-printing, break.  We
+have to look into why.  So for now Frank is going to try an earlier
+version of ExportTables and see if that will do the job temporarily.
+
+Frank will make sure that Global View is up-to-date.
+
 ## 2020-11-24 10:30am CT Frank/Karl sync-up.
 
 * Frank is enabling the edit interface for Climate2030.
