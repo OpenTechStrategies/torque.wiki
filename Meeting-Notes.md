@@ -3,6 +3,34 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## 2020-12-09 9:30am CT Frank/Karl Global View and API check-in.
+
+* What's left to do to make Global View ready for production?
+
+  - Prove out PostgreSQL back-end: it needs more testing.
+  - Migrate all current competitions to Postgres.
+  - Get them enabled in Global View.
+  - API needs to work for Global View; that hasn't been started yet.
+
+  This is definitely more than a day.
+
+## 2020-12-09 9am CT Mike/Frank/Karl printing check-in.
+
+Mike says we're getting pretty close
+
+We have a command-line tool and a shell script.  Together, they get
+the necessary login cookies, download the web pages into a PDF, and
+bind them together.  Chrome -> PDF, and the formatting is controlled
+by how we display the web pages (i.e., by the CSS).  It generates a
+PDF for each proposal and then concatenates those together.
+
+However, that PDF is still missing a TOC, and missing page numbers.
+
+What Mike's working on now: writing the API that will drive all of
+this, the one that we'll call from our SimpleBook plugin.  After that
+comes TOC and page numbers.  To generate the TOC, we just need to
+determine how many pages are in a given sub-file, which is easy.
+
 ## 2020-11-30 2pm CT Frank/Karl sync-up.
 
 Installing the latest ExportTables would require upgrading to
