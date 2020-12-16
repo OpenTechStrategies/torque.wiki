@@ -3,6 +3,10 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## 2020-12-17 1pm AT Jeff/Regina/Frank/Karl Regular check-in meeting.
+
+* Permissions questions for API users.
+
 ## 2020-12-15 9:30am AT Jeff/Regina/Frank/Karl General discussion of current stuff.
 
 * PDF iFrames in 100Change -> printing.
