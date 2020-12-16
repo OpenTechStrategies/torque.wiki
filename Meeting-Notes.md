@@ -3,7 +3,86 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
-## 2020-12-09 9:30am CT Frank/Karl Global View and API check-in.
+## 2020-12-15 9:30am AT Jeff/Regina/Frank/Karl General discussion of current stuff.
+
+* PDF iFrames in 100Change -> printing.
+
+  There's a tab for appendices, holding 7-10 PDFs (it varies by
+  proposal).  This was not part of our printing plans, and it doesn't
+  work well with printing right now.
+
+  Short-term solution: ad-hockery and hand assembly.
+
+  Long term solution: extend Book Collection UI to be able to add
+  external PDFs (even ones taken from the Internet, not just from
+  within Torque).
+
+* API access.
+
+  Karl is setting up Thomas and Diane with API access.  (He finished
+  this later the same day, after the meeting.)
+
+* Budget tables for Climate2030
+
+  This is on Frank's plate.
+
+* PDFs for 100Change2020.
+
+  This is on Frank's plate.
+
+* Accounts - Okta setup
+
+  Discussion of account management in general, and recent headaches
+  Muhsin had.  No definite new decisions (at least not that Karl, who
+  was taking these notes, remembers), but we want to help Muhsin and
+  Jenna have a better experience when they work with donors.
+
+* Climate2030 update.
+
+  This was listed on Jeff's agenda, but Karl doesn't remember now what
+  it was specifically about.  If anyone knows, please let Karl know
+  and he'll update these notes.
+
+* ECW ranking info coming tomorrow, judges next week.
+
+  Sounds good; OTS is ready to receive.
+
+## 2020-12-15 9:30am Mike/Karl printing check-in.
+
+   Basic printing is now working, with the new headless-browser-based
+   rendering under the hood.  Still lots of little things to fix, and
+   no TOCs nor page numbers as yet.  
+
+   It uses the same collection-like UI as we've always had for book
+   creation.  When you click the print-to-PDF button (or whatever it
+   is), our API scrapes the necessary pages, with authn, and compiles
+   them into a single PDF.
+
+   Some other things we noticed while running through a test session:
+
+   - Get rid of the two notices (one with exclamation point in red
+     icon, the other with i-in-blue-circle) in Book Creator.  They
+     appear both on initialization (when you say you want to start
+     compiling a book) and on the Manage Book page.
+
+   - Get rid of the suggested pages magic wand (which appears on each
+     proposal once you've activated book creation).
+
+   - On the Manage Book page:
+     + Get rid of the PediaPress link
+     + Titles and Subtitles need to work, of course.
+     + Default to Letter size, not A4.
+     + Get rid of the Columns choice
+     + Make autorefresh-while-rendering work.
+
+   - On the Rendering Finished page:
+
+     Simplify, remove irrelevant stuff.
+     Make download simpler: just pop up a download.
+
+   - In the rendered output itself:
+     + Need proposal titles to be present.
+     + Make the inline Contents go away.
 
 * What's left to do to make Global View ready for production?
 
