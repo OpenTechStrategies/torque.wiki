@@ -3,6 +3,14 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## NEXT MEETING
+
+* Making documentation findable.
+
+  Things like the logout link need to be documented where users can
+  find them.  There's probably a lot in [torque-sites/DESIGN.md](https://github.com/OpenTechStrategies/torque-sites/blob/main/DESIGN.md)
+  that could be moved into a "real" documentation place.
+
 ## 2020-12-17 1pm AT Jeff/Regina/Frank/Karl Regular check-in meeting.
 
 * Permissions questions for API users.
