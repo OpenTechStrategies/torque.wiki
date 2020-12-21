@@ -9,11 +9,44 @@ reverse chronological order, that is, newest on top.
 
   Things like the logout link need to be documented where users can
   find them.  There's probably a lot in [torque-sites/DESIGN.md](https://github.com/OpenTechStrategies/torque-sites/blob/main/DESIGN.md)
-  that could be moved into a "real" documentation place.
+  that could be moved into a "real" documentation place.  Some of this
+  stuff should go into or be referenced from the "How To Use This
+  Wiki" page.  
 
-## 2020-12-17 1pm AT Jeff/Regina/Frank/Karl Regular check-in meeting.
+  Idea of two help pages: one authored by LFC and is
+  competition-specific, and the other (pointed to from the first) is
+  general Torque usage documentation.  LFC doesn't edit that, maybe we
+  even edit-protect it.  It's centrally maintained.  It can include
+  API documentation too, etc.
 
-* Permissions questions for API users.
+## 2020-12-21 4pm AT Frank/Karl check-in.
+
+Unusual number of (and size of) one-off special competition
+requests. The request for 100Change2020, to make arbitary tabs that
+work specially with PDFs was non-trivial, and included a lot of
+iteration.
+
+Frank made many of the changes in a re-usable way (i.e., in code, not
+in quick scripts) because we expect other competitions to reach a
+similar set of needs when they're down to a small number of finalists.
+
+New data for ECW2020 and Climate2030 has recently come in, and Frank
+will be working on that next.  Note that in both cases the incoming
+data "conflicts with" (i.e., supersedes) some edits that were made
+using the in-UI edit interface.  That should be fine, but Frank notes
+that this is the first time we've done such supersession, so let's see
+if there are any glitches.
+
+## 2020-12-17 1pm AT Jeff/Regina/Frank Regular check-in meeting.
+
+(Karl was unable to attend today.)
+
+Most of the conversation was about 100Change2020 requests.
+
+Jeff also asked about Global View, and Frank basically said "talk to
+Karl".  But what Karl would have said, were he at the meeting, is
+"Well, we decided to prioritize printing ahead of Global View; we
+could change that, but my guess is we don't want to."
 
 ## 2020-12-15 9:30am AT Jeff/Regina/Frank/Karl General discussion of current stuff.
 
