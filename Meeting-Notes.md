@@ -19,6 +19,67 @@ reverse chronological order, that is, newest on top.
   even edit-protect it.  It's centrally maintained.  It can include
   API documentation too, etc.
 
+## 2020-12-30 4pm UK Mike/Karl printing demo.
+
+Agenda: go over book-printing feature from top to bottom.
+
+## 2020-12-23 4pm UK Mike/Karl printing check-in.
+
+(Note: most of the items below are now captured in [issue
+#1](https://github.com/OpenTechStrategies/SimpleBook/issues/1).)
+
+   - During book creation, header at top of proposal page says:
+
+     "* Remove this page from your book   * Show book (5 pages)   * Suggest pages"
+
+     Obviously they mean Wikipedia pages, but in the middle one that's
+     confusing in an obvious way.  Let's just change it to "item"
+     (that header language is in locale files, so parameterization
+     would be complicated -- not worth it, IMHO.)
+
+   - "Rendering finished" page has unnecessary Notes bit.
+
+   - Rendering didn't actually work with the five proposals we tried
+     this time: 78, 3711, 211, 3341, 2410.  Got a traceback.
+
+     This was the comma bug.
+
+   - The progress meter doesn't work, even if you manually refresh the
+     rendering page.  (We need auto-refresh anyway, of course.)
+
+   - TOC is monospace font right now.  But there's still an
+     o.b.o.e. in page-number alignment (see first two items, on pages
+     2 and 10).
+
+   - "Key Partners" section of Makanah Project (3348) shows three
+     extra bullet points in the rendered PDF.  And those are actually
+     present in the in original page, they're just invisible in the
+     browser!
+
+           <td>
+           <ul><li>(Partner name omitted for confidentiality.)</li>
+           <li>(Partner name omitted for confidentiality.)</li>
+           <li class="mw-empty-elt"></li>
+           <li class="mw-empty-elt"></li>
+           <li class="mw-empty-elt"></li></ul>
+           </td>
+
+   - All the little cleanup items from the "2020-12-15 9:30am AT"
+     meeting are also still pending, of course.
+
+The proposals we eventually printed were (in this order in the
+rendered PDF): 211, 3341, 2410, 3448, 3444, 3348
+
+Everything is in SimpleBook repository, on branch `feat/print-pdf`.
+
+Karl will file [issue
+#1](https://github.com/OpenTechStrategies/SimpleBook/issues/1) with a
+list of all the glitches and buglets encountered in our two check-in
+meetings (the 15th, and today), so that we have a convenient
+punch-list to work with.
+
+Mike and Karl will meet again in a week, on December 30th.
+
 ## 2020-12-21 4pm AT Frank/Karl check-in.
 
 Unusual number of (and size of) one-off special competition
