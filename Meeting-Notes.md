@@ -19,9 +19,64 @@ reverse chronological order, that is, newest on top.
   even edit-protect it.  It's centrally maintained.  It can include
   API documentation too, etc.
 
-## 2020-12-30 4pm UK Mike/Karl printing demo.
+## 2020-12-30 4pm UK Mike/Karl review of printing feature.
 
-Agenda: go over book-printing feature from top to bottom.
+See [issue #1](https://github.com/OpenTechStrategies/SimpleBook/issues/1) for reference.
+
+* Renderer autorefresh page should show estimated total time.
+
+  Our super-rigorous scientific estimate is 2.5 seconds per proposal.
+  Display a message on the page saying that the rendering might take
+  that amount of time (as minutes:seconds), until the PDF is ready.
+
+* Get rid of the "Proposal #N" under each proposal title in the PDF.
+
+  This is on the actual first page (title page) of each proposal in
+  the PDF, right under the title.  It's easy to eliminate, so let's do
+  so.
+
+  (Now, if there's some way to get the actual proposal ID number
+  routed through to be used as the number, let's do that instead.
+  That would be great.  But it's probably not trivial to do, and if
+  it's not, then let's just remove the "Proposal #N" line entirely.)
+
+* Put page numbers in the center bottom of the page.
+
+  Instead of Karl's silly solution of putting them on the left and
+  right sides, just put the page number in the center bottom of each
+  page.
+
+* Change the default from A4 to US Letter.
+
+  This is important, since LFC and most of their partners use
+  letter-sized paper.
+
+* Change "pages" to "items" on the tops of proposal pages.
+
+  Where it says how large the in-progress book is, talk in terms of
+  "items" (by which we mean proposals) not "pages" (because while that
+  actually means "wiki pages", people will interpret it as "PDF
+  pages", which is not what it means).
+
+* Change the wording on the continue-a-book-in-progress popup.
+
+  Right now, if someone leaves a book-in-progress and then logs back
+  in to the wiki and starts book creation again, they'll get a
+  confusing popup:
+
+      Click "OK" to continue with your book which contains 6 wiki
+      {{PLURAL:6|page|pages}}.  Click "Cancel" to delete it and start
+      with an empty book.
+
+  Yikes :-).  Let's change the wording to this:
+
+      You already have a book currently in progress.  Click "Cancel"
+      to delete that book and start a fresh one, or click "OK" to
+      continue creating that book.
+
+  (See [this conversation in
+  Zulip](https://chat.opentechstrategies.com/#narrow/stream/45-Lever-for.20Change/topic/Book.20Printing/near/98736)
+  for more context.)
 
 ## 2020-12-23 4pm UK Mike/Karl printing check-in.
 
