@@ -3,7 +3,7 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
-## NEXT MEETING
+## NEXT MEETING WITH LFC
 
 * Making documentation findable.
 
@@ -18,6 +18,52 @@ reverse chronological order, that is, newest on top.
   general Torque usage documentation.  LFC doesn't edit that, maybe we
   even edit-protect it.  It's centrally maintained.  It can include
   API documentation too, etc.
+
+## 2021-01-04 3pm ET Dan/Karl project initalization meeting.
+
+Dan will first set up a local development
+[Torque](https://github.com/OpenTechStrategies/torque) instance using
+the instructions and sample data there, to familiarize himself with
+the system.
+
+[Printing](https://github.com/OpenTechStrategies/SimpleBook/issues/1)
+gets top priority.  Our goal is to get the new book-printing feature
+deployed as soon as possible.
+
+After that, Dan will learn how to use the ETL scripts in
+[Torque-Sites](https://github.com/OpenTechStrategies/torque-sites) (in
+combination with
+[opass](https://github.com/OpenTechStrategies/ots-tools/blob/master/opass))
+and do things like handle competition data redeployments, user account
+creation and management, setup of analysis pages (e.g., "LFC Analysis"
+etc.
+
+Karl gave Dan an overview of Lever for Change's priorities, and shared
+the [LFC Torque Feature Requests and
+Roadmap](https://docs.google.com/document/d/1WmWvBj05P0nUyJuDb8CpCTP0Bwc5AinVWpyq-rNeAzk/edit)
+document with him.
+
+*Addendum:*
+
+Dan, we didn't discuss this during the meeting, but note that Torque
+has an API and our production site has some API users (e.g., partner
+organizations working with LFC to do research about philanthropy).
+For an example of how the API can be used, see the
+[find-multi-competition-orgs](https://github.com/OpenTechStrategies/torque-sites/tree/main/scripts)
+script (documentation is in that directory).  For some real-life
+feedback from a third-party user of the API, see [issue #84 in
+torque-sites](https://github.com/OpenTechStrategies/torque-sites/issues/84).
+Handling some of that feedback is likely to be up next or very soon at
+any rate.
+
+## 2021-01-04 8am CT Frank/Karl check-in.
+
+Discussed upcoming onboarding of Dan Schultz, handover of printing
+work to Dan, and how Dan will ride along with Frank on some of the LFC
+requests so that Dan learns about ETL, account administration, setup
+of "LFC Analysis" pages and other meta pages, etc.
+
+Karl will also do a roadmap review.
 
 ## 2020-12-30 4pm UK Mike/Karl review of printing feature.
 
