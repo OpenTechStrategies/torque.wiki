@@ -19,6 +19,126 @@ reverse chronological order, that is, newest on top.
   even edit-protect it.  It's centrally maintained.  It can include
   API documentation too, etc.
 
+## 2021-01-19 1pm CT Torque High-Level Direction Check-In.
+Regina, Jeff, Dan, Frank, Karl
+
+The key things right now are:
+
+* Global View
+
+  This is going to be big, and may cause people to realize more things
+  they could do with Torque.  So let's get it deployed already!  
+
+  It's mostly ready; we need to deploy the PostgreSQL changes plus
+  some competition configuration tweaks.
+
+  It ties in with API: the API needs to work with Global View.
+
+* API
+
+  API is important to many: Diana Reed, Candid, Center for High-Impact
+  Philanthropy, Knowledge Futures Group (turns out Dan has some KFG
+  connection, btw) and others will be using data from Torque and
+  exchanging data with Torque.
+
+  Some applications:
+
+  - Ensuring that the selection process doesn't introduce bias.
+    Identifying hidden bias is a priority for LFC.  (CHIP at the
+    University of Pennsylvania is doing some work on this?)
+
+  - Geographic visualization / map integration, and other things
+    related to data visualization, should all be experimented with 
+    via the API first.
+
+* Book printing (i.e., book PDF generation)
+
+  We're on it.  Close to done already.
+
+* User management, login, and access control issues.
+
+  - Giving users a smoother first-time experience.
+
+    Mapping Okta groups to MediaWiki groups is error-prone.  Policy
+    considerations mean the pain will continue, but let's do UX
+    auditing (e.g., have LFC test new logins by creating a test
+    account in the appropriate group along with the real account, in
+    each request) so that the donors and their staffs have a smoother
+    first-time-login experience.
+
+  - Email address privacy.
+
+    Some donors understandably do not want their email addresses
+    visible.  To be ultra-safe, we should keep those addresses out of
+    Torque entirely -- if we don't have it, then we can't expose it.
+    Since email addresses do *not* have to be visible to Torque, this
+    is possible.
+
+    TODO: Karl to formulate request to MacFound IT.  Key phrase:
+    "The email address should never go over the wire."
+
+  - The "specialty groups" problem.
+
+    The groups will continue to evolve.  It'll never be perfect,
+    because some new competitions and new donors will always have
+    idiosyncratic needs, but it will asymptotically approach
+    perfection the more competitions there are.
+
+* New look-and-feel ("new style")
+
+  Still on the agenda, but not as high-priority as the stuff above.
+
+* Deprioritize "self-service" improvements for now.
+
+  Deprioritize this for now.  Incoming competitions will slow down for
+  a bit anyway, and this is less important than the above items.
+
+* Other things:
+
+  - Some issues with incoming ECW financial analysis spreadsheets.
+
+    Jeff has started a thread with Mary Gamber at Bridgespan (who is
+    in charge of financial analysis) to resolve the
+    format-inconsistency issues that Frank ran into.
+
+  - Salesforce implementation: integrate w/ Torque?
+
+    Schedule a separate team(s) meeting about integration between
+    Salesforce CRM system and Torque.  (From the Torque side, this
+    could be relevant to our organization-duplication problem.)
+    Regina has started the scheduling thread: "Re: Schedule
+    availability (Wiki-Salesforce)"
+
+  - Regina will be out on parental leave soon.
+
+  - Need to fix printing bug [torque-sites ticket #88](https://github.com/OpenTechStrategies/torque-sites/issues/88),
+    whereby printing an "LFC Analysis" page results in the letterhead
+    being followed by an entire blank page before the TOC.
+
+## 2021-01-19 11:40am CT Frank/Karl sync-up.
+
+We checked in about requests recently handled:
+
+* Making ECW2020 proposals editable.
+
+* Adding LFC Analysis pages for all ECW2020 semifinalists.
+
+* Various user account setup stuff.
+
+* Various small permissions changes.
+
+* 100Change2020: lots of PDF service
+
+* ECW2020 financial data spreadsheet had wrong format.
+
+  And for many of the 25 semifinalist proposals, the format is a
+  little bit different from other proposals.  The more complex the
+  spreadsheet, the more complex the task of making the wiki page look
+  good, because ETL ideally doesn't know about wiki format or HTML
+  format, and therefore we have to keep making the Torque templates
+  more sophisticated (remember also need it to work for API, so we
+  can't lose field-type information).
+
 ## 2021-01-04 3pm ET Dan/Karl project initalization meeting.
 
 Dan will first set up a local development
