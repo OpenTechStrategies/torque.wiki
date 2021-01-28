@@ -19,6 +19,82 @@ reverse chronological order, that is, newest on top.
   even edit-protect it.  It's centrally maintained.  It can include
   API documentation too, etc.
 
+## 2021-01-28 3pm CT Regular meeting.
+Daniel Carolmany, Jenifer Alonzo, Regina, Jeff, Karl
+
+Salesforce
+Torque API
+
+Salesforce has contacts, accounts, applicants, key staff
+
+everything that has to do with a person or an entity
+
+judges!  they have judges as first-class objects
+
+we don't have judges in the DB, we have them in the wiki user DB
+
+
+
+## 2021-01-28 11am CT Regular meeting.
+   todo
+
+* 100Change2017 is not working for Jeff.
+  Jeff is in group "staff", via Okta.  Fix it.
+  https://torque.leverforchange.org/100Change2017/index.php/Main_Page
+
+* Setting up test/dev env
+
+  for one-offs
+
+* new stuff, esp 100Change2020
+
+  Diligence info; lots of PDFs
+
+  How to handle lots of PDFs per proposal?
+
+  Current tabs per proposal are:
+
+  prospectus   appendices   macarthur-reviews   external-reviews   original-proposal
+
+  (revised     
+  proposal)
+
+  Get rid of Appendices tab, and have prospectus page contain the
+  appendices.  We'll add orienting text at the top of the prospectus
+  page mentioning that there are appendices below on the same page.
+
+  Rename "MacArthur Reviews" to "MacArthur/LFC Analysis"
+  ext-reviews  -> "Due Diligence/Reviews"
+
+  Inconsistency of in-browser PDF
+
+  Add another table (like the birds-eye-cheat-sheet view in ECW)
+
+Redacted versions of PDFs
+
+option 2
++ 2 combined PDFs
+
+* Bridgespan wants a printed book
+
+  of top 16 Climate Proposals that includes LFC Analysis pages
+
+  TODO: Karl to investigate per-proposal vs book-collection printing
+
+* Larsen/Lam competition
+
+* Jennifer Kitt
+
+  DONE: [see here](https://chat.opentechstrategies.com/#narrow/stream/45-Lever-for.20Change/topic/meeting/near/100573).
+
+* Printing next week, GV, API 
+
+* 100Change2020
+
+## 2021-01-28 10:30am CT Dan/Karl check-in on devenv and printing.
+
+TBD
+
 ## 2021-01-19 1pm CT Torque High-Level Direction Check-In.
 Regina, Jeff, Dan, Frank, Karl
 
