@@ -19,7 +19,35 @@ reverse chronological order, that is, newest on top.
   even edit-protect it.  It's centrally maintained.  It can include
   API documentation too, etc.
 
+## 2021-02-05 1pm CT LFC competitions configuration.
+Jeff, Regina, Dan, Karl
+
+* Doesn't matter if `_ORG` vs `ORG_`.
+
+  The important question thing is that the org be in a consistent
+  position (first or last) in the filename, and that the org name
+  not contain the underscore (or whatever the delimiter is).
+
+* Summary is its own tab
+
+* Prospectus and Appendices
+
+* Then "Diligence" is next tab and all diligence goes on it
+
+  One tab, w/ TOC at the top, with a section for each diligence doc,
+
+* Tech reviewer bios
+
+* Keeping tech reviewers' identities secret from rp, other prospective
+  donors, API users.
+
+Move A-G 
+(https://torque.leverforchange.org/100Change2020/index.php/Appendices_of_Breathing_New_Life:_Transforming_Access_to_Oxygen_Therapy_for_Children_(7794))
+over to Prospectus tab, up top between note and PDF viewer.  Then Appdx H becomes its own tab, leftmost (before Prospectus!), entitled "2-page Overview"
+
 ## 2021-01-28 3pm CT Regular meeting.
+(not sure if this is still valid; check against 'master')
+
 Daniel Carolmany, Jenifer Alonzo, Regina, Jeff, Karl
 
 Salesforce
@@ -32,11 +60,6 @@ everything that has to do with a person or an entity
 judges!  they have judges as first-class objects
 
 we don't have judges in the DB, we have them in the wiki user DB
-
-
-
-## 2021-01-28 11am CT Regular meeting.
-   todo
 
 * 100Change2017 is not working for Jeff.
   Jeff is in group "staff", via Okta.  Fix it.
