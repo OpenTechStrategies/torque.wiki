@@ -19,6 +19,56 @@ reverse chronological order, that is, newest on top.
   even edit-protect it.  It's centrally maintained.  It can include
   API documentation too, etc.
 
+## 2021-02-25 11am CT 
+   Vernon Smith, Regina Shoykhet, Jeff Ubois, Dan Schultz, Karl Fogel
+
+* Stage Two of EOC and 100Change2020 as a model for other Stage Twos.
+
+  "The format that came out of 100Change2020 is, at a high-level, the
+  format we're going use for future competitions."
+
+* Give clear guidance to those developing Stage Two materials.
+
+* Vernon says we actually do have control over the formats we receive.
+
+  We do get Microsoft Word files; it doesn't have to be PDF.  Having a
+  preset form/format into which social impact staff can input
+  information manually is totally possible.
+
+* Dan: need to decide on fields.  It affects searching, GV, etc.
+
+  E.g., Some competitions may not have accessibility review -- that's
+  fine, if so.  But when a competition *does* have accessibility
+  review, then let's make sure that we have standard field names for
+  the reviewer and each of the fields in the review.  This will make
+  Global View much more useful.
+
+* Larsen/Lam, Climate2030, and LoneStar are coming.
+
+  Larsen/Lam is probably most urgent/active right now.
+
+* When will diligence documents for Larsen/Lam be available?
+
+  Vernon says the DEIA reports might already be in.  They're working
+  on the rest, should be done this week.
+
+* Regina: Not all process feedback is in yet -- e.g., from Board.
+
+* RGML format as a standard?
+
+* Vernon is okay with LFC copying data over into wiki format.
+
+* Are there any new types of diligence coming that weren't in 100Change2020?
+
+  If anything fewer, actually.  All that stuff that was internal to
+  MacFound for 100Change2020 won't be there for other competitions.
+
+* Prospectus PDF, appendices PDFs, budget 
+
+* 
+
+* 
+
 ## 2021-01-19 1pm CT Torque High-Level Direction Check-In.
 Regina, Jeff, Dan, Frank, Karl
 

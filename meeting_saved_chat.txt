@@ -1,0 +1,73 @@
+What worked didn’t, known unknowns, what decisions need to be made
+
+make decisions based on what’s the best UI - without needing to see it
+
+Tab titles, orders, PDF vs Text
+
+help us collect the data
+
+Shorten implementation checks
+
+cycles
+
+Less stressed out
+
+product will be better
+
+EoC & 100Change as models for stage 2
+
+Training video option
+
+Simplify the ingestion format / give directions to LFC about that
+
+<universal appreciation for hard work by all> <desire for a different experience>
+
+No manual media wiki tables
+
+define input format
+
+Some are given by third parties as PDF
+
+may not control that
+
+Is their capacity to have LFC staff
+
+or do we automate it (lots of work, not always possible)
+
+What is the sweet spot format, eg ArchieML
+
+Journos use it …
+
+Word vs ArchiveML (vs Markdown???)
+
+Don’t use bold for headers, use Header 1,2,3
+
+If data transformation format vs meant for human consumption
+
+With a lot of piece: we do have control in what we receive from the DD pieces, we can tell them do whatever format we want, they are contractors open to how they put information into what we ask for
+
+we do get word files (not only pdf)
+
+Preset form for SI staff to input would be great
+
+getting docs since November
+
+Copy paste is acceptable if into structured pages
+
+Decide standard field (accessibility review, entire document) vs (highlight headline, content)
+
+Doc content, and reviewer as separate fields
+
+Document, Reviewer, one to three levels more?
+
+We have only two more Stage II wikis coming in the next quarter. Climate/Lonestar/LL
+
+How to edit / create sections / batch import documents
+
+Word for ingestion, headings use header 1,2,3; some content shits: how do we handle edits
+
+We do edits via the wiki page , not via new upload
+
+Map diligence fields by end of the week
+
+calendar invite:  biweekly 11 CT
