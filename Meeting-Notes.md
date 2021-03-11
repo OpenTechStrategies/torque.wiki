@@ -19,8 +19,86 @@ reverse chronological order, that is, newest on top.
   even edit-protect it.  It's centrally maintained.  It can include
   API documentation too, etc.
 
+## [2021-03-11] Vernon, Jeff, Karl
+TODO: Jeff said what time works next week?  1:30pm CT?  12:30?
+
+v2.5 of "stage 2" where they get (revised) diligence material
+in and need to present
+
+2 stage 2 wiki forms: 100Change and EOC.
+
+EOC was a simply a list of PDF docs that each open in a tab (which is
+better / more reliable than PDF in a viewer -- that's different).
+
+100Change was tabs on pages and tables and all sorts of stuff, PDF
+viewers that don't work
+
+Climate and LoneStare are up next.  Lean toward EOC, but we still want
+to get data out of the PDFs, to make it searchable and permissionable.
+
+LFC gets both Word and PDF from each reviewer, so can just give us the
+Word Doc.
+
+For 100Change, Dan produced a bunch of diligence templates that fit
+the structure of the Word Docs LFC was getting.  Same thing will
+happen with Climate and LoneStar: a revised proposal from applicant,
+various 3rd-party diligence documents.
+
+Dan is trying to produce an ETL pipeline that takes those Word
+documents and the templates and produces something nice.
+
+100Change is sort of presenting both parsed-into-template Word docs
+*and* the corresponding PDFs
+
+Remember that 100Change was for the Board -- presentation was a big
+concern there because the Board is paying a ton of attention and
+because "there's just a lot more stuff".  There were internal and
+external reviews for 100Change that won't be there for other
+non-100Change competitions coming up.
+
+What's most broken about process?
+
+Reqs getting filtered through Jeff; he worries that things get lost in
+translation.
+
+Vernon notes that making tables is needlessly hard right now, and yet
+the data & format is (or should be) the same for each one -- it's
+financial information tables coming from BridgeSpace.  TODO: make sure
+this standard is documented, Dan knows it, etc, and look at
+self-service possibility (e.g., click a link to upload a spreadsheet
+and get a table right there).
+
+Vernon notes that OTS isn't always aware of what's expected when.
+He'll maintain a Google spreadsheet with upcoming competition
+deadlines, so we can plan.  TODO: Get that link from Vernon.
+
+Vernon finds the folders+templates structure to be helpful.  Notes
+they don't get everything at the same time.  Financial docs come in
+first, then other stuff... it comes in waves.
+
+TODO: Get that folder standard documented!
+
+What's most broken about results?
+
+Page and tab structure issue is not really resolved.  We make it up
+every time, and that means a complicated discussion and decision
+process each time.  One faction likes the 100Change page/tab
+structure, but not everyone does.  Vernon likes the tabs along the
+top, personally -- seems organized and easy to navigate.
+
+Jenna would know more about donor staff user experience.  Vernon
+suggested Lauren (philanthropy associate)
+
+There's been talk about having a different structure for finalists
+than for other candidates, but not implemented yet.
+
 ## 2021-02-25 11am CT 
-   Vernon Smith, Regina Shoykhet, Jeff Ubois, Dan Schultz, Karl Fogel
+Vernon Smith, Regina Shoykhet, Jeff Ubois, Dan Schultz, Karl Fogel
+
+Do I have any notes for this meeting?
+
+## 2021-02-05 1pm CT LFC competitions configuration.
+Jeff, Regina, Dan, Karl
 
 * Stage Two of EOC and 100Change2020 as a model for other Stage Twos.
 
