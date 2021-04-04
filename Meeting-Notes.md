@@ -19,6 +19,13 @@ reverse chronological order, that is, newest on top.
   even edit-protect it.  It's centrally maintained.  It can include
   API documentation too, etc.
 
+## 2021-04-02 3:30pm CT Dan/Karl Book Printing Check-In.
+
+TL;DR: dev env is basically done.  Now it's a matter of
+productionizing and solving the authn/authz issue (to make sure a
+person can't use the book-printing mechanism to get around access
+restrictions).
+
 ## 2021-01-19 1pm CT Torque High-Level Direction Check-In.
 Regina, Jeff, Dan, Frank, Karl
 
