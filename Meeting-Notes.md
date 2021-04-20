@@ -73,8 +73,8 @@ restrictions).
     PDF reliably.
   - Status of custom export functionality that Dan worked on
     Karl talked to Dan and Frank about this afterwards.
-  - TODO: Email Muhsin re a conversation about what Torque isn't
-    doing for him.  CC Jeff, and bring in Dan.
+  - Karl later (2021-04-20) emailed Muhsin re a conversation about
+    what Torque isn't doing for him.  CC Jeff, and bring in Dan.
 
 ## 2021-02-25 11am CT 
    Vernon Smith, Regina Shoykhet, Jeff Ubois, Dan Schultz, Karl Fogel
