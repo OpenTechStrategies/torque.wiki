@@ -19,12 +19,157 @@ reverse chronological order, that is, newest on top.
   even edit-protect it.  It's centrally maintained.  It can include
   API documentation too, etc.
 
+## 2021-04-20 11:30am PT Jeff/Jim/Karl big-picture checkin.
+
+* Check in on Kellogg, LoneStar, Climate2030
+
+* Note our six big areas:
+
+  - Simplifying User Management and Improving User Support 
+  - Improving ETL Pipelines
+  - Improving Publishing Capabilities
+  - Improving User Experience, and Training and Decision Support Materials
+  - Automating Aspects of the Public Website Updating
+  - Defining a Common API for Grant Proposal Data
+
 ## 2021-04-02 3:30pm CT Dan/Karl Book Printing Check-In.
 
 TL;DR: dev env is basically done.  Now it's a matter of
 productionizing and solving the authn/authz issue (to make sure a
 person can't use the book-printing mechanism to get around access
 restrictions).
+
+## 2021-03-29 Jeff/Karl check-in.
+
+   (OTS internal ref: `ref:3b325652`.)
+
+* Migration to PostgreSQL: EOC yes; 100Change2017; 100Change2020; LLIIA2020
+
+* Pending Stage 2 pipeline stuff
+
+  In Dropbox, for LoneStar and Climate2030 Challenge, 5 docs each
+
+  (Dan took care of these afterwards.)
+
+* Incoming Kellogg competition
+
+  Will get invalid proposals list later; we don't have it yet.
+
+  We'll do it on current Torque, not on PostgreSQL/GV yet.
+
+* Overview of Jim's remit.
+  - Fixing the publishing chain: publishing custom collections
+  - ETL issues
+  - Users roles / perms
+  - Documentation / training
+  - Managing API use for Torque
+  - Donor technical handholding
+  - Partner Technical Collaboration Management
+  - LFC user reqs management
+
+* Discussed some bugs
+  - When printing using current book printer, get rid of the Edit box
+    next to each section title, and links aren't transmitted into the
+    PDF reliably.
+  - Status of custom export functionality that Dan worked on
+    Karl talked to Dan and Frank about this afterwards.
+  - TODO: Email Muhsin re a conversation about what Torque isn't
+    doing for him.  CC Jeff, and bring in Dan.
+
+## 2021-02-25 11am CT 
+   Vernon Smith, Regina Shoykhet, Jeff Ubois, Dan Schultz, Karl Fogel
+
+* Stage Two of EOC and 100Change2020 as a model for other Stage Twos.
+
+  "The format that came out of 100Change2020 is, at a high-level, the
+  format we're going use for future competitions."
+
+* Give clear guidance to those developing Stage Two materials.
+
+* Vernon says we actually do have control over the formats we receive.
+
+  We do get Microsoft Word files -- it doesn't always have to be PDF
+  that gets handed to OTS.  Having a preset form/format into which
+  social impact staff can input information manually is possible.
+
+* Dan: need to decide on fields.  It affects searching, GV, etc.
+
+  E.g., Some competitions may not have accessibility review, and
+  that's okay if so.  But when a competition *does* have accessibility
+  review, then let's make sure that we have standard field names for
+  the reviewer and each of the fields in the review.  
+
+  This would make Global View much more useful, among other things.
+
+* LLIIA2020, Climate2030, and LoneStar are coming.
+
+  LLIIA2020 is probably most urgent/active right now.
+
+* When will diligence documents for LLIIA2020 be available?
+
+  Vernon says the DEIA reports might already be in.  They're working
+  on the rest, should be done this week.
+
+* Vernon is okay with LFC copying data over into wiki format.
+
+* Regina: Not all process feedback is in yet -- e.g., from Board.
+
+* Are there any new types of diligence coming that weren't in 100Change2020?
+
+  If anything fewer, actually.  All that stuff that was internal to
+  MacFound for 100Change2020 won't be there for other competitions.
+
+* Prospectus PDF, appendices PDFs, budget 
+
+* RGML format as a standard?
+
+  See [RGML: a markup language for characterizing requirements generation
+  processes](https://www.researchgate.net/publication/4057414_RGML_a_markup_language_for_characterizing_requirements_generation_processes).
+  Not clear how widely used it is these days, though.
+  
+  (Note: we're **not** talking about "R Graphics Markup Language",
+  which apparently 
+  [also exists](https://stackoverflow.com/questions/9258664/r-plot-with-pdf-as-background).
+
+* Sidebar chat transcript.
+
+  - What worked didn’t, known unknowns, what decisions need to be made
+  - make decisions based on what’s the best UI - without needing to see it
+  - Tab titles, orders, PDF vs Text
+  - help us collect the data
+  - Shorten implementation checks
+  - cycles
+  - Less stressed out
+  - product will be better
+  - EoC & 100Change as models for stage 2
+  - Training video option
+  - Simplify the ingestion format / give directions to LFC about that
+  - <universal appreciation for hard work by all> <desire for a different experience>
+  - No manual media wiki tables
+  - define input format
+  - Some are given by third parties as PDF
+  - may not control that
+  - Is their capacity to have LFC staff
+  - or do we automate it (lots of work, not always possible)
+  - What is the sweet spot format, eg ArchieML
+  - Journos use it …
+  - Word vs ArchiveML (vs Markdown???)
+  - Don’t use bold for headers, use Header 1,2,3
+  - If data transformation format vs meant for human consumption
+  - We have control in what we receive from the DD pieces, can tell them whatever format we want
+  - we do get word files (not only pdf)
+  - Preset form for SI staff to input would be great
+  - getting docs since November
+  - Copy paste is acceptable if into structured pages
+  - Decide standard field (accessibility review, entire document) vs (highlight headline, content)
+  - Doc content, and reviewer as separate fields
+  - Document, Reviewer, one to three levels more?
+  - We have only two more Stage II wikis coming in the next quarter. Climate/Lonestar/LL
+  - How to edit / create sections / batch import documents
+  - Word for ingestion, headings use header 1,2,3; some content shits: how do we handle edits
+  - We do edits via the wiki page , not via new upload
+  - Map diligence fields by end of the week
+  - calendar invite:  biweekly 11 CT
 
 ## 2021-01-19 1pm CT Torque High-Level Direction Check-In.
 Regina, Jeff, Dan, Frank, Karl
