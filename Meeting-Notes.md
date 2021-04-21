@@ -21,9 +21,15 @@ reverse chronological order, that is, newest on top.
 
 ## 2021-04-20 11:30am PT Jeff/Jim/Karl big-picture checkin.
 
-* Check in on Kellogg, LoneStar, Climate2030
+* Check in on Kellogg
 
-* Note our six big areas:
+* Problem of funder org duplicates in "Other funders TOC"
+
+* Dan doing LoneStar, Climate2030 updates today
+
+* TODO: Karl to send note to Vernon (internal ref ref:72c0fbdc)
+
+* Went over our six big areas:
 
   - Simplifying User Management and Improving User Support 
   - Improving ETL Pipelines
@@ -31,6 +37,8 @@ reverse chronological order, that is, newest on top.
   - Improving User Experience, and Training and Decision Support Materials
   - Automating Aspects of the Public Website Updating
   - Defining a Common API for Grant Proposal Data
+
+* See also internal ref ref:72c0fbdc for some more notes.
 
 ## 2021-04-02 3:30pm CT Dan/Karl Book Printing Check-In.
 
