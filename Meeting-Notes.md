@@ -3,21 +3,98 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
-## NEXT MEETING WITH LFC
+## 2021-04-27 2pm CT Vernon/Emma/Karl feature needs checkin.
 
-* Making documentation findable.
+Competitions vary quite a bit.  Some donors use the wiki a lot, others
+don't (in one case, the donor doesn't really use computers -- although
+the support staff does -- and everything gets printed for the donor).
 
-  Things like the logout link need to be documented where users can
-  find them.  There's probably a lot in [torque-sites/DESIGN.md](https://github.com/OpenTechStrategies/torque-sites/blob/main/DESIGN.md)
-  that could be moved into a "real" documentation place.  Some of this
-  stuff should go into or be referenced from the "How To Use This
-  Wiki" page.  
+Vernon and Emma's period of greatest interaction with Torque is during
+process of choosing semi-finalists, making sure LFC has analyses ready
+to go: all the thoughts from LFC, from Bridgespan, and from outside
+advisors.
 
-  Idea of two help pages: one authored by LFC and is
-  competition-specific, and the other (pointed to from the first) is
-  general Torque usage documentation.  LFC doesn't edit that, maybe we
-  even edit-protect it.  It's centrally maintained.  It can include
-  API documentation too, etc.
+* Semifinalist proposal updates involves too much copying and pasting.
+
+  Vernon: Once a competition has settled on the top 15-20 or so
+  proposals, the team (LFC, Bridgespan, et al) write up a memo for
+  each proposal, including a summary, the judges' scores, etc.  They
+  write it up in Microsoft Word (easiest to do it that way, though
+  it's still a serialized process with Dropbox as the coordination
+  point), and then once those docs are done they have to copy and
+  paste into the wiki.  
+
+  All that copying and pasting is time-consuming -- not difficult,
+  just time-consuming.  If we could automate that ingestion, that
+  would save a lot of time.
+
+  Vernon says the move toward more uploading of PDFs, instead of
+  editing wiki text, has been a lifesaver.
+
+* Preparing the Top-N summary page is also time-consuming.
+
+  Emma: another time-intensive thing is preparing the "Top 15" (or
+  "Top N", whatever) summary page, with LFC recommendations, various
+  summary columns, etc, for the donor to use.
+
+  Her sources for this page are basically the same data that we upload
+  to create each finalist page.  She's just having to selectively
+  copy-and-paste to create the summary page.  (Well, we'd need to get
+  the rank data, and the wildcard selections, which aren't currently
+  in the semi-finalist proposal data that we get.  But that
+  information wouldn't be hard to obtain.)
+
+  Vernon has been using an online table generator sometimes.  Says
+  there will be a table for every competition, so couldn't this be
+  part of the wiki template?  Emma agrees a table spitter-outer would
+  be good.
+
+* Fix the video link in PDFs generated from proposals.
+
+  Emma: make the embedded video links be clickable in the generated
+  PDF.  Right now when you print a proposal to PDF (whether via
+  single-proposal-page printing or via book printing), it doesn't
+  hyperlink the video link.  That is: it *is* printing the YouTube
+  link, but it's just not a clickable link in the PDF.  Right now she
+  has to manually go through and fix it with a PDF editor.
+
+* Quicker way to create Lists and Collections pages.
+
+  Emma wants a quicker way to create Lists and Collections pages.  She
+  recently had to make like 15 different such pages, and had to do
+  each one manually.  She's planning to learn some editing macro
+  tricks from Jeff, which may make this process a lot easier, so she
+  recommends keeping this feature as a low priority for now.  We
+  should check in occasionally about it, though, since it wouldn't be
+  all that hard to make some kind of form that takes a list of
+  proposals (by title, review number, or both) and generates the
+  appropriate Lists and Collections page from it.
+
+* Usage or non-usage of voting/scoring features.
+
+  These features have, somewhat surprisingly, not turned out to be all
+  that often used in Torque.  That's okay, but Karl wanted to better
+  understand why, so we discussed it a bit.
+
+  For the everything->semifinalist step, a lot of the process happens
+  over Zoom.  Voting and scoring are pretty ad hoc.  It's not a very
+  formal process, so there's no clear way to for Torque to support it.
+  (Vernon says check with Muhsin and Jenna about this, though; he
+  thinks they might have some more insights.)
+
+  And in the semifinalist->finalist step, a lot of the decisions take
+  place behind closed doors among the donor's staff.
+
+* Sidebar Comments feature needs better privacy boundaries.
+
+  Cecilia does add comments to proposals, but with the expectation
+  that those comments will be seen by the Board (and possibly by the
+  donor and the donor's staff?).
+
+  But for staff, comments would need clear access boundaries: in
+  practice, people are only going to put their thoughts into comments
+  if they have some control and predictability around who's going to
+  see those comments.
 
 ## 2021-04-20 11:30am PT Jeff/Jim/Karl big-picture checkin.
 
