@@ -151,8 +151,9 @@ advisors.
     list to incorporate into the ETL pipeline.  So now a dev env wiki
     could differ from prod wiki, despite using same code.
 
-    TODO: Karl to file issue about Funders TOC and edits and
-    regeneration.
+    Karl to file issue about Funders TOC and edits and
+    regeneration.  (See [conversation](https://chat.opentechstrategies.com/#narrow/stream/45-Lever-for.20Change/topic/Global.20View/near/110404)
+    about it.)
 
   - MediaWiki update and CSV exports
   
