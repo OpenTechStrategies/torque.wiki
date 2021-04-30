@@ -96,6 +96,68 @@ advisors.
   if they have some control and predictability around who's going to
   see those comments.
 
+## 2021-04-21 Frank/Dan/Karl checkin.
+
+* Dan has 2 main buckets right now:
+
+  - Book Printing
+
+    Has a fairly big PR that redoes how PDF logic is organized.  That
+    just gets handed a list of URLs, logs in, and generates a PDF with
+    a TOC etc.  Things remaining:
+
+      + Implementing the needed authentication on the MediaWiki side.
+
+      + The PDFs are still ugly, apparently due to CSS issues.  (Frank
+        points out that the only reason any fixed-width is there is so
+        that things would look good when people hit Ctrl-p; said Dan
+        should do whatever he needs to do.)
+
+      + Some hidden tech debt in shortcuts taken to get a working demo
+        (e.g., hardcoded title coming from the MediaWiki side).
+
+      + FOSS stretch goal: publish this in the MediaWiki plugin
+        system.  (And what about Wikipedia then using it?)
+
+    Estimated mid next-week for stuff visible to LFC.
+
+  - Competition-level ad hoc debt
+
+    Fixing some DRY violations while cleaning up some old commits for
+    other reasons.
+
+    LoneStar and Climate2030 had some attachments added, and LFC wants
+    them in a tab instead of on the proposal page.
+
+* Frank has the following:
+
+  - Global View / PostgreSQL
+
+    5 competitions are on PostgreSQL in production: EO2020, LLIIA2020,
+    2017, 2020, RacialEquity2030.
+
+    Meanwhile, these are *not* on PostgreSQL: Climate2030, LoneStar,
+    ECW, DemoView.  (We laughed when we saw that last one; frank will
+    pull DemoView over to PostgreSQL.)
+
+    He'll deploy Global View today, and then the five on PostgreSQL
+    will be on Global View!
+
+    URLs to same proposal will be different between original
+    competition and GV, for authz reasons.
+
+    Re the Funders TOC in RacialEquity2030: This is the first time the
+    ETL process asks a running wiki for something -- namely, an edits
+    list to incorporate into the ETL pipeline.  So now a dev env wiki
+    could differ from prod wiki, despite using same code.
+
+    TODO: Karl to file issue about Funders TOC and edits and
+    regeneration.
+
+  - MediaWiki update and CSV exports
+  
+  - API improvements
+
 ## 2021-04-20 11:30am PT Jeff/Jim/Karl big-picture checkin.
 
 * Check in on Kellogg
