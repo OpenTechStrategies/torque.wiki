@@ -3,6 +3,59 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## 2021-05-06 Vernon/Jeff/Jim/Dan/Frank/Karl regular meeting.
+
+* ETL
+
+  We discussed various improvements to workflow.  Right after the
+  meeting, we
+  [wrote up a proposal](https://docs.google.com/document/d/1mpUxsQtYOjPZM3XjQ5pvy2PriEw0kMtmkTdXlnJqEXU/edit),
+  which LFC is nowreviewing.
+
+  Some recently-requested Climate2030 updates are not up yet.  Dan
+  looked into it after the meeting and fixed it.
+
+* Printing
+
+  Internal demo coming tomorrow.  LFC demo in first half of next week.
+
+  We need to choose which competition to deploy it to.
+
+* Global View
+
+  LFC continues to get requests like "all the climate proposals
+  (across all competitions) in Texas".
+
+  Would be great to start building out custom lists for GV.  What if
+  one could select in search results to generate a custom list, and
+  then do something to that list: print it as a book, or make a new
+  custom-list page, etc?
+
+  Jeff named three things that will be key in GV:
+
+    - API
+    - Multi-competition orgs analysis
+    - Printing
+
+  Jim asked: what about presenting filters (SDG areas, etc)?  I.e.,
+  Faceted search.
+
+  A way to mark competitions as completed, so that completedness state
+  is apparent in GV search results.
+
+  The Kellogg Funders TOC is very exciting, Jeff said.
+
+* Jim is getting user accounts simplified
+
+  Has been looking at historical login data that Frank sent from the
+  logs, is analyzing it, then will run the results by Jeff who will
+  then (probably) say which accounts can now be disabled.
+
+  Jim will then look at simplifying Okta groups / MW groups.
+
+  Will will do first pass at column standardization, then Jim will
+  pick it up from Will.
+
 ## 2021-04-27 2pm CT Vernon/Emma/Karl feature needs checkin.
 
 Competitions vary quite a bit.  Some donors use the wiki a lot, others
