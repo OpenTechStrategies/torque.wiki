@@ -3,6 +3,41 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## 2021-05-12 Frank/Dan/Will/Karl weekly check-in.
+
+* Printing
+
+About one day of work left till demo!  Dan will ping Karl when ready.
+Will opened a PR for outfile support, as promised.
+
+* MediaWiki upgrade
+
+Deployment to demo server coming soon.
+
+* Updating the API
+
+Making new URL routes, and addressing everything in
+[https://github.com/opentechstrategies/torque-sites/issues/84]() that
+we plan to address.
+
+* Global View
+
+Frank will solve the odd newline problems we found yesterday.
+
+Column unification still needed.  Karl to talk with Will about whether
+Will or Frank will do this.
+
+Upgrading API leads to getting API users to use GV instead of using
+individual competition wikis.
+
+Karl to propose geographic views to Jeff and come back with a list of
+a few views to do first.
+
+* New process for updates
+
+All looks good.  Karl needs to put the docs in the right place and
+update pointers (e.g., from Google Docs).
+
 ## 2021-05-06 Vernon/Jeff/Jim/Dan/Frank/Karl regular meeting.
 
 * ETL
