@@ -35,8 +35,9 @@ a few views to do first.
 
 * New process for updates
 
-All looks good.  Karl needs to put the docs in the right place and
-update pointers (e.g., from Google Docs).
+All looks good.  Karl needs to put
+[the docs](https://docs.google.com/document/d/1mpUxsQtYOjPZM3XjQ5pvy2PriEw0kMtmkTdXlnJqEXU/edit) 
+in the right place and update pointers (e.g., from Google Docs).
 
 ## 2021-05-06 Vernon/Jeff/Jim/Dan/Frank/Karl regular meeting.
 
