@@ -3,6 +3,15 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## 2021-05-17 Frank/Dan/Will/Karl weekly check-in.
+
+* QA process after updates
+
+  E.g., is there a way we could have caught the 
+  [Kellogg/RE2020 issues](https://chat.opentechstrategies.com/#narrow/stream/45-Lever-for.20Change/topic/Kellogg/near/113628) 
+  [ECW issues](https://chat.opentechstrategies.com/#narrow/stream/45-Lever-for.20Change/topic/ECW/near/113760)
+  Jeff mentioned?
+
 ## 2021-05-12 Frank/Dan/Will/Karl weekly check-in.
 
 * Printing
