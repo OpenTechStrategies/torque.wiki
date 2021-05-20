@@ -12,6 +12,25 @@ reverse chronological order, that is, newest on top.
   [ECW issues](https://chat.opentechstrategies.com/#narrow/stream/45-Lever-for.20Change/topic/ECW/near/113760)
   Jeff mentioned?
 
+
+* Friday request
+	* Totally doable.
+	* Plan is to say, we would like it by 3:00 PM EST to have complete by 5:00 PM EST
+	* If it comes in after, we can update but it will be later in the night.
+
+* NOTE FOR LATER: We need to talk about finalists and the long term impact of the current process.
+
+* Future Processes
+	* We aren't giving up the dream, but we need to help LFC carry it into their relationships / planning in future.
+	* Karl can't be the one in charge of determining how to handle emergencies!
+	* Dan + Frank will collaborate on whether we can handle ad hoc requests.
+
+* Books
+	* CSS tweaks finished;  pushing live today
+
+* Global View
+	* In good shape (we had to end quickly so not much more detail)
+
 ## 2021-05-12 Frank/Dan/Will/Karl weekly check-in.
 
 * Printing
