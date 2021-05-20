@@ -3,7 +3,7 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
-## 2021-05-17 Frank/Dan/Will/Karl weekly check-in.
+## 2021-05-24 Frank/Dan/Karl weekly check-in.
 
 * QA process after updates
 
@@ -12,6 +12,7 @@ reverse chronological order, that is, newest on top.
   [ECW issues](https://chat.opentechstrategies.com/#narrow/stream/45-Lever-for.20Change/topic/ECW/near/113760)
   Jeff mentioned?
 
+## 2021-05-16 Frank/Dan/Karl weekly check-in.  (Had check-in a day early this week.)
 
 * Friday request
 	* Totally doable.
