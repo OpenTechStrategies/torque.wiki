@@ -12,6 +12,130 @@ reverse chronological order, that is, newest on top.
   [ECW issues](https://chat.opentechstrategies.com/#narrow/stream/45-Lever-for.20Change/topic/ECW/near/113760)
   Jeff mentioned?
 
+## 2021-05-20 Jeff/Jim/Dan/Frank/Karl regular meeting.
+
+* Book Printing group tire-kicking
+
+  These notes are based partly on [Dan's
+  notes](https://chat.opentechstrategies.com/#narrow/stream/45-Lever-for.20Change/topic/Book.20Printing/near/114610):
+
+  - SimpleBook Notes:
+
+    + Adding chapters causes errors.
+    + Change "X pages" to "X articles".
+    + Title / Subtitle / paper size should be supported.
+      Paper size should default to "US Letter".
+    + Add "add this page to book" from search results (esp. in Global View!)
+      See below about "TOC-like situations" for more on this.
+    + Should articles be right justified or left justified?
+    + Do we want to have the chapter title pages?
+    + Cambria (Serif) + Calibre (Sans Serif).
+      Jeff to send us the style guide (he did so right after the meeting).
+    + Jeff got a server error at one point.  We need to be able to reproduce.
+
+  - Ideas:
+
+    + Saving books / have a collection of books.
+      (Maybe even: copy a book and then edit the copy.)
+    + PDF Embeds in the book.
+    + Footer on each page showing application title / org.
+    + Selecting/selecting from TOC-like situations.
+      Note that the UI here could probably apply to search results --
+      that is, maybe we can treat search results like a kind of TOC.
+      (Tooltips are a bad way to add articles to books.  Tooltips are
+      also broken right now, as it happens, in that titles with colons
+      break the hover-to-add interface, but since we don't want that
+      interface anyway we shouldn't spend time fixing it.)
+    + We generally want more ways to add items!
+    + Dan will deploy it to all the other competitions now.
+    + OTS will write a little description of what's going on / why it matters.
+      (TODO: This is on Karl's plate; send to Jim and Jeff for review.
+      Emphasize how this will pair nicely with Global View and with
+      Page Templates.)
+    + Announcing within LFC: next week (or later).
+
+  - Gathering more feedback / pending UI decisions:
+
+    + TODO: Karl to run samples by Vernon et al for full-justification
+      vs left-justification question.
+
+    + View templates: not really reflecting reality right now; need to
+      rethink.  LFC wants a "Proposal Summary" template, for obvious
+      reasons (for one thing that'd be great for printing summary-only
+      books!).  Unrelatedly, on non-primary tabs (e.g., "Evaluations"
+      or "LFC Analysis" tabs), the View Template menu in the left side
+      panel will still say "Full" even though that's being overridden
+      by a different template in the tdcrender tag.  So for one thing,
+      we should only be showing the View Template choice on pages
+      where that choice is actually meaningful.  But fixing that may
+      come out in the wash as part of a larger choice-of-View-Template
+      redesign.
+
+      TODO: Dan will file a ticket on this.  Frank suggests
+      referencing [issue
+      #19](https://github.com/opentechstrategies/torque/issues/19)
+      when doing so.
+
+* Data Uploads new process.
+
+  We all know how the world works.  We are grown-ups.  We eat what is
+  put in front of us.  What's the Latin phrase for "'Nuff said"?
+
+* Kellogg evaluation panels are under way now
+
+  Thus, maybe ~3 weeks till we get the evaluation data.
+
+* Global View
+
+  Jeff has some additional TOCs he'll want to develop for Global View;
+  he'll let OTS know.  We also discussed fleshing out GV content to
+  make that wiki look a bit more like the per-competition wikis.
+
+* Upgrade of MediaWiki
+
+  We will beta-test this upgrade on
+  [wiki.opentechstrategies.com](https://wiki.opentechstrategies.com/),
+  then do it on production.  Frank has done the hard parts of the
+  upgrade already; we're just down to testing now.
+
+  When we upgrade, we'll have CSV exports of in-page tables "for
+  free", because that plugin is already there and enabled, it's just
+  been waiting for the MediaWiki upgrade.
+
+* API
+
+  - Two things we will keep separate:
+
+    + Improvements to the API itself.  These are coming soon and are
+      relatively easy.
+
+    + The larger project of column unification.  This will be one big
+      chunk of work at the beginning, but then it will also be a
+      low-level background task running all the time forever.  It
+      should be thought of separately from the API improvements,
+      although of course it affects API usage in practice.
+
+  - API authentication
+
+    We won't use Okta for API authn, because 2FA is painful in batch
+    jobs.  Instead, you log in via Okta first, and then set your
+    *local* password.  Use the Okta password for web-browser access,
+    and local password for API usage.  
+
+    DECISION: Despite the clunkiness, we agreed that this is how we
+    will do it for now.  We can add a nicer UI, with things that look
+    like normal API authn tokens, later if we want to.
+
+    TODO: In the meantime, Frank will switch API local authn account
+    passwords to strings that look like API tokens, so at least we're
+    getting the aesthetics right. :-)
+
+* Jim reported on consolidation of user accounts.
+
+  We had ~315 accounts.  Within the next week or so we should be able
+  to get down to ~150, by removing duplicates, local-only accounts
+  (which will now be converted to Okta), etc.
+
 ## 2021-05-16 Frank/Dan/Karl weekly check-in.  (Had check-in a day early this week.)
 
 * Friday request
