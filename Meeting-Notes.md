@@ -3,7 +3,7 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
-## 2021-06-02 Jeff/Regina/Jim/Frank/Dan/Karl alt-weekly check-in.
+## 2021-06-02 Jeff/Regina/Jim/Frank/Karl alt-weekly check-in.
 
 * **MediaWiki upgrade**: Per Frank, this will happen on Saturday (June 5).
 
