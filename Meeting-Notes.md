@@ -3,36 +3,112 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
-## 2021-06-02 Jeff/Regina/Jim/Frank/Dan/Karl alt-weekly check-in.
+EtherPad
+
+## 2021-06-02 Jeff/Vernon/Regina/Jim/Frank/Dan/Karl alt-weekly check-in.
 
 * MediaWiki upgrade
 
-* Printing
+  Planning to deploy Saturday.
 
 * Kellogg
 
+  Jeff and Vernon gave their reviewers a short demo.  They'll have a
+  lot of people (20-25) pounding on the wiki very soon.  They're not
+  restricting the reviewers -- every reviewer will see every proposal.
+  Competition closes around June 8th, so reviewers will start soon.
+
+  Our expectation is that commenting, search, and lists/groupings of
+  proposals will be important to them.  Sharing feedback among each
+  other will be important.  Some way of narrowing down the sets of
+  proposals will be needed.
+
+  Dalberg folks (company similar to Bridgespan) are already in there.
+
+  TODO: Aesthetic makeover would help.
+    - "printing" and "book printing" both exist.  issue #131 in torque-sites
+    - "edit" button is in odd places if logged in as "LFC Staff"
+    - HTML breaks (line spacing between paragraphs) inconsistent
+      but that's up to proposal writer
+    - TODO: Frank to remove edit buttons
+
+  Funder table is a big win, but the dups.
+
 * ETL workflow, upcoming schedule
 
-  - June 8: Racial Equity closes
-  - June 10: Ranking
-  - June 18: Data delivery
+  Overall, working great.  Needs to live in an official documentation place.
+
+    - Equality Can’t Wait 
+      + June 7 (Monday): Donor Due Diligence and Technical Expert Reviews due to LfC
+      + June 8 (Tuesday): Data uploaded by OTS
+
+    - Racial Equity
+      + June 8 (Tuesday): Competition closes 
+      + June 10 (Thursday): Ranking
+      + June 18 (Friday): Data delivery
+
+  Vernon will check internally re ECW schedule.
+
+* Printing
+
+  What SimpleBook can create right now and what LFC is currently
+  (manually) producing are still pretty far apart.  
+
+  Part of the solution is to improve SimpleBook to get closer to LFC
+  brand standards.
+
+  But to produce the much more polished products that LFC wants to
+  give to donors, Lorna really needs to be able to quickly download
+  CSVs from tables with the information LFC needs so they can paste
+  that into a document that is being produced by LFC.  So use the API
+  to extract a selection of fields from a selection of proposals.
+
+  Need some way of identifying which proposals made it to being a
+  candidate for finalist, and of identifying those that made it all
+  the way to finalist.
 
 * Table (CSV) downloads
 
+  See above
+  Deployed along with MediaWiki upgrade on Saturday.
+
 * Global View table of contents
 
-  - Annual Budget
-  - Funder
-  - Geography
-  - Highly Ranked
-  - Subject
-  - Judge Score?
+  Adjectives in parentheses are Frank's effort estimates:
+
+  - Annual Budget  (easy)
+  - Funder  (hard, because more standardization needed)
+  - Geography  (easy, if based on org location (Candid's geonames))
+  - Highly Ranked  (easy)
+  - Subject  (difficult, similarly to funder)
+  - SDG  (easy, if just include competitions that have it)
+  - Judge Score?  (easy; group like 95-100, 90-95, 85-90, etc etc)
+
+  Note that Ideo, Candid, Giving Tuesday, XforI all have ML SDG
+  classifiers.
 
 * Competition column comparison
 
+  Jim found over 400 columns (!) across all competitions except
+  100Change2017.
+
+  Jim and Karl to look at his spreadsheet tomorrow in person.
+
+  Need better understanding of different levels of analysis in judging
+  -- that really seems to differ from competition to competition.
+
 * User accounts
 
+  Jim's making progress on this.  Has drafted correspondence to Global
+  Services Desk to remove a bunch of Okta apps from accounts that
+  don't need it anymore.  Following that will look at some of the more
+  specialized users, coordinating with Muhsin et al.
+
+* API
+
 * Help docs
+
+  Jim and Karl will talk about docs tomorrow too.
 
 * Initial geographic views.
 
