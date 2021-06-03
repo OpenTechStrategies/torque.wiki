@@ -32,6 +32,8 @@ reverse chronological order, that is, newest on top.
 
 * User accounts
 
+* Help docs
+
 * Initial geographic views.
 
 ## 2021-05-24 Frank/Dan/Karl weekly check-in.
