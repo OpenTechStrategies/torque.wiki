@@ -3,6 +3,37 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## 2021-06-02 Jeff/Jim/Frank/Dan/Karl alt-weekly check-in.
+
+* MediaWiki upgrade
+
+* Printing
+
+* Kellogg
+
+* ETL workflow, upcoming schedule
+
+  - June 8: Racial Equity closes
+  - June 10: Ranking
+  - June 18: Data delivery
+
+* Table (CSV) downloads
+
+* Global View table of contents
+
+  - Annual Budget
+  - Funder
+  - Geography
+  - Highly Ranked
+  - Subject
+  - Judge Score?
+
+* Competition column comparison
+
+* User accounts
+
+* Initial geographic views.
+
 ## 2021-05-24 Frank/Dan/Karl weekly check-in.
 
 * QA process after updates
