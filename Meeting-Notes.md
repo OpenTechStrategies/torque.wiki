@@ -5,36 +5,40 @@ reverse chronological order, that is, newest on top.
 
 ## 2021-06-02 Jeff/Regina/Jim/Frank/Dan/Karl alt-weekly check-in.
 
-* MediaWiki upgrade
+* **MediaWiki upgrade**: Per Frank, this will happen on Saturday (June 5).
 
-* Printing
+* **Kellogg**: Jeff expects 20-25 new users (Kellogg + Dahlberg). All reviewers will have access to all competitions. There will be an 18-person selection committee. 'Search' will be important as well as lists that group similar competitions for easy comparison.
 
-* Kellogg
+* **ETL workflow, upcoming schedule**: Jeff and Vernon to keep OTS apprised of any deadlines changes that may affect ETL schedule.
 
-* ETL workflow, upcoming schedule
+    * Equality Can’t Wait 
+        - June 7 (Monday): Donor Due Diligence and Technical Expert Reviews due to LfC
+        - June 8 (Tuesday): Data uploaded by OTS
+    * Racial Equity
+        - June 8 (Tuesday): Competition closes 
+        - June 10 (Thursday): Ranking
+        - June 18 (Friday): Data delivery
 
-  - June 8: Racial Equity closes
-  - June 10: Ranking
-  - June 18: Data delivery
+* **Printing**: Jim will provide OTS with an LfC-branded sample book.
 
-* Table (CSV) downloads
+* **Table (CSV) downloads**: This effort will wait until after column regularization, however, Jim will get output specifications from Lauren Stadler when she returned from PTO (June 7).
 
-* Global View table of contents
+* **Global View table of contents**:
 
-  - Annual Budget
-  - Funder
-  - Geography
-  - Highly Ranked
-  - Subject
-  - Judge Score?
+  - Annual Budget: Easy but requires regularization across 9 'buckets'
+  - Funder Source: Data currently too inconsistent for this to be useful
+  - Geography: Will be bucketed by applicant location
+  - Highly Ranked: Easy
+  - Subject: Again, data currently too inconsistent for this to be useful
+  - Judge Score? Will be bucketed by fives: 100-95, 95-90, 90-85, etc.
 
-* Competition column comparison
+* **Competition column comparison**: Jim to identify initial columns (+/- 100) to be regularized.
 
-* User accounts
+* **User accounts**: Unneeded local accounts will be blocked after the MediaWiki upgrade occurs. GSD asked to remove apps from unused Okta accounts. Goal is to get to +/- 150 users (from 315) by the end of next week (June 11).
 
-* Help docs
+* **Help docs**: Karl and Jim to meet to identify best location for user-facing Help docs.
 
-* Initial geographic views.
+* **Initial geographic views**
 
 ## 2021-05-24 Frank/Dan/Karl weekly check-in.
 
