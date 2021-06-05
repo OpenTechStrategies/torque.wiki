@@ -7,7 +7,7 @@ reverse chronological order, that is, newest on top.
 
 * **MediaWiki upgrade**: Per Frank, this will happen on Saturday (June 5).
 
-* **Kellogg**: Jeff expects 20-25 new users (Kellogg + Dahlberg). All reviewers will have access to all competitions. There will be an 18-person selection committee. 'Search' will be important as well as lists that group similar competitions for easy comparison.
+* **Kellogg**: Jeff expects 20-25 new users (Kellogg + Dalberg). All reviewers will have access to all competitions. There will be an 18-person selection committee. 'Search' will be important as well as lists that group similar competitions for easy comparison.
 
 * **ETL workflow, upcoming schedule**: Jeff and Vernon to keep OTS apprised of any deadlines changes that may affect ETL schedule.
 
