@@ -3,7 +3,45 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
-## 2021-06-02 Jeff/Regina/Jim/Frank/Karl alt-weekly check-in.
+## 2021-06-09 Frank/Dan/Karl internal check-in.
+
+* MediaWiki upgrade
+
+  Only 100Change2017 and LLIIA2020 are upgraded so far.  Doing the
+  others is next up on Frank's list.
+
+  All wikis (not Torques, just wikis) are on MySQL right now, except
+  for 100Change2017 which is on PG (because set up by Karl not Frank).
+
+  DECISION: We should not change the MySQL wikis to PG right now.  We
+  should wait until the inevitable day comes when MW switches over to
+  PG as the default recommended DB for MW, because at that point
+  they'll probably provide good switchover scripts too, and we can
+  just use those.
+
+  Note that while MySQL->MySQL upgrade of MW works fine, PG->PG
+  upgrade of MW error gets DB error with weird user permissions
+  issues, though the error seems to have no effect on the wiki.
+
+  Frank will investigate why the new visual editor that ships with
+  MediaWiki 1.35 doesn't seem to actually work.
+
+* Next up Frank will do Global View TOCs (ref:d6289030)
+
+* After that Frank will deploy the new docs wiki.
+
+* API
+
+  Frank waiting for Dan to review [Torque PR
+  #50](https://github.com/OpenTechStrategies/torque/pull/50).
+
+* Book Printing / SimpleBook
+
+  In the "article" vs "page" vs whatever term, Frank reminds us that
+  the needs of general SimpleBook users are probably different from
+  what we need in LFC Torque.
+
+## 2021-06-02 Jeff/Regina/Vernon/Jim/Frank/Karl alt-weekly check-in.
 
 * **MediaWiki upgrade**: Per Frank, this will happen on Saturday (June 5).
 
@@ -23,7 +61,7 @@ reverse chronological order, that is, newest on top.
 
 * **Table (CSV) downloads**: This effort will wait until after column regularization, however, Jim will get output specifications from Lauren Stadler when she returned from PTO (June 7).
 
-* **Global View table of contents**:
+* **Global View table of contents**  [ref:d6289030]
 
   - Annual Budget: Easy but requires regularization across 9 'buckets'
   - Funder Source: Data currently too inconsistent for this to be useful
