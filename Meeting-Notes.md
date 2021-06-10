@@ -3,7 +3,13 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
-## 2021-06-09 Frank/Dan/Karl internal check-in.
+## 2021/06/09-10 Frank/Dan/Karl internal check-in (held over two days)
+
+* Book Printing
+
+  SimpleBook is live on all the competitions, and v1 (with the
+  terminology and eliminate-Chapter-option fixes) will be pushed
+  today.
 
 * MediaWiki upgrade
 
