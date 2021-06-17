@@ -3,6 +3,45 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## 2021-06-17 Dan/Frank/Karl internal check-in.
+
+This preceded today's
+[checkin meeting with LFC](https://pad.opentechstrategies.com/p/LfC-OTS_Check-in_Meeting_(6-17-21)).
+See also the
+[LFC Torque Feature Requests and Roadmap](https://docs.google.com/document/d/1WmWvBj05P0nUyJuDb8CpCTP0Bwc5AinVWpyq-rNeAzk/edit)
+document.
+
+* Visual Editor is working
+
+* API / Geo
+
+  - Isabel's main task is converting textual locations to lat/longs.
+
+  - Some Git tutoring (yay).
+
+  - Work happening in
+    [lfc-analysis](https://github.com/opentechstrategies/lfc-analysis)
+    repository.
+
+  - Tentative deadline for delivering: end of next week.
+
+* Global View
+
+  - Deployed, including initial TOCs.  Reviewed roadmap doc.
+
+* Book Printing
+
+  - It's working!
+  - Stylation is next up.
+  - Dan will removing the item from the left-hand pane.
+
+* CSV downloads
+  - Right click on any table that has the "bs-exportable" class set.
+  - But you just have to know this; there's no visible control.
+  - More-general CSV downloads not implemented yet.
+
+* EIN report now on Jim's plate.
+
 ## 2021/06/09-10 Frank/Dan/Karl internal check-in (held over two days)
 
 * Book Printing
