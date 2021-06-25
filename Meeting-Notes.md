@@ -3,6 +3,61 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## 2021-06-25 Dan/Frank/Karl internal check-in.
+
+* Book printing
+
+  TL;DR: Printing v1 is done!  Now we're adding LFC-like styling.
+
+  Dan just deployed the latest SimpleBook: it uses the new
+  terminology, has titles and subtitles working, etc.  Next up: style
+  changes as per Jim.  Dan is starting to make changes to the CSS for
+  that.  Note that the CSS is unified for all printing now.
+
+  DECISION: MediaWiki's internal revision system *is* version control.
+  Dan agrees with this proposition wholeheartedly, and in fact wonders
+  why anyone ever uses any other kind of version control, such as this
+  new "Git" thing he hears everyone talking about and which he intends
+  to check out some time soon.
+
+* API / Geo
+
+  Isabel is now [generating maps from Torque data](https://chat.opentechstrategies.com/#narrow/stream/45-Lever-for.20Change/topic/Maps/near/119030).
+
+  Dan got some good geo-related questions from Jeff et al.  Will start
+  with those, and put results into GV wiki.  Will start moving toward
+  dynamic displays instead of static results, but we expect that at
+  least the next few things will still be static results of course.
+
+* Column unification, data rearchitecting, and filtered/faceted search.
+
+  Next step for Frank (after returning from vacation in mid-July):
+  change Torque to stop using spreadsheets for ETL, and instead upload
+  structured data (JSON).  First win: geolocation data.  Long-term
+  ambition of a more general rearchitecture toward all structured
+  data.
+
+  Search filtering / faceted search very much depend on having
+  structured data in Torque.  We can make some progress just by doing
+  the geolocation data, but in general the more different kinds of
+  filtering LFC wants to do, the more important this overall data
+  rearchitecting becomes.
+
+* Speed and response time.
+
+  A number of issues, many of which are listed in Feature Requests and
+  Roadmap doc.  We're going to need to talk to LFC about whether
+  filtering is more important to tackle first, or speed issues; right
+  now our guess is filtering, based on conversations with Jeff and
+  Jim.
+
+* Data regularization
+
+  Will cause more pain as in-app filtering gets closer to being like
+  API usage.  Therefore, we have no immediate action item here --
+  reality is not going to let us forget about this one, and it will
+  tell us what to do first.
+
 ## 2021-06-17 Dan/Frank/Karl internal check-in.
 
 This preceded today's
