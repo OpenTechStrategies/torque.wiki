@@ -3,6 +3,31 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## 2021-07-08 Isabel/Dan/Karl internal check-in.
+
+* Geo / Maps
+
+  Isabel, Dan, Jim have settled on 10 initial maps.  They are already
+  under way.  First drafts are done; they look great and can even zoom.
+
+* Book Printing
+
+  Typography is up on LLIIA2020.  We still have a list of things to be
+  delivered at the end of the month.  
+
+* Visual editing vs source editing ("edit" vs "edit source")
+
+  Karl noticed the weirdness; Dan [filed issue #134](https://github.com/OpenTechStrategies/torque-sites/issues/134).
+
+* Fixing the empty-bullet-points-when-printing problem.
+
+  Dan's creating an issue and then fixing this in each competition's
+  template.
+
+* Global View speed
+
+  Dan will be looking into PG queries.
+
 ## 2021-06-25 Dan/Frank/Karl internal check-in.
 
 * Book printing
