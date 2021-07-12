@@ -3,6 +3,14 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## 2021-07-12 Dan/Karl internal check-in.
+
+User login problem is almost certainly because of a new PickSome bug,
+in which once you start using PickSome suddenly you can't log in
+anymore.  Dan is fixing this right now.  PickSome is enabled on just
+100Change2020, Climate2030, RacialEquity2020 (and the last one was the
+one where a user encountered the bug).
+
 ## 2021-07-08 Isabel/Dan/Karl internal check-in.
 
 * Geo / Maps
