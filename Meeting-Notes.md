@@ -3,6 +3,48 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+## 2021-07-15 Jeff/Regina/Jim/Frank/Karl fortnightly check-in.
+
+See https://pad.opentechstrategies.com/p/LfC-OTS_Check-in_Meeting_(7-15-21)
+
+## 2021-07-15 Frank/Dan/Isabel/Karl internal check-in.
+
+* Styles lookin' good on LLIIA2020
+
+  Other competitions to follow, once styles are ready.
+
+* Printing
+
+  Dan needs to remove TOC from single-page.  And needs to add logo to
+  front page in a more generic way, not current hardcoded way.
+
+* Dan has filed an issue for the two edit buttons problme.
+
+* Dan will be out for two weeks starting July 26.
+
+* GV performance: caching should improve things
+
+  There will be some long-term cache invalidation work needed, but we
+  can get response times to be okay for August 4th.
+
+  Search pagination is not hard, and testing shows it will work
+
+  TOC caching is also straightforward; just means we'll have blobs of
+  HTML in our DB.
+
+  Estimate: mid next week for basics of above.
+
+* Maps
+
+  Isabel made future-work-location maps, *and* as a bonus made
+  a spreadsheet of locations that failed to geolocate.  Will
+  fill out that spreadsheet and we'll deliver it to LFC.
+  Will be done by Friday, 23 July.
+
+* Faceted search in GV
+
+  Frank and Jim will make initial spec on Monday.
+
 ## 2021-07-12 Dan/Karl internal check-in.
 
 User login problem is almost certainly because of a new PickSome bug,
