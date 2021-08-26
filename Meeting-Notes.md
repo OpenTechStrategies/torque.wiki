@@ -3,6 +3,58 @@
 We keep project meeting notes here in the wiki.  Meetings are shown in
 reverse chronological order, that is, newest on top.
 
+Note that we started
+using [Etherpad](https://pad.opentechstrategies.com/) for some
+meetings, with the predictable result that now meeting notes are
+scattered between two places -- well, really three: here, etherpad,
+and occasionally OTS's internal `notes.org` in SVN.  At some point we
+might do something to consolidate these, or we might not.
+
+So if you are looking here for notes for a particular meeting, and you
+don't see them, check SVN and etherpad (the latter is somewhat hard to
+search in, but sometimes SVN notes have a pointer to the pad link).
+
+## 2021-08-26 Frank/Dan/Karl internal weekly meeting.
+
+* Geocoding
+
+  Python has an abstraction library for geocoding, standardizing all
+  the APIs of the common geocoders into one API.  This is great
+  because it means that at any point we can swap out the current
+  expedient proprietary geocoder for a FOSS-ish one; we're not locked
+  in at all.
+
+* Dan will make the style changes currently in LLIIA2020 universal.
+
+  See this example of where it really matters:
+  https://torque.leverforchange.org/GlobalView/index.php/Multiple_Competition_Applications
+
+* Dan's working on maps, on all competitions.
+
+  Done by Labor Day, or maybe ideally by Sep. 3rd.  Karl will check in
+  on/around Sep. 1 when he gets back, but understands it may not be
+  finished at that point.
+
+* Column unification work waits until after the maps.
+
+## 2021-08-19 Frank/Dan/Karl internal weekly meeting.
+
+* Column normalization project: filtered search depends on this.
+
+* Dan's plate: maps (see below) visualizations work, column normalization.
+
+* Frank to do column normalization brain dump into an issue ticket.
+
+* Dan to start work immediately on the "map of proposals per
+  competition" feature.  Initial estimate 1-2 weeks; Dan may update
+  that as he digs in.
+
+* Dan and Karl to meet to discuss a WMF proposal.  (We did, the next
+  week.  It turns out WMF grants are for individuals, not orgs, so Dan
+  may apply as Dan to do some packaging on SimpleBook and
+  TeamComments.  Frank and Karl talked and, no surprise, a WMF grant
+  isn't really Frank's bag so he's fine with Dan running with this.)
+
 ## 2021-07-15 Jeff/Regina/Jim/Frank/Karl fortnightly check-in.
 
 See https://pad.opentechstrategies.com/p/LfC-OTS_Check-in_Meeting_(7-15-21)
