@@ -14,6 +14,8 @@ So if you are looking here for notes for a particular meeting, and you
 don't see them, check SVN and etherpad (the latter is somewhat hard to
 search in, but sometimes SVN notes have a pointer to the pad link).
 
+## 2021-09-16 Frank/Dan/Karl internal weekly meeting.
+   Notes are at https://pad.opentechstrategies.com/p/torque-weekly-2021-09-16
 ## 2021-09-02 Frank/Dan/Karl internal weekly meeting.
    Notes are at https://pad.opentechstrategies.com/p/torque-weekly-2021-09-02
 ## 2021-08-26 Frank/Dan/Karl internal weekly meeting.
